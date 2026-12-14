@@ -15,3 +15,6 @@ frontend/playwright-report/
 backups/
 *.log
 .next
+
+# Keep project-specific Codex skills local.
+.agents/skills/
