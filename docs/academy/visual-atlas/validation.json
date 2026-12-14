@@ -1,0 +1,472 @@
+{
+  "checked_at": "2026-12-14T09:26:45.098Z",
+  "command": "node docs/academy/visual-atlas/validate.mjs",
+  "markdown_files": 17,
+  "lab_markdown_files": 20,
+  "diagrams": 42,
+  "lab_diagrams": 14,
+  "total_diagrams": 56,
+  "topics": 105,
+  "mermaid_version": "11.12.2",
+  "mermaid_check": "Parse and SVG render in headless Chromium; network needed for pinned CDN script",
+  "successful_diagrams": 56,
+  "local_svg_files": 56,
+  "local_links": 346,
+  "broken_local_links": [],
+  "pending_shared_report_links": 0,
+  "bad_coverage_anchors": [],
+  "diagram_results": [
+    {
+      "file": "ai-architecture.md",
+      "group": "atlas",
+      "index": 1,
+      "title": "AI, machine learning and deep learning are nested ideas",
+      "status": "Conceptual taxonomy; HydroLens consumes trained models.",
+      "ok": true
+    },
+    {
+      "file": "ai-architecture.md",
+      "group": "atlas",
+      "index": 2,
+      "title": "Training changes weights; RAG changes supplied evidence",
+      "status": "Conceptual comparison with the implemented RAG branch.",
+      "ok": true
+    },
+    {
+      "file": "ai-architecture.md",
+      "group": "atlas",
+      "index": 3,
+      "title": "Native Ollama keeps model execution separate from the application",
+      "status": "Implemented local default; cloud path is not used.",
+      "ok": true
+    },
+    {
+      "file": "backend-architecture.md",
+      "group": "atlas",
+      "index": 1,
+      "title": "A request encounters controls before domain logic",
+      "status": "Implemented.",
+      "ok": true
+    },
+    {
+      "file": "backend-architecture.md",
+      "group": "atlas",
+      "index": 2,
+      "title": "Session ownership prevents forgotten connections",
+      "status": "Implemented.",
+      "ok": true
+    },
+    {
+      "file": "backend-architecture.md",
+      "group": "atlas",
+      "index": 3,
+      "title": "ORM classes and public response contracts are different objects",
+      "status": "Implemented mappings and explicit response serialization.",
+      "ok": true
+    },
+    {
+      "file": "database-architecture.md",
+      "group": "atlas",
+      "index": 1,
+      "title": "Evidence ownership is a foreign-key relationship",
+      "status": "Implemented schema.",
+      "ok": true
+    },
+    {
+      "file": "database-architecture.md",
+      "group": "atlas",
+      "index": 2,
+      "title": "Three indexes answer different questions",
+      "status": "Implemented indexes; actual use depends on the query plan.",
+      "ok": true
+    },
+    {
+      "file": "embeddings.md",
+      "group": "atlas",
+      "index": 1,
+      "title": "Text and model identity define a vector space",
+      "status": "Implemented flow; two-dimensional arrows are illustrative.",
+      "ok": true
+    },
+    {
+      "file": "embeddings.md",
+      "group": "atlas",
+      "index": 2,
+      "title": "Compare direction, magnitude and distance",
+      "status": "Illustrative vectors; not model output.",
+      "ok": true
+    },
+    {
+      "file": "embeddings.md",
+      "group": "atlas",
+      "index": 3,
+      "title": "Exact search, HNSW, IVFFlat and reranking",
+      "status": "HNSW configured; alternative algorithms conceptual.",
+      "ok": true
+    },
+    {
+      "file": "embeddings.md",
+      "group": "atlas",
+      "index": 4,
+      "title": "HNSW links and IVFFlat lists organize different candidate routes",
+      "status": "Conceptual toy index structures; HNSW is configured by the migration, IVFFlat is not.",
+      "ok": true
+    },
+    {
+      "file": "frontend-architecture.md",
+      "group": "atlas",
+      "index": 1,
+      "title": "An environmental filter produces a new chart and table",
+      "status": "Implemented.",
+      "ok": true
+    },
+    {
+      "file": "frontend-architecture.md",
+      "group": "atlas",
+      "index": 2,
+      "title": "A citation dialog has its own focus lifecycle",
+      "status": "Implemented.",
+      "ok": true
+    },
+    {
+      "file": "gis.md",
+      "group": "atlas",
+      "index": 1,
+      "title": "A geographic point is not a monitoring station",
+      "status": "Implemented environmental/GIS path.",
+      "ok": true
+    },
+    {
+      "file": "gis.md",
+      "group": "atlas",
+      "index": 2,
+      "title": "Transforming a CRS changes coordinates; assigning an SRID does not",
+      "status": "Conceptual PostGIS laboratory, not current application storage.",
+      "ok": true
+    },
+    {
+      "file": "gis.md",
+      "group": "atlas",
+      "index": 3,
+      "title": "Spatial indexing filters candidates before exact geometry tests",
+      "status": "Conceptual PostGIS exercise; no production station table exists.",
+      "ok": true
+    },
+    {
+      "file": "hpc.md",
+      "group": "atlas",
+      "index": 1,
+      "title": "A scheduler grants bounded resources to a job",
+      "status": "Conceptual HPC cluster topology.",
+      "ok": true
+    },
+    {
+      "file": "hpc.md",
+      "group": "atlas",
+      "index": 2,
+      "title": "SLURM state tells you where to investigate",
+      "status": "Conceptual scheduler lifecycle, not a recorded HydroLens job.",
+      "ok": true
+    },
+    {
+      "file": "hydrogeology.md",
+      "group": "atlas",
+      "index": 1,
+      "title": "Recharge is one pathway in the water cycle",
+      "status": "Conceptual; arrows show water fluxes, not measured magnitudes.",
+      "ok": true
+    },
+    {
+      "file": "hydrogeology.md",
+      "group": "atlas",
+      "index": 2,
+      "title": "Confined and unconfined aquifers need different interpretation",
+      "status": "Conceptual cross-section logic, not an Al-Haouz geological map.",
+      "ok": true
+    },
+    {
+      "file": "hydrogeology.md",
+      "group": "atlas",
+      "index": 3,
+      "title": "Scientific uncertainty belongs beside the plotted number",
+      "status": "Implemented data-kind distinction; uncertainty propagation is conceptual.",
+      "ok": true
+    },
+    {
+      "file": "infrastructure.md",
+      "group": "atlas",
+      "index": 1,
+      "title": "Startup and shutdown preserve different kinds of state",
+      "status": "Implemented native lifecycle; run commands are in the startup lab.",
+      "ok": true
+    },
+    {
+      "file": "infrastructure.md",
+      "group": "atlas",
+      "index": 2,
+      "title": "An image is a recipe snapshot; a container is a running instance",
+      "status": "Configured Docker architecture, not observed container runtime.",
+      "ok": true
+    },
+    {
+      "file": "infrastructure.md",
+      "group": "atlas",
+      "index": 3,
+      "title": "HTTP, HTTPS and a CI pipeline solve different problems",
+      "status": "Configured HTTP proxy/CI; TLS deployment and Git history are conceptual.",
+      "ok": true
+    },
+    {
+      "file": "infrastructure.md",
+      "group": "atlas",
+      "index": 4,
+      "title": "Future offline mobile and headless Drupal are separate boundaries",
+      "status": "Future conceptual architecture, not implemented features.",
+      "ok": true
+    },
+    {
+      "file": "network-architecture.md",
+      "group": "atlas",
+      "index": 1,
+      "title": "Native browser-to-database path",
+      "status": "Implemented native layout.",
+      "ok": true
+    },
+    {
+      "file": "network-architecture.md",
+      "group": "atlas",
+      "index": 2,
+      "title": "Compose DNS is not the host loopback interface",
+      "status": "Configured, not a claim of container execution.",
+      "ok": true
+    },
+    {
+      "file": "quantization.md",
+      "group": "atlas",
+      "index": 1,
+      "title": "Weights, cache and runtime buffers all occupy memory",
+      "status": "Conceptual budget connected to actual configured models.",
+      "ok": true
+    },
+    {
+      "file": "quantization.md",
+      "group": "atlas",
+      "index": 2,
+      "title": "Cold and warm runs answer different performance questions",
+      "status": "Implemented benchmark workflow.",
+      "ok": true
+    },
+    {
+      "file": "rag-workflows.md",
+      "group": "atlas",
+      "index": 1,
+      "title": "Upload, extraction, chunking and vector insertion",
+      "status": "Implemented.",
+      "ok": true
+    },
+    {
+      "file": "rag-workflows.md",
+      "group": "atlas",
+      "index": 2,
+      "title": "Question, hybrid retrieval, prompt and citation validation",
+      "status": "Implemented.",
+      "ok": true
+    },
+    {
+      "file": "rag-workflows.md",
+      "group": "atlas",
+      "index": 3,
+      "title": "Model token stream is not the browser evidence stream",
+      "status": "Implemented two-stage streaming.",
+      "ok": true
+    },
+    {
+      "file": "scientific-simulation.md",
+      "group": "atlas",
+      "index": 1,
+      "title": "Annual volumetric balance is a conservation calculation",
+      "status": "Implemented.",
+      "ok": true
+    },
+    {
+      "file": "scientific-simulation.md",
+      "group": "atlas",
+      "index": 2,
+      "title": "Sensitivity is different from a probability forecast",
+      "status": "Implemented three-coefficient sensitivity; future calibrated adapter boundary.",
+      "ok": true
+    },
+    {
+      "file": "security.md",
+      "group": "atlas",
+      "index": 1,
+      "title": "The upload and prompt boundaries defend different assets",
+      "status": "Implemented controls; not a security certification.",
+      "ok": true
+    },
+    {
+      "file": "security.md",
+      "group": "atlas",
+      "index": 2,
+      "title": "Local trust, credentials and operational errors are separate states",
+      "status": "Implemented local policy.",
+      "ok": true
+    },
+    {
+      "file": "system-architecture.md",
+      "group": "atlas",
+      "index": 1,
+      "title": "One user question crosses four trust domains",
+      "status": "Implemented native path.",
+      "ok": true
+    },
+    {
+      "file": "system-architecture.md",
+      "group": "atlas",
+      "index": 2,
+      "title": "External information enters through named, limited doors",
+      "status": "Implemented connections; no cloud-AI fallback.",
+      "ok": true
+    },
+    {
+      "file": "transformer.md",
+      "group": "atlas",
+      "index": 1,
+      "title": "Tokenization, token embeddings and next-token prediction",
+      "status": "Conceptual decoder-style teaching model.",
+      "ok": true
+    },
+    {
+      "file": "transformer.md",
+      "group": "atlas",
+      "index": 2,
+      "title": "Q, K and V make attention a weighted information lookup",
+      "status": "Conceptual mathematics; values are not HydroLens model weights.",
+      "ok": true
+    },
+    {
+      "file": "transformer.md",
+      "group": "atlas",
+      "index": 3,
+      "title": "KV cache trades recomputation for memory",
+      "status": "Conceptual runtime behavior; cache layout belongs to Ollama/model backend.",
+      "ok": true
+    },
+    {
+      "file": "02-api-testing.md",
+      "group": "lab",
+      "index": 1,
+      "title": "Request trace: frontend is not required",
+      "status": "See chapter",
+      "ok": true
+    },
+    {
+      "file": "03-database-testing.md",
+      "group": "lab",
+      "index": 1,
+      "title": "Relationships and lifecycle",
+      "status": "See chapter",
+      "ok": true
+    },
+    {
+      "file": "03-database-testing.md",
+      "group": "lab",
+      "index": 2,
+      "title": "Inspect indexes and constraints before guessing performance",
+      "status": "See chapter",
+      "ok": true
+    },
+    {
+      "file": "04-pdf-ingestion.md",
+      "group": "lab",
+      "index": 1,
+      "title": "Trace the implemented transformation",
+      "status": "See chapter",
+      "ok": true
+    },
+    {
+      "file": "05-embeddings.md",
+      "group": "lab",
+      "index": 1,
+      "title": "Lab05 — Understand an embedding without pretending it is a fact table",
+      "status": "See chapter",
+      "ok": true
+    },
+    {
+      "file": "07-rag-pipeline.md",
+      "group": "lab",
+      "index": 1,
+      "title": "Lab07 — Trace source evidence through the real local RAG pipeline",
+      "status": "See chapter",
+      "ok": true
+    },
+    {
+      "file": "08-citation-verification.md",
+      "group": "lab",
+      "index": 1,
+      "title": "Lab08 — A citation can be valid and still be the wrong answer",
+      "status": "See chapter",
+      "ok": true
+    },
+    {
+      "file": "09-ollama-testing.md",
+      "group": "lab",
+      "index": 1,
+      "title": "Lab09 — Inspect local inference without confusing service status with a model run",
+      "status": "See chapter",
+      "ok": true
+    },
+    {
+      "file": "10-model-benchmarking.md",
+      "group": "lab",
+      "index": 1,
+      "title": "Lab10 — Measure cold/warm inference and understand what was measured",
+      "status": "See chapter",
+      "ok": true
+    },
+    {
+      "file": "11-postgis.md",
+      "group": "lab",
+      "index": 1,
+      "title": "Temporary synthetic stations: explain index-assisted distance",
+      "status": "the inspected native PostgreSQL target has pgvector; native PostGIS availability was not established. The supplied Docker PostgreSQL image installs PostGIS, but Docker runtime was not available during the earlier native milestone. This chapter is an actionable **conditional** exercise, not evidence of a successful spatial query. Do not install extensions or change a shared database without authorization.",
+      "ok": true
+    },
+    {
+      "file": "12-environmental-data.md",
+      "group": "lab",
+      "index": 1,
+      "title": "DATA-01 — Bytes → records → display",
+      "status": "See chapter",
+      "ok": true
+    },
+    {
+      "file": "13-scientific-simulation.md",
+      "group": "lab",
+      "index": 1,
+      "title": "Units first",
+      "status": "See chapter",
+      "ok": true
+    },
+    {
+      "file": "14-docker-testing.md",
+      "group": "lab",
+      "index": 1,
+      "title": "Debugging network hops",
+      "status": "See chapter",
+      "ok": true
+    },
+    {
+      "file": "16-playwright-testing.md",
+      "group": "lab",
+      "index": 1,
+      "title": "Lab16 — Inspect the real interface and separate browser contracts from inference",
+      "status": "See chapter",
+      "ok": true
+    }
+  ],
+  "limitations": [
+    "Rendering validates syntax, not architectural truth.",
+    "No Docker, PostGIS service or cluster execution is implied by conceptual diagrams."
+  ]
+}

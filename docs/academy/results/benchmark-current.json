@@ -1,0 +1,292 @@
+{
+  "origin": "actual small native benchmark; same installed model; context length is the changed variable",
+  "runs": [
+    {
+      "created_at": "2026-12-14T09:13:29.376544+00:00",
+      "client_hardware": {
+        "system": "Darwin",
+        "machine": "arm64",
+        "python": "3.14.6",
+        "cpu_count": 8,
+        "total_memory_bytes": 8589934592
+      },
+      "settings": {
+        "context": 1024,
+        "max_output_tokens": 32,
+        "seed": 42,
+        "temperature": 0,
+        "prompt": "Explain groundwater recharge in three concise sentences. Do not invent measurements or citations.",
+        "runs": 1,
+        "warmup": 0
+      },
+      "limitations": [
+        "Client hardware may differ from the Ollama server.",
+        "Model residency sampled at 250 ms is not full host/GPU process memory or a guaranteed continuous peak.",
+        "This performance benchmark does not establish groundedness or scientific answer correctness."
+      ],
+      "models": [
+        {
+          "model": "qwen2.5:1.5b",
+          "runs": [
+            {
+              "wall_latency_seconds": 0.6514829579973593,
+              "time_to_first_token_seconds": 0.024407666001934558,
+              "tokens_per_second": 49.51997571923771,
+              "output_tokens": 31,
+              "prompt_tokens": 45,
+              "load_duration_seconds": 0.001783,
+              "server_total_duration_seconds": 0.650010667,
+              "sampled_peak_model_size_bytes": 1078145842,
+              "sampled_peak_model_vram_bytes": 1078145842,
+              "memory_sample_count": 3,
+              "output_text": "Groundwater recharge occurs when surface water infiltrates into the soil and replenishes the groundwater supply. This process helps maintain water availability in the subsurface."
+            }
+          ],
+          "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen2",
+            "families": [
+              "qwen2"
+            ],
+            "parameter_size": "1.5B",
+            "quantization_level": "Q4_K_M"
+          },
+          "cold": {
+            "wall_latency_seconds": 2.818221416993765,
+            "time_to_first_token_seconds": 2.183502749991021,
+            "tokens_per_second": 48.976857644813514,
+            "output_tokens": 31,
+            "prompt_tokens": 45,
+            "load_duration_seconds": 2.059094375,
+            "server_total_duration_seconds": 2.815989792,
+            "sampled_peak_model_size_bytes": 1078145842,
+            "sampled_peak_model_vram_bytes": 1078145842,
+            "memory_sample_count": 3,
+            "output_text": "Groundwater recharge occurs when surface water infiltrates into the soil and replenishes the groundwater supply. This process helps maintain water availability in the subsurface."
+          }
+        }
+      ],
+      "process_samples": [
+        {
+          "elapsed_monotonic": 129505.753235958,
+          "ollama_process_count": 1,
+          "cpu_percent_sum": 0.0,
+          "rss_bytes_sum": 2080768
+        },
+        {
+          "elapsed_monotonic": 129506.021188,
+          "ollama_process_count": 1,
+          "cpu_percent_sum": 20.8,
+          "rss_bytes_sum": 26574848
+        },
+        {
+          "elapsed_monotonic": 129506.288696458,
+          "ollama_process_count": 1,
+          "cpu_percent_sum": 0.4,
+          "rss_bytes_sum": 18169856
+        },
+        {
+          "elapsed_monotonic": 129506.554083833,
+          "ollama_process_count": 1,
+          "cpu_percent_sum": 0.9,
+          "rss_bytes_sum": 18251776
+        },
+        {
+          "elapsed_monotonic": 129506.827411791,
+          "ollama_process_count": 1,
+          "cpu_percent_sum": 0.4,
+          "rss_bytes_sum": 18219008
+        },
+        {
+          "elapsed_monotonic": 129507.096780625,
+          "ollama_process_count": 1,
+          "cpu_percent_sum": 0.3,
+          "rss_bytes_sum": 17858560
+        },
+        {
+          "elapsed_monotonic": 129507.3660215,
+          "ollama_process_count": 1,
+          "cpu_percent_sum": 0.4,
+          "rss_bytes_sum": 17940480
+        },
+        {
+          "elapsed_monotonic": 129507.628641666,
+          "ollama_process_count": 1,
+          "cpu_percent_sum": 0.4,
+          "rss_bytes_sum": 15532032
+        },
+        {
+          "elapsed_monotonic": 129507.89907175,
+          "ollama_process_count": 1,
+          "cpu_percent_sum": 0.7,
+          "rss_bytes_sum": 15859712
+        },
+        {
+          "elapsed_monotonic": 129508.164576333,
+          "ollama_process_count": 1,
+          "cpu_percent_sum": 1.9,
+          "rss_bytes_sum": 18006016
+        },
+        {
+          "elapsed_monotonic": 129508.430303833,
+          "ollama_process_count": 1,
+          "cpu_percent_sum": 0.8,
+          "rss_bytes_sum": 18055168
+        },
+        {
+          "elapsed_monotonic": 129508.703077875,
+          "ollama_process_count": 1,
+          "cpu_percent_sum": 0.6,
+          "rss_bytes_sum": 18104320
+        },
+        {
+          "elapsed_monotonic": 129508.971608791,
+          "ollama_process_count": 1,
+          "cpu_percent_sum": 2.1,
+          "rss_bytes_sum": 19316736
+        },
+        {
+          "elapsed_monotonic": 129509.238212541,
+          "ollama_process_count": 1,
+          "cpu_percent_sum": 0.8,
+          "rss_bytes_sum": 19333120
+        }
+      ],
+      "sampled_peak_process_rss_sum": 26574848,
+      "sampled_max_cpu_percent_sum": 20.8
+    },
+    {
+      "created_at": "2026-12-14T09:13:33.025585+00:00",
+      "client_hardware": {
+        "system": "Darwin",
+        "machine": "arm64",
+        "python": "3.14.6",
+        "cpu_count": 8,
+        "total_memory_bytes": 8589934592
+      },
+      "settings": {
+        "context": 2048,
+        "max_output_tokens": 32,
+        "seed": 42,
+        "temperature": 0,
+        "prompt": "Explain groundwater recharge in three concise sentences. Do not invent measurements or citations.",
+        "runs": 1,
+        "warmup": 0
+      },
+      "limitations": [
+        "Client hardware may differ from the Ollama server.",
+        "Model residency sampled at 250 ms is not full host/GPU process memory or a guaranteed continuous peak.",
+        "This performance benchmark does not establish groundedness or scientific answer correctness."
+      ],
+      "models": [
+        {
+          "model": "qwen2.5:1.5b",
+          "runs": [
+            {
+              "wall_latency_seconds": 0.6757227500056615,
+              "time_to_first_token_seconds": 0.02589441700547468,
+              "tokens_per_second": 47.77190303228302,
+              "output_tokens": 31,
+              "prompt_tokens": 45,
+              "load_duration_seconds": 0.000650167,
+              "server_total_duration_seconds": 0.674437084,
+              "sampled_peak_model_size_bytes": 1108554546,
+              "sampled_peak_model_vram_bytes": 1108554546,
+              "memory_sample_count": 3,
+              "output_text": "Groundwater recharge occurs when surface water infiltrates into the soil and replenishes the groundwater supply. This process helps maintain water availability in the subsurface."
+            }
+          ],
+          "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen2",
+            "families": [
+              "qwen2"
+            ],
+            "parameter_size": "1.5B",
+            "quantization_level": "Q4_K_M"
+          },
+          "cold": {
+            "wall_latency_seconds": 1.5149623329925817,
+            "time_to_first_token_seconds": 0.8987687499902677,
+            "tokens_per_second": 50.406012299066994,
+            "output_tokens": 31,
+            "prompt_tokens": 45,
+            "load_duration_seconds": 0.783373625,
+            "server_total_duration_seconds": 1.513271334,
+            "sampled_peak_model_size_bytes": 1108554546,
+            "sampled_peak_model_vram_bytes": 1108554546,
+            "memory_sample_count": 2,
+            "output_text": "Groundwater recharge occurs when surface water infiltrates into the soil and replenishes the groundwater supply. This process helps maintain water availability in the subsurface."
+          }
+        }
+      ],
+      "process_samples": [
+        {
+          "elapsed_monotonic": 129509.438074125,
+          "ollama_process_count": 1,
+          "cpu_percent_sum": 1.4,
+          "rss_bytes_sum": 19087360
+        },
+        {
+          "elapsed_monotonic": 129509.699116375,
+          "ollama_process_count": 1,
+          "cpu_percent_sum": 16.1,
+          "rss_bytes_sum": 26591232
+        },
+        {
+          "elapsed_monotonic": 129510.000572583,
+          "ollama_process_count": 1,
+          "cpu_percent_sum": 1.0,
+          "rss_bytes_sum": 26591232
+        },
+        {
+          "elapsed_monotonic": 129510.262749125,
+          "ollama_process_count": 1,
+          "cpu_percent_sum": 0.5,
+          "rss_bytes_sum": 26443776
+        },
+        {
+          "elapsed_monotonic": 129510.528746416,
+          "ollama_process_count": 1,
+          "cpu_percent_sum": 0.9,
+          "rss_bytes_sum": 26263552
+        },
+        {
+          "elapsed_monotonic": 129510.800873583,
+          "ollama_process_count": 1,
+          "cpu_percent_sum": 0.7,
+          "rss_bytes_sum": 20267008
+        },
+        {
+          "elapsed_monotonic": 129511.07061575,
+          "ollama_process_count": 1,
+          "cpu_percent_sum": 1.7,
+          "rss_bytes_sum": 20676608
+        },
+        {
+          "elapsed_monotonic": 129511.334981333,
+          "ollama_process_count": 1,
+          "cpu_percent_sum": 0.8,
+          "rss_bytes_sum": 20627456
+        },
+        {
+          "elapsed_monotonic": 129511.603048,
+          "ollama_process_count": 1,
+          "cpu_percent_sum": 0.7,
+          "rss_bytes_sum": 20627456
+        }
+      ],
+      "sampled_peak_process_rss_sum": 26591232,
+      "sampled_max_cpu_percent_sum": 16.1
+    }
+  ],
+  "limitations": [
+    "One cold/warm pair per context cannot establish a statistically significant improvement.",
+    "CPU sum can exceed100% across cores. RSS sums can count shared pages and are not total system memory.",
+    "250ms sampling is not a continuous peak. Metal GPU utilization percentage was not measured; API/ps memory residency is distinct."
+  ]
+}

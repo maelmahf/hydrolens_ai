@@ -1,0 +1,111 @@
+name: hydrolens
+services:
+  db:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/postgres.Dockerfile
+    environment:
+      POSTGRES_DB: hydrolens
+      POSTGRES_USER: hydrolens
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: [CMD-SHELL, "pg_isready -U hydrolens -d hydrolens"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    mem_limit: 768m
+    cpus: 1.0
+    restart: unless-stopped
+  backend:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/backend.Dockerfile
+    environment:
+      DATABASE_URL: postgresql+asyncpg://hydrolens:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}@db:5432/hydrolens
+      DATA_DIR: /app/.hydrolens
+      OLLAMA_URL: ${OLLAMA_COMPOSE_URL:-http://host.docker.internal:11434}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen2.5:1.5b}
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-embeddinggemma:300m-qat-q4_0}
+      API_TOKEN: ${API_TOKEN:-}
+    extra_hosts:
+      - host.docker.internal:host-gateway
+    volumes:
+      - research_data:/app/.hydrolens
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      start_period: 30s
+      retries: 5
+    mem_limit: 1g
+    cpus: 1.5
+    restart: unless-stopped
+    security_opt: [no-new-privileges:true]
+  web:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/web.Dockerfile
+      args:
+        BACKEND_URL: http://backend:8000
+    depends_on:
+      backend:
+        condition: service_healthy
+    mem_limit: 768m
+    cpus: 1.0
+    restart: unless-stopped
+    security_opt: [no-new-privileges:true]
+  nginx:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/nginx.Dockerfile
+    ports: ["127.0.0.1:8080:8080"]
+    depends_on: [web, backend]
+    mem_limit: 128m
+    cpus: 0.5
+    restart: unless-stopped
+    security_opt: [no-new-privileges:true]
+  # Linux CPU option. On Apple Silicon, use native Ollama for Metal acceleration instead.
+  ollama-cpu:
+    image: ollama/ollama:0.40.22@sha256:d7edb5650ebf7affccf385e66c64dd65c73bb4d49b8d56f9d1250f5873ffcc06
+    profiles: [cpu-ai]
+    environment:
+      OLLAMA_NO_CLOUD: "1"
+      OLLAMA_NUM_PARALLEL: 1
+      OLLAMA_MAX_LOADED_MODELS: 1
+    volumes: [ollama_data:/root/.ollama]
+    mem_limit: 3g
+    cpus: 2.0
+    restart: unless-stopped
+  backup:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/postgres.Dockerfile
+    profiles: [backup]
+    # Match the API UID so private uploaded files remain readable without widening permissions.
+    user: "10001:10001"
+    environment:
+      PGHOST: db
+      PGDATABASE: hydrolens
+      PGUSER: hydrolens
+      PGPASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      BACKUP_RETENTION_DAYS: ${BACKUP_RETENTION_DAYS:-7}
+    volumes:
+      - backup_data:/backups
+      - research_data:/research:ro
+      - ./infrastructure/docker/backup-loop.sh:/backup-loop.sh:ro
+    entrypoint: [sh, /backup-loop.sh]
+    depends_on:
+      db:
+        condition: service_healthy
+    mem_limit: 256m
+    cpus: 0.5
+volumes:
+  postgres_data:
+  research_data:
+  ollama_data:
+  backup_data:

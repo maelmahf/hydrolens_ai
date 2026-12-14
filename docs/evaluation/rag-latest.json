@@ -1,0 +1,1149 @@
+{
+  "created_at": "2026-12-14T02:11:17.396858+00:00",
+  "source": {
+    "file": "datasets/papers/el_mezouary_2024_aquifer_geometry.pdf",
+    "doi": "10.1007/s13201-024-02162-x",
+    "sha256": "1283bf99bd358c6a8ec7deda605722d864bb010ab9767e9f73816eca7b104dba",
+    "page_count": 26,
+    "license": "CC-BY-4.0"
+  },
+  "configuration": {
+    "top_k": 4,
+    "infrastructure": {
+      "ollama_available": true,
+      "model": "qwen2.5:1.5b",
+      "embedding_model": "embeddinggemma:300m-qat-q4_0",
+      "models": [
+        {
+          "name": "qwen2.5:1.5b",
+          "model": "qwen2.5:1.5b",
+          "modified_at": "2026-12-14T01:54:03.898814056Z",
+          "size": 986061892,
+          "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen2",
+            "families": [
+              "qwen2"
+            ],
+            "parameter_size": "1.5B",
+            "quantization_level": "Q4_K_M",
+            "context_length": 32768,
+            "embedding_length": 1536,
+            "runner": "ggml"
+          },
+          "capabilities": [
+            "completion",
+            "tools"
+          ]
+        },
+        {
+          "name": "embeddinggemma:300m-qat-q4_0",
+          "model": "embeddinggemma:300m-qat-q4_0",
+          "modified_at": "2026-12-14T01:54:03.268082283Z",
+          "size": 238539501,
+          "digest": "101341d65c2ccbf23f16650b79d30b9fca94a45ffa09a9984c600157b81a58df",
+          "details": {
+            "parent_model": "embeddinggemma:300m-qat-q4_0",
+            "format": "gguf",
+            "family": "gemma3",
+            "families": [
+              "gemma3"
+            ],
+            "parameter_size": "307.58M",
+            "quantization_level": "Q4_0",
+            "context_length": 2048,
+            "embedding_length": 768,
+            "runner": "ggml"
+          },
+          "capabilities": [
+            "embedding"
+          ]
+        }
+      ],
+      "database": "postgresql",
+      "hardware": {
+        "architecture": "arm64",
+        "memory_total_bytes": 8589934592,
+        "memory_available_bytes": 1481162752,
+        "cpu_count": 8
+      },
+      "generation_mode": "verified extractive passages; no free-form scientific synthesis",
+      "hpc_status": "not executed; examples only"
+    }
+  },
+  "summary": {
+    "cases": 21,
+    "retrieval_recall_at_k": 1.0,
+    "expected_answer_rate": 0.8666666666666667,
+    "citation_accuracy": 1.0,
+    "extractive_support_rate": 1.0,
+    "answerability_decision_accuracy": 1.0,
+    "median_total_case_ms": 5271.99
+  },
+  "results": [
+    {
+      "id": "paper-date",
+      "category": "metadata",
+      "language": "en",
+      "retrieved_pages": [
+        1,
+        21,
+        1,
+        2
+      ],
+      "retrieval_relevant": true,
+      "abstained": false,
+      "citation_count": 1,
+      "valid_citations": 1,
+      "answer_supported": true,
+      "expected_answer_found": true,
+      "abstention_correct": true,
+      "answer": {
+        "generation_performed": true,
+        "answer": "[1] Vol.:(0123456789) Applied Water Science (2024) 14:102 https://doi.org/10.1007/s13201-024-02162-x ORIGINAL ARTICLE Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz‑Mejjate aquifer, Marrakech, Morocco Lhoussaine El Mezouary1 · Abdessamad Hadri1 · Mohamed Hakim Kharrou1 · Younes Fakır2,3 · Abderrahman Elfarchouni1 · Lhoussaine Bouchaou3,4 · Abdelghani Chehbouni1,3 Received: 1 December 2023 / Accepted: 16 March 2024 / Published online: 13 April 2024 © The Author(s) 2024 Abstract Groundwater resources in Morocco often face sustainability challenges due to increased exploitation and climate change. Specifically, the Al-Haouz-Mejjate groundwater in the Marrakesh region is faced with overexploitation and insufficient recharge. However, the complex subsurface geometries hamper hydrogeological modeling, characterization, and effective management. Reliably estimating aquifer substrate topography is critical for g",
+        "abstained": false,
+        "citations": [
+          {
+            "id": "090dadd4-dee0-4bfc-b2c8-bc4194fbb252",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 1,
+            "excerpt": "Vol.:(0123456789) Applied Water Science (2024) 14:102 https://doi.org/10.1007/s13201-024-02162-x ORIGINAL ARTICLE Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz‑Mejjate aquifer, Marrakech, Morocco Lhoussaine El Mezouary1 · Abdessamad Hadri1 · Mohamed Hakim Kharrou1 · Younes Fakır2,3 · Abderrahman Elfarchouni1 · Lhoussaine Bouchaou3,4 · Abdelghani Chehbouni1,3 Received: 1 December 2023 / Accepted: 16 March 2024 / Published online: 13 April 2024 © The Author(s) 2024 Abstract Groundwater resources in Morocco often face sustainability challenges due to increased exploitation and climate change. Specifically, the Al-Haouz-Mejjate groundwater in the Marrakesh region is faced with overexploitation and insufficient recharge. However, the complex subsurface geometries hamper hydrogeological modeling, characterization, and effective management. Reliably estimating aquifer substrate topography is critical for g",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          }
+        ],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 4979.0,
+        "reason": "verbatim_evidence",
+        "conversation_id": "89c270fa-0023-4c42-9224-370caaca05a8",
+        "metrics": {
+          "tokens": 8,
+          "time_to_first_token_ms": 3933.63,
+          "tokens_per_second": 41.34
+        }
+      },
+      "elapsed_ms": 6440.77
+    },
+    {
+      "id": "paper-method",
+      "category": "methodology",
+      "language": "en",
+      "retrieved_pages": [
+        1,
+        21,
+        17,
+        19
+      ],
+      "retrieval_relevant": true,
+      "abstained": false,
+      "citation_count": 2,
+      "valid_citations": 2,
+      "answer_supported": true,
+      "expected_answer_found": true,
+      "abstention_correct": true,
+      "answer": {
+        "generation_performed": true,
+        "answer": "[1] Vol.:(0123456789) Applied Water Science (2024) 14:102 https://doi.org/10.1007/s13201-024-02162-x ORIGINAL ARTICLE Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz‑Mejjate aquifer, Marrakech, Morocco Lhoussaine El Mezouary1 · Abdessamad Hadri1 · Mohamed Hakim Kharrou1 · Younes Fakır2,3 · Abderrahman Elfarchouni1 · Lhoussaine Bouchaou3,4 · Abdelghani Chehbouni1,3 Received: 1 December 2023 / Accepted: 16 March 2024 / Published online: 13 April 2024 © The Author(s) 2024 Abstract Groundwater resources in Morocco often face sustainability challenges due to increased exploitation and climate change. Specifically, the Al-Haouz-Mejjate groundwater in the Marrakesh region is faced with overexploitation and insufficient recharge. However, the complex subsurface geometries hamper hydrogeological modeling, characterization, and effective management. Reliably estimating aquifer substrate topography is critical for g\n\n[2] etries hamper hydrogeological modeling, characterization, and effective management. Reliably estimating aquifer substrate topography is critical for groundwater models but is challenged by lim- ited direct measurements. This study develops nonlinear machine learning models to infer substrate depths by fusing sparse borehole logs with regional geospatial data. A Gaussian process regression approach provided robust holistic mapping, leveraging flexibility, and uncertainty quantification. Supplementary neural network architectures focus on isolating specific variable relationships, like surface elevation–substrate. Model accuracy exceeded 0.8 R-squared against validation boreholes. Spatial visualizations confirmed consistency across landscape transects. Elevation and piezometric data proved most predic- tive, though multivariate inputs were required for the lowest errors. The results highlight the power of statistical learning to extract meaningful patterns from disparate hydrological dat",
+        "abstained": false,
+        "citations": [
+          {
+            "id": "090dadd4-dee0-4bfc-b2c8-bc4194fbb252",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 1,
+            "excerpt": "Vol.:(0123456789) Applied Water Science (2024) 14:102 https://doi.org/10.1007/s13201-024-02162-x ORIGINAL ARTICLE Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz‑Mejjate aquifer, Marrakech, Morocco Lhoussaine El Mezouary1 · Abdessamad Hadri1 · Mohamed Hakim Kharrou1 · Younes Fakır2,3 · Abderrahman Elfarchouni1 · Lhoussaine Bouchaou3,4 · Abdelghani Chehbouni1,3 Received: 1 December 2023 / Accepted: 16 March 2024 / Published online: 13 April 2024 © The Author(s) 2024 Abstract Groundwater resources in Morocco often face sustainability challenges due to increased exploitation and climate change. Specifically, the Al-Haouz-Mejjate groundwater in the Marrakesh region is faced with overexploitation and insufficient recharge. However, the complex subsurface geometries hamper hydrogeological modeling, characterization, and effective management. Reliably estimating aquifer substrate topography is critical for g",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          },
+          {
+            "id": "a377a2cb-6291-489e-a45b-6cd90cba9d37",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 1,
+            "excerpt": "etries hamper hydrogeological modeling, characterization, and effective management. Reliably estimating aquifer substrate topography is critical for groundwater models but is challenged by lim- ited direct measurements. This study develops nonlinear machine learning models to infer substrate depths by fusing sparse borehole logs with regional geospatial data. A Gaussian process regression approach provided robust holistic mapping, leveraging flexibility, and uncertainty quantification. Supplementary neural network architectures focus on isolating specific variable relationships, like surface elevation–substrate. Model accuracy exceeded 0.8 R-squared against validation boreholes. Spatial visualizations confirmed consistency across landscape transects. Elevation and piezometric data proved most predic- tive, though multivariate inputs were required for the lowest errors. The results highlight the power of statistical learning to extract meaningful patterns from disparate hydrological dat",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          }
+        ],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 3530.0,
+        "reason": "verbatim_evidence",
+        "conversation_id": "3272f871-2e3a-441b-ab26-80f0199aa712",
+        "metrics": {
+          "tokens": 8,
+          "time_to_first_token_ms": 2708.08,
+          "tokens_per_second": 42.47
+        }
+      },
+      "elapsed_ms": 4446.38
+    },
+    {
+      "id": "paper-north-boundary",
+      "category": "geography",
+      "language": "en",
+      "retrieved_pages": [
+        3,
+        3,
+        13,
+        4
+      ],
+      "retrieval_relevant": true,
+      "abstained": false,
+      "citation_count": 2,
+      "valid_citations": 2,
+      "answer_supported": true,
+      "expected_answer_found": true,
+      "abstention_correct": true,
+      "answer": {
+        "generation_performed": true,
+        "answer": "[1] y in the eastern AL Haouz (Rochdane et al. 2022), gravimetric analysis in the western AL Haouz, and structural diagram of AL Haouz-Mejjate (El Goumi et al. 2010; Chouikri et al. 2016). While this research pioneers the integration of geospatial datasets with machine learning and deep learning models to map aquifer substrates. By combining sparse borehole data with terrain, geology, hydrology, and other features, the models reveal complicated interactions to produce accurate high-resolution maps. The method- ology enables advanced analysis of substrates, improv- ing hydrogeological understanding and sustainability in the vital AL Haouz-Mejjate region a crucial economic, agricultural, and touristic hub for Morocco facing water scarcity pressures. The research offers multiple innova- tions, including fusing diverse data sources, applying state-of-the-art algorithms to discern subtle patterns, and enhancing limited existing knowledge on regional aquifer architectures. By illuminating these\n\n[2] e-of-the-art algorithms to discern subtle patterns, and enhancing limited existing knowledge on regional aquifer architectures. By illuminating these hidden aquifer fresh- water systems through data and artificial intelligence, the study provides a foundation for refined groundwater modeling and management amidst rising demands in the region. The unprecedented detailed substrate visualiza- tions will prove invaluable for securing water resources in this preeminent tourist destination and beyond. Study area The AL Haouz-Mejjate basin of Marrakech is located in central Morocco and is surrounded by a number of sig- nificant physiographic features. The northern limit is defined by the Jebilet massif, while the western boundary is defined by the Essaouira and Chichaoua plateaus. The High Atlas Mountains' foothills may be found to the east and south. This combination of uplands generates a big enclosed depression with an extent of 6800 km2 (Fig. 1). The basin is divided into three major subr",
+        "abstained": false,
+        "citations": [
+          {
+            "id": "0a5575fc-47c9-4093-ba57-70319f46a94e",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 3,
+            "excerpt": "y in the eastern AL Haouz (Rochdane et al. 2022), gravimetric analysis in the western AL Haouz, and structural diagram of AL Haouz-Mejjate (El Goumi et al. 2010; Chouikri et al. 2016). While this research pioneers the integration of geospatial datasets with machine learning and deep learning models to map aquifer substrates. By combining sparse borehole data with terrain, geology, hydrology, and other features, the models reveal complicated interactions to produce accurate high-resolution maps. The method- ology enables advanced analysis of substrates, improv- ing hydrogeological understanding and sustainability in the vital AL Haouz-Mejjate region a crucial economic, agricultural, and touristic hub for Morocco facing water scarcity pressures. The research offers multiple innova- tions, including fusing diverse data sources, applying state-of-the-art algorithms to discern subtle patterns, and enhancing limited existing knowledge on regional aquifer architectures. By illuminating these",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          },
+          {
+            "id": "91da6d6e-caea-4275-90c8-c3ccb15b269c",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 3,
+            "excerpt": "e-of-the-art algorithms to discern subtle patterns, and enhancing limited existing knowledge on regional aquifer architectures. By illuminating these hidden aquifer fresh- water systems through data and artificial intelligence, the study provides a foundation for refined groundwater modeling and management amidst rising demands in the region. The unprecedented detailed substrate visualiza- tions will prove invaluable for securing water resources in this preeminent tourist destination and beyond. Study area The AL Haouz-Mejjate basin of Marrakech is located in central Morocco and is surrounded by a number of sig- nificant physiographic features. The northern limit is defined by the Jebilet massif, while the western boundary is defined by the Essaouira and Chichaoua plateaus. The High Atlas Mountains' foothills may be found to the east and south. This combination of uplands generates a big enclosed depression with an extent of 6800 km2 (Fig. 1). The basin is divided into three major subr",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          }
+        ],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 4353.0,
+        "reason": "verbatim_evidence",
+        "conversation_id": "d31052bc-ffc6-45b3-a974-c0cb6496eb3d",
+        "metrics": {
+          "tokens": 8,
+          "time_to_first_token_ms": 3451.07,
+          "tokens_per_second": 22.11
+        }
+      },
+      "elapsed_ms": 5271.99
+    },
+    {
+      "id": "paper-rainfall",
+      "category": "reported_quantity",
+      "language": "en",
+      "retrieved_pages": [
+        4,
+        22,
+        22,
+        1
+      ],
+      "retrieval_relevant": true,
+      "abstained": false,
+      "citation_count": 1,
+      "valid_citations": 1,
+      "answer_supported": true,
+      "expected_answer_found": true,
+      "abstention_correct": true,
+      "answer": {
+        "generation_performed": true,
+        "answer": "[1] Applied Water Science (2024) 14:102 102 Page 4 of 26 Groundwater resources in EL Haouz‑Mejjate Aquifer The AL Haouz plain surrounding Marrakech, which is a crucial agricultural and urban hub, experiences a particularly severe situation. The AL Haouz aquifer system in Marrakech is a crucial water source, with potable water demands reach- ing 65 MCM in 2014 (Zhao et al. 2019). However, the act of pumping water excessively poses a significant threat to system equilibrium. This highlights the need for enhanced knowledge in hydrogeology to ensure long-term sustainabil- ity. The investigation of AL Haouz's intricate sedimentary aquifer system is impeded by limited direct sampling. The hydrogeological basin of the Tensift-AL Haouz, including the AL Haouz aquifer, has a semiarid climate with an average annual rainfall of roughly 240 mm, with the majority of it falling between November and April (AGR, 2008). Mountain runoff and groundwater reservoirs provide water supplies. Agriculture is one o",
+        "abstained": false,
+        "citations": [
+          {
+            "id": "251f5a90-af5e-42d1-bae2-48c710924d40",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 4,
+            "excerpt": "Applied Water Science (2024) 14:102 102 Page 4 of 26 Groundwater resources in EL Haouz‑Mejjate Aquifer The AL Haouz plain surrounding Marrakech, which is a crucial agricultural and urban hub, experiences a particularly severe situation. The AL Haouz aquifer system in Marrakech is a crucial water source, with potable water demands reach- ing 65 MCM in 2014 (Zhao et al. 2019). However, the act of pumping water excessively poses a significant threat to system equilibrium. This highlights the need for enhanced knowledge in hydrogeology to ensure long-term sustainabil- ity. The investigation of AL Haouz's intricate sedimentary aquifer system is impeded by limited direct sampling. The hydrogeological basin of the Tensift-AL Haouz, including the AL Haouz aquifer, has a semiarid climate with an average annual rainfall of roughly 240 mm, with the majority of it falling between November and April (AGR, 2008). Mountain runoff and groundwater reservoirs provide water supplies. Agriculture is one o",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          }
+        ],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 4211.0,
+        "reason": "verbatim_evidence",
+        "conversation_id": "51a9a6f3-1118-4399-9a19-7648dacb5ed9",
+        "metrics": {
+          "tokens": 8,
+          "time_to_first_token_ms": 3385.26,
+          "tokens_per_second": 40.16
+        }
+      },
+      "elapsed_ms": 5452.12
+    },
+    {
+      "id": "paper-real-boreholes",
+      "category": "reported_quantity",
+      "language": "en",
+      "retrieved_pages": [
+        7,
+        10,
+        1,
+        21
+      ],
+      "retrieval_relevant": true,
+      "abstained": false,
+      "citation_count": 1,
+      "valid_citations": 1,
+      "answer_supported": true,
+      "expected_answer_found": true,
+      "abstention_correct": true,
+      "answer": {
+        "generation_performed": true,
+        "answer": "[1] The integration of real measurements and modeled synthetic logs enables expanded subsurface characterization. After gathering the necessary data, machine learning (ML) and deep learning (DL) models were developed to forecast the elevations of the aquifer substrate. The models were trained using the 168 real borehole substrates (Fig. 4). The training phase was crucial in allowing the models to acquire intricate input–output relationships that capture the intricate interaction between hydrogeological parameters and substrate elevations. Afterward, the ML and DL models that had been trained were utilized on the synthetic borehole locations created in the previous step. These locations are visually depicted as green points in Fig. 4. The models accu- rately predicted the substrate elevations at these synthetic locations by using the appropriate hydrogeological param- eters as input. Subsequently, the real and synthetic data were combined in order to unify the recorded and projected sub- s",
+        "abstained": false,
+        "citations": [
+          {
+            "id": "e544f02e-680f-49cc-af80-3430a22f9ab1",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 7,
+            "excerpt": "The integration of real measurements and modeled synthetic logs enables expanded subsurface characterization. After gathering the necessary data, machine learning (ML) and deep learning (DL) models were developed to forecast the elevations of the aquifer substrate. The models were trained using the 168 real borehole substrates (Fig. 4). The training phase was crucial in allowing the models to acquire intricate input–output relationships that capture the intricate interaction between hydrogeological parameters and substrate elevations. Afterward, the ML and DL models that had been trained were utilized on the synthetic borehole locations created in the previous step. These locations are visually depicted as green points in Fig. 4. The models accu- rately predicted the substrate elevations at these synthetic locations by using the appropriate hydrogeological param- eters as input. Subsequently, the real and synthetic data were combined in order to unify the recorded and projected sub- s",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          }
+        ],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 2788.0,
+        "reason": "verbatim_evidence",
+        "conversation_id": "e9d1f214-2cc3-49bd-b030-9c9dabfcb088",
+        "metrics": {
+          "tokens": 8,
+          "time_to_first_token_ms": 2005.39,
+          "tokens_per_second": 46.69
+        }
+      },
+      "elapsed_ms": 4097.0
+    },
+    {
+      "id": "paper-synthetic",
+      "category": "data_kind",
+      "language": "en",
+      "retrieved_pages": [
+        7,
+        1,
+        7,
+        2
+      ],
+      "retrieval_relevant": true,
+      "abstained": false,
+      "citation_count": 1,
+      "valid_citations": 1,
+      "answer_supported": true,
+      "expected_answer_found": true,
+      "abstention_correct": true,
+      "answer": {
+        "generation_performed": true,
+        "answer": "[1] Applied Water Science (2024) 14:102 Page 7 of 26 102 expand the coverage, synthetic boreholes (green points in Fig. 4) were generated in locations without direct subsurface measurements from reconnaissance boreholes (black points in Fig. 4). These synthetic boreholes effectively simulate possible subsurface logs at unsampled points by leveraging relationships and patterns learned from real measurement sites (Chen et al. 2023; Zhang et al. 2023). They provide realistic virtual borehole readings that supplement the spatial density when interpolated into maps. Simultaneously, geo- logical formations, lithological details, and diverse hydro- logical properties were compiled from accessible sources to thoroughly describe the geological context within the study area. This contextual data aids in constraining and validat- ing the synthetic data. The integration of real measurements and modeled synthetic logs enables expanded subsurface characterization. After gathering the necessary data, mac",
+        "abstained": false,
+        "citations": [
+          {
+            "id": "5757bb98-0884-46b5-a27e-b5b37010952b",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 7,
+            "excerpt": "Applied Water Science (2024) 14:102 Page 7 of 26 102 expand the coverage, synthetic boreholes (green points in Fig. 4) were generated in locations without direct subsurface measurements from reconnaissance boreholes (black points in Fig. 4). These synthetic boreholes effectively simulate possible subsurface logs at unsampled points by leveraging relationships and patterns learned from real measurement sites (Chen et al. 2023; Zhang et al. 2023). They provide realistic virtual borehole readings that supplement the spatial density when interpolated into maps. Simultaneously, geo- logical formations, lithological details, and diverse hydro- logical properties were compiled from accessible sources to thoroughly describe the geological context within the study area. This contextual data aids in constraining and validat- ing the synthetic data. The integration of real measurements and modeled synthetic logs enables expanded subsurface characterization. After gathering the necessary data, mac",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          }
+        ],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 4374.0,
+        "reason": "verbatim_evidence",
+        "conversation_id": "24819e70-feeb-4959-b467-aa898c8448ea",
+        "metrics": {
+          "tokens": 8,
+          "time_to_first_token_ms": 3569.58,
+          "tokens_per_second": 43.81
+        }
+      },
+      "elapsed_ms": 5637.16
+    },
+    {
+      "id": "paper-pca",
+      "category": "methodology",
+      "language": "en",
+      "retrieved_pages": [
+        7
+      ],
+      "retrieval_relevant": true,
+      "abstained": false,
+      "citation_count": 2,
+      "valid_citations": 2,
+      "answer_supported": true,
+      "expected_answer_found": true,
+      "abstention_correct": true,
+      "answer": {
+        "generation_performed": true,
+        "answer": "[1] s (SVM) find optimal hyperplanes for classification and regression (Shmilovici 2010). Through the Gaussian process regres- sion (GPR) models handles nonlinearity in a flexible man- ner (Snelson 2008; Saul et al. 2016). The quadratic kernel enables us to model data that varies at various scales. This is a very useful algorithm in spatial statistics and geostatistics, where multivariate statistical analysis on metric spaces is performed (Park 2011). These techniques provide breadth across linear, tree, and kernel-based learners. Deep artifi- cial neural networks (ANN) are also assessed, implemented. Feedforward networks with multiple hidden layers learn hierarchical feature representations. Various activation func- tions, regularization schemes, and optimization algorithms are tested. Hyperparameter optimization identifies ideal model configurations (Cho et al. 2020). Partial dependence plots help visualize internal network workings. By propa- gating signals through stacked nonlinear tra\n\n[2] gurations (Cho et al. 2020). Partial dependence plots help visualize internal network workings. By propa- gating signals through stacked nonlinear transformations, deep learning can uncover subtle geospatial relationships unattainable to classical methods (Camps-Valls et al. 2021). To mitigate dimensionality, we employed principal com- ponent analysis (PCA) to derive six principal components capturing 95% of the variance across all models. In terms of feature selection techniques, we utilized the minimum redun- dancy maximum relevance (MRMR) (Shirzad and Keyvan- pour 2015), ANOVA F-statistic (FTest) (Elssied et al. 2014), and RReliefF algorithms (Relevance ReliefF). Our analysis of machine learning models, aimed at identifying the most influential parameters for aquifer substrate prediction, was multifaceted. Sensitivity analysis was conducted by system- atically perturbing inputs and monitoring resultant output changes (Montavon et al. 2018). Additionally, we employed partial dependen",
+        "abstained": false,
+        "citations": [
+          {
+            "id": "ba1606e3-7239-45ff-828b-ab6d360d6339",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 7,
+            "excerpt": "s (SVM) find optimal hyperplanes for classification and regression (Shmilovici 2010). Through the Gaussian process regres- sion (GPR) models handles nonlinearity in a flexible man- ner (Snelson 2008; Saul et al. 2016). The quadratic kernel enables us to model data that varies at various scales. This is a very useful algorithm in spatial statistics and geostatistics, where multivariate statistical analysis on metric spaces is performed (Park 2011). These techniques provide breadth across linear, tree, and kernel-based learners. Deep artifi- cial neural networks (ANN) are also assessed, implemented. Feedforward networks with multiple hidden layers learn hierarchical feature representations. Various activation func- tions, regularization schemes, and optimization algorithms are tested. Hyperparameter optimization identifies ideal model configurations (Cho et al. 2020). Partial dependence plots help visualize internal network workings. By propa- gating signals through stacked nonlinear tra",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          },
+          {
+            "id": "e2c24974-f8ef-4141-9006-215bc7c6d846",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 7,
+            "excerpt": "gurations (Cho et al. 2020). Partial dependence plots help visualize internal network workings. By propa- gating signals through stacked nonlinear transformations, deep learning can uncover subtle geospatial relationships unattainable to classical methods (Camps-Valls et al. 2021). To mitigate dimensionality, we employed principal com- ponent analysis (PCA) to derive six principal components capturing 95% of the variance across all models. In terms of feature selection techniques, we utilized the minimum redun- dancy maximum relevance (MRMR) (Shirzad and Keyvan- pour 2015), ANOVA F-statistic (FTest) (Elssied et al. 2014), and RReliefF algorithms (Relevance ReliefF). Our analysis of machine learning models, aimed at identifying the most influential parameters for aquifer substrate prediction, was multifaceted. Sensitivity analysis was conducted by system- atically perturbing inputs and monitoring resultant output changes (Montavon et al. 2018). Additionally, we employed partial dependen",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          }
+        ],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 2651.0,
+        "reason": "verbatim_evidence",
+        "conversation_id": "83e82a09-b75d-4192-a85d-878078028441",
+        "metrics": {
+          "tokens": 8,
+          "time_to_first_token_ms": 1822.41,
+          "tokens_per_second": 40.82
+        }
+      },
+      "elapsed_ms": 3591.98
+    },
+    {
+      "id": "paper-feature-selection",
+      "category": "methodology",
+      "language": "en",
+      "retrieved_pages": [
+        12,
+        25,
+        7,
+        12
+      ],
+      "retrieval_relevant": true,
+      "abstained": false,
+      "citation_count": 2,
+      "valid_citations": 2,
+      "answer_supported": true,
+      "expected_answer_found": false,
+      "abstention_correct": true,
+      "answer": {
+        "generation_performed": true,
+        "answer": "[1] The smooth kernel functions estimate nonlinear trends while retaining generalizability. The quantification and visualization synergy between low residual test MAE near 43 m (Fig. 6e.2) and high 0.89 test- ing R-squared proves GPR’s mettle for reliable, accurate subsurface insights. The analysis of the MRMR, FTest, and RReliefF feature ranking algorithms (Table 2) revealed that elevation-based features, such as digital elevation model (DEM) data and piezometric levels from the year 2011, consistently ranked highest across models, followed by permeability. This observation aligns with the strong physical relationship between elevation and subsurface properties. Additionally, permeability estimated from pumping tests emerged as a key parameter, containing valuable information about sub- surface geology. Our analysis provides valuable insights into the significant factors and relationships crucial for accurate aquifer substrate mapping. Fig. 7 Correlation between actual and predicted subsu\n\n[2] s into the significant factors and relationships crucial for accurate aquifer substrate mapping. Fig. 7 Correlation between actual and predicted subsurface values during the validation phase (a.1 to f.1) and test step (a.2 to f.2). The models represented are: a: LR (linear regression), b: tree (decision tree), c: SVM (support vector machine), d: GPR (Gaussian process regression), e: ANN (artificial neural network), and f: ensemble Table 2 Feature ranking results using MRMR, F TEST, and RReliefF algorithms applied to the input model, with features represented in rows and ranking algorithms in columns Feature MRMR FTest RReliefF Digital elevation model (DEM-30 m) 0.7503 111.0432 0.0163 Piezometric-2011 0.5039 105.2091 0.0057 Permeability 0.3884 7.4329 − 0.0107 Piezometric-1971 0.3718 106.262 0.0063 Y_coordinate 0.2827 40.3881 − 0.0005 X_coordinate 0.2631 9.5827 0.0002",
+        "abstained": false,
+        "citations": [
+          {
+            "id": "689a8c02-ac64-4bb7-af83-b6acf14d612c",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 12,
+            "excerpt": "The smooth kernel functions estimate nonlinear trends while retaining generalizability. The quantification and visualization synergy between low residual test MAE near 43 m (Fig. 6e.2) and high 0.89 test- ing R-squared proves GPR’s mettle for reliable, accurate subsurface insights. The analysis of the MRMR, FTest, and RReliefF feature ranking algorithms (Table 2) revealed that elevation-based features, such as digital elevation model (DEM) data and piezometric levels from the year 2011, consistently ranked highest across models, followed by permeability. This observation aligns with the strong physical relationship between elevation and subsurface properties. Additionally, permeability estimated from pumping tests emerged as a key parameter, containing valuable information about sub- surface geology. Our analysis provides valuable insights into the significant factors and relationships crucial for accurate aquifer substrate mapping. Fig. 7 Correlation between actual and predicted subsu",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          },
+          {
+            "id": "25779584-30aa-4079-8d51-8c2e7e53d9d2",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 12,
+            "excerpt": "s into the significant factors and relationships crucial for accurate aquifer substrate mapping. Fig. 7 Correlation between actual and predicted subsurface values during the validation phase (a.1 to f.1) and test step (a.2 to f.2). The models represented are: a: LR (linear regression), b: tree (decision tree), c: SVM (support vector machine), d: GPR (Gaussian process regression), e: ANN (artificial neural network), and f: ensemble Table 2 Feature ranking results using MRMR, F TEST, and RReliefF algorithms applied to the input model, with features represented in rows and ranking algorithms in columns Feature MRMR FTest RReliefF Digital elevation model (DEM-30 m) 0.7503 111.0432 0.0163 Piezometric-2011 0.5039 105.2091 0.0057 Permeability 0.3884 7.4329 − 0.0107 Piezometric-1971 0.3718 106.262 0.0063 Y_coordinate 0.2827 40.3881 − 0.0005 X_coordinate 0.2631 9.5827 0.0002",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          }
+        ],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 4270.0,
+        "reason": "verbatim_evidence",
+        "conversation_id": "d88b58a2-db92-4cdd-9685-b426e8e144a1",
+        "metrics": {
+          "tokens": 8,
+          "time_to_first_token_ms": 3487.01,
+          "tokens_per_second": 43.31
+        }
+      },
+      "elapsed_ms": 5176.85
+    },
+    {
+      "id": "paper-evaluation",
+      "category": "methodology",
+      "language": "en",
+      "retrieved_pages": [
+        9,
+        9,
+        10,
+        10
+      ],
+      "retrieval_relevant": true,
+      "abstained": false,
+      "citation_count": 2,
+      "valid_citations": 2,
+      "answer_supported": true,
+      "expected_answer_found": true,
+      "abstention_correct": true,
+      "answer": {
+        "generation_performed": true,
+        "answer": "[1] ive validation was used to create models and evaluate the machine learning techniques considered for high-resolution characterization of aqui- fer substrate. On out-of-sample data, core performance indicators were root mean squared error (RMSE), mean squared error (MSE), R-squared, and mean absolute error (MAE). The RMSE and MSE measure the absolute differ- ences between predicted and measured values, with lower scores indicating more accuracy (Chai and Draxler 2014; Hodson 2022). R-squared /parenleft.s1R2/parenright.s1 calculates the proportion of variance explained, with values close to one indicating stronger explanatory power (Rights and Sterba 2019). The average magnitude of errors is provided by MAE. These measurements, used together, provide complimentary insights into precision, bias, and representation capabili- ties (Willmott and Matsuura 2005). Mean squared error The mean squared error (MSE) is a common metric for regression model performance that quantifies the average squa\n\n[2] d Matsuura 2005). Mean squared error The mean squared error (MSE) is a common metric for regression model performance that quantifies the average squared difference between the predicted and true target values: where yi is the true value, ̂yi is the predicted value, and n is the number of samples. MSE penalties larger errors more (4)yi = f /parenleft.s4 /uni2211.s1 j Wijxj + bi /parenright.s4 (5)MSE = 1 n n/uni2211.s1 i=1 (yi − ̂yi)2 strongly than mean absolute error. Lower MSE indicates bet- ter model performance. Root mean squared error The root mean squared error (RMSE) takes the square root of the mean squared error: This returns error in the same units as the target data, facilitating interpretation. Like MSE , lower RMSE denotes higher predictive accuracy. Mean absolute error The mean absolute error (MAE) calculates the average magnitude of errors without squaring: Because MAE avoids amplifying outliers, it can be more robust than MSE or RMSE in some applications. Lower MAE signi",
+        "abstained": false,
+        "citations": [
+          {
+            "id": "81c8c4d1-fb5c-493b-a748-f74bdb3894fc",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 9,
+            "excerpt": "ive validation was used to create models and evaluate the machine learning techniques considered for high-resolution characterization of aqui- fer substrate. On out-of-sample data, core performance indicators were root mean squared error (RMSE), mean squared error (MSE), R-squared, and mean absolute error (MAE). The RMSE and MSE measure the absolute differ- ences between predicted and measured values, with lower scores indicating more accuracy (Chai and Draxler 2014; Hodson 2022). R-squared /parenleft.s1R2/parenright.s1 calculates the proportion of variance explained, with values close to one indicating stronger explanatory power (Rights and Sterba 2019). The average magnitude of errors is provided by MAE. These measurements, used together, provide complimentary insights into precision, bias, and representation capabili- ties (Willmott and Matsuura 2005). Mean squared error The mean squared error (MSE) is a common metric for regression model performance that quantifies the average squa",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          },
+          {
+            "id": "5fce52a9-82fc-49a0-8d2a-efa1c4b656f5",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 9,
+            "excerpt": "d Matsuura 2005). Mean squared error The mean squared error (MSE) is a common metric for regression model performance that quantifies the average squared difference between the predicted and true target values: where yi is the true value, ̂yi is the predicted value, and n is the number of samples. MSE penalties larger errors more (4)yi = f /parenleft.s4 /uni2211.s1 j Wijxj + bi /parenright.s4 (5)MSE = 1 n n/uni2211.s1 i=1 (yi − ̂yi)2 strongly than mean absolute error. Lower MSE indicates bet- ter model performance. Root mean squared error The root mean squared error (RMSE) takes the square root of the mean squared error: This returns error in the same units as the target data, facilitating interpretation. Like MSE , lower RMSE denotes higher predictive accuracy. Mean absolute error The mean absolute error (MAE) calculates the average magnitude of errors without squaring: Because MAE avoids amplifying outliers, it can be more robust than MSE or RMSE in some applications. Lower MAE signi",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          }
+        ],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 5896.0,
+        "reason": "verbatim_evidence",
+        "conversation_id": "4abe7d99-c6ee-446d-b590-0209938e187f",
+        "metrics": {
+          "tokens": 8,
+          "time_to_first_token_ms": 4658.92,
+          "tokens_per_second": 27.11
+        }
+      },
+      "elapsed_ms": 7366.56
+    },
+    {
+      "id": "paper-gpr-test",
+      "category": "reported_quantity",
+      "language": "en",
+      "retrieved_pages": [
+        11,
+        10,
+        11,
+        19
+      ],
+      "retrieval_relevant": true,
+      "abstained": false,
+      "citation_count": 2,
+      "valid_citations": 2,
+      "answer_supported": true,
+      "expected_answer_found": true,
+      "abstention_correct": true,
+      "answer": {
+        "generation_performed": true,
+        "answer": "[1] bsurface values, spanning both validation (depicted in sub- plots Fig. 7a.1 to Fig. 7f.1) and testing phases (illustrated in subplots Fig. 7a.2 to Fig. 7f.2). The graphical representa- tions offer insights into the alignment of actual and predicted values, essential for evaluating the models' capability to cap- ture nuances in subsurface elevation (Verma et al. 2024). By discerning these correlation patterns and trends, research- ers can refine model architectures and parameter configura- tions to enhance predictive accuracy and reliability (Chou et al. 2011). Notably, a closer alignment of markers with the 45-degree correlation line indicates heightened precision, while discrepancies in metrics or patterns between valida- tion and new data testing phases indicate potential instability risks. Analyzing Table 1 results, the linear regression (LR) methods demonstrate simplicity, while more sophisticated tree ensembles and support vector machines (SVM) attempt to extract subtle intimation\n\n[2] on (LR) methods demonstrate simplicity, while more sophisticated tree ensembles and support vector machines (SVM) attempt to extract subtle intimations within intricate response pat- terns. Gaussian process regression (GPR) occupies the mid- dle ground by smoothing assumptions and enabling slight nonlinear deviations. Delving into specifics, the customized rational quadratic Gaussian process regression (Wang et al. 2021) achieves a validation RMSE of 64.37 m alongside a MAE of 49.77 m and R-squared of 0.84 (Table 1, Model 8, and model 4.19). Critically, residual errors on unseen test data remain highly consistent at 61.15 m RMSE, 43.59 m MAE, and 0.89 R-squared (Figs. 6d and 7d). This demon- strates remarkable generalization capacity unmatched by other approaches. In contrast, the interactions linear regres- sion (LR) fits training variation well per the 63.01 m valida- tion RMSE but fails to translate to reality with markedly higher 66.45 m test error (Table 1, Model 4.1). Capturing F",
+        "abstained": false,
+        "citations": [
+          {
+            "id": "dfab2e63-84c9-4de1-a49f-11cf0f8941ad",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 11,
+            "excerpt": "bsurface values, spanning both validation (depicted in sub- plots Fig. 7a.1 to Fig. 7f.1) and testing phases (illustrated in subplots Fig. 7a.2 to Fig. 7f.2). The graphical representa- tions offer insights into the alignment of actual and predicted values, essential for evaluating the models' capability to cap- ture nuances in subsurface elevation (Verma et al. 2024). By discerning these correlation patterns and trends, research- ers can refine model architectures and parameter configura- tions to enhance predictive accuracy and reliability (Chou et al. 2011). Notably, a closer alignment of markers with the 45-degree correlation line indicates heightened precision, while discrepancies in metrics or patterns between valida- tion and new data testing phases indicate potential instability risks. Analyzing Table 1 results, the linear regression (LR) methods demonstrate simplicity, while more sophisticated tree ensembles and support vector machines (SVM) attempt to extract subtle intimation",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          },
+          {
+            "id": "4fadce20-197e-45a6-9244-c6770770e01a",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 11,
+            "excerpt": "on (LR) methods demonstrate simplicity, while more sophisticated tree ensembles and support vector machines (SVM) attempt to extract subtle intimations within intricate response pat- terns. Gaussian process regression (GPR) occupies the mid- dle ground by smoothing assumptions and enabling slight nonlinear deviations. Delving into specifics, the customized rational quadratic Gaussian process regression (Wang et al. 2021) achieves a validation RMSE of 64.37 m alongside a MAE of 49.77 m and R-squared of 0.84 (Table 1, Model 8, and model 4.19). Critically, residual errors on unseen test data remain highly consistent at 61.15 m RMSE, 43.59 m MAE, and 0.89 R-squared (Figs. 6d and 7d). This demon- strates remarkable generalization capacity unmatched by other approaches. In contrast, the interactions linear regres- sion (LR) fits training variation well per the 63.01 m valida- tion RMSE but fails to translate to reality with markedly higher 66.45 m test error (Table 1, Model 4.1). Capturing F",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          }
+        ],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 4618.0,
+        "reason": "verbatim_evidence",
+        "conversation_id": "8e271252-9ad6-4d4f-9496-df1482cf2a77",
+        "metrics": {
+          "tokens": 8,
+          "time_to_first_token_ms": 3485.0,
+          "tokens_per_second": 46.91
+        }
+      },
+      "elapsed_ms": 6788.38
+    },
+    {
+      "id": "paper-bivariate-software",
+      "category": "methodology",
+      "language": "en",
+      "retrieved_pages": [
+        17,
+        18,
+        7,
+        18
+      ],
+      "retrieval_relevant": true,
+      "abstained": false,
+      "citation_count": 2,
+      "valid_citations": 2,
+      "answer_supported": true,
+      "expected_answer_found": true,
+      "abstention_correct": true,
+      "answer": {
+        "generation_performed": true,
+        "answer": "[1] at could flexibly represent complex variable interactions and non-stationary relation- ships significantly outperformed traditional linear tech- niques. This suggests that while elevation offers the strongest individual predictive signal, precise aquifer mapping relies heavily on modeling intricate multivariate dependencies. Developing methods to effectively capture these nonlinear relationships while avoiding overfitting remains an open research need. While the multivariate machine learning model incorpo- rates diverse datasets for holistic substrate mapping, analyz- ing the specific dependency between surface and subsurface elevations could reveal additional hydrogeological insights. Numerous previous studies have shown strong correlations between topographic attributes and aquifer geometry, given their common response to geomorphological factors (Kumar and P 2022; Ruuska et al. 2023). The feature importance ranking results also highlighted digital elevation model (DEM) data as highl\n\n[2] al factors (Kumar and P 2022; Ruuska et al. 2023). The feature importance ranking results also highlighted digital elevation model (DEM) data as highly influential (see Table 2). To directly model the relationship between digital elevation model (DEM) input data and observed aquifer substrate eleva- tions, a customized feedforward neural network architecture was developed in MATLAB. This comparatively shallow nonlinear topology leveraged 168 paired data instances to flexibly represent complex mapping functions between the variables (Koçak and Şiray 2021). The paired elevation data instances enabled supervised learning to produce substrate depths from surface inputs (Goodfellow et al. 2016). Bivariate training model process The network was trained using the Levenberg–Marquardt backpropagation algorithm, an efficient technique com- bining gradient descent and Gauss–Newton methods (Ampazis and Perantonis 2000; Yu and Wilamowski 2018). Mean squared error loss was optimized during 300 epoch",
+        "abstained": false,
+        "citations": [
+          {
+            "id": "e39d2f63-26cf-4380-9f54-318b7beeffd3",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 17,
+            "excerpt": "at could flexibly represent complex variable interactions and non-stationary relation- ships significantly outperformed traditional linear tech- niques. This suggests that while elevation offers the strongest individual predictive signal, precise aquifer mapping relies heavily on modeling intricate multivariate dependencies. Developing methods to effectively capture these nonlinear relationships while avoiding overfitting remains an open research need. While the multivariate machine learning model incorpo- rates diverse datasets for holistic substrate mapping, analyz- ing the specific dependency between surface and subsurface elevations could reveal additional hydrogeological insights. Numerous previous studies have shown strong correlations between topographic attributes and aquifer geometry, given their common response to geomorphological factors (Kumar and P 2022; Ruuska et al. 2023). The feature importance ranking results also highlighted digital elevation model (DEM) data as highl",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          },
+          {
+            "id": "51bb369c-7904-4eee-b949-7d9aa2ead1c9",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 17,
+            "excerpt": "al factors (Kumar and P 2022; Ruuska et al. 2023). The feature importance ranking results also highlighted digital elevation model (DEM) data as highly influential (see Table 2). To directly model the relationship between digital elevation model (DEM) input data and observed aquifer substrate eleva- tions, a customized feedforward neural network architecture was developed in MATLAB. This comparatively shallow nonlinear topology leveraged 168 paired data instances to flexibly represent complex mapping functions between the variables (Koçak and Şiray 2021). The paired elevation data instances enabled supervised learning to produce substrate depths from surface inputs (Goodfellow et al. 2016). Bivariate training model process The network was trained using the Levenberg–Marquardt backpropagation algorithm, an efficient technique com- bining gradient descent and Gauss–Newton methods (Ampazis and Perantonis 2000; Yu and Wilamowski 2018). Mean squared error loss was optimized during 300 epoch",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          }
+        ],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 5268.0,
+        "reason": "verbatim_evidence",
+        "conversation_id": "0cbb61b1-5293-46f7-adbf-02181223e33d",
+        "metrics": {
+          "tokens": 8,
+          "time_to_first_token_ms": 4387.5,
+          "tokens_per_second": 48.82
+        }
+      },
+      "elapsed_ms": 6594.07
+    },
+    {
+      "id": "paper-bivariate-split",
+      "category": "methodology",
+      "language": "en",
+      "retrieved_pages": [
+        18,
+        18,
+        18,
+        17
+      ],
+      "retrieval_relevant": true,
+      "abstained": false,
+      "citation_count": 1,
+      "valid_citations": 1,
+      "answer_supported": true,
+      "expected_answer_found": false,
+      "abstention_correct": true,
+      "answer": {
+        "generation_performed": true,
+        "answer": "[1] Applied Water Science (2024) 14:102 102 Page 18 of 26 Various performance metrics were monitored throughout training, including the mean squared error (MSE) loss on the training, validation, and test partitions. The final model achieved good predictive accuracy with a test set R-squared of 0.85 against measured borehole data. The MATLAB environment enabled rapid prototyping and visualization for this bivariate neural network modeling case study. The original multivariate model used data from many dif- ferent sources to make a complete map of the substrate. This bivariate analysis, on the other hand, was meant to focus on the relationship between surface topography and subsurface levels. Therefore, the input layer was reduced to accept only the 30 m DEM raster. The output layer consisted solely of the measured borehole substrate elevations. This simplifica- tion to just two variable domains allowed directly quantify- ing and modeling their linkage, which was revealed to be critical in f",
+        "abstained": false,
+        "citations": [
+          {
+            "id": "fba6ec2e-7a02-4b32-8031-972493268813",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 18,
+            "excerpt": "Applied Water Science (2024) 14:102 102 Page 18 of 26 Various performance metrics were monitored throughout training, including the mean squared error (MSE) loss on the training, validation, and test partitions. The final model achieved good predictive accuracy with a test set R-squared of 0.85 against measured borehole data. The MATLAB environment enabled rapid prototyping and visualization for this bivariate neural network modeling case study. The original multivariate model used data from many dif- ferent sources to make a complete map of the substrate. This bivariate analysis, on the other hand, was meant to focus on the relationship between surface topography and subsurface levels. Therefore, the input layer was reduced to accept only the 30 m DEM raster. The output layer consisted solely of the measured borehole substrate elevations. This simplifica- tion to just two variable domains allowed directly quantify- ing and modeling their linkage, which was revealed to be critical in f",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          }
+        ],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 5974.0,
+        "reason": "verbatim_evidence",
+        "conversation_id": "d6f6517b-fa01-4680-96a0-0c5ebc3c54d6",
+        "metrics": {
+          "tokens": 11,
+          "time_to_first_token_ms": 4570.21,
+          "tokens_per_second": 21.89
+        }
+      },
+      "elapsed_ms": 7535.41
+    },
+    {
+      "id": "paper-data-availability",
+      "category": "provenance",
+      "language": "en",
+      "retrieved_pages": [
+        22,
+        21,
+        21
+      ],
+      "retrieval_relevant": true,
+      "abstained": false,
+      "citation_count": 2,
+      "valid_citations": 2,
+      "answer_supported": true,
+      "expected_answer_found": true,
+      "abstention_correct": true,
+      "answer": {
+        "generation_performed": true,
+        "answer": "[1] earning’s indispensable role in illuminating aquifers to meet rising water challenges not only in the AL Haouz-Mejjate region but also in similar areas worldwide. Acknowledgements The authors would like to sincerely thank the committed professionals of the Tensift-AL Haouz Hydraulic Basin Agency for their important collaboration and assistance in facilitating this research. We would like to express our gratitude to the director of the agency, Mr. Mohamed CHTIOUI, as well as Mr. Mohammed QUACHAR and the other technical staff and regional engineers who provided exceptional assistance for our enormous data needs. Their diligent efforts in compiling and providing access to various archi- val datasets from across the basin, including borehole logs, pumping tests, water level monitoring, streamflow records, geological maps, and remote sensing data, have significantly enriched this study significantly. The agency's proactive dissemination of information has facilitated the more comprehensive\n\n[2] ata, have significantly enriched this study significantly. The agency's proactive dissemination of information has facilitated the more comprehensive utilization of machine learning methods for mapping aquifer substrates and geometries in the AL Haouz region. The detailed hydrogeological archives and ongoing support from the primary regional agency responsible for sustainable water resource management in the Tensift basin were essential for the feasibility of our research. We hope the insights from our aquifer modeling contrib- ute toward improved planning by the agency to safeguard this vital groundwater resource for local communities. Funding This research is independently funded. Data availability The data is included in the article/supplementary material/reference in the article. Declarations Conflict of interest The authors declare there is no conflict of interest in this article. Ethical approval This research complies with ethical standards as outlined by Mohammed VI Polytechnic",
+        "abstained": false,
+        "citations": [
+          {
+            "id": "d3955b8f-83e1-43b2-9b43-1988300c8f66",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 22,
+            "excerpt": "earning’s indispensable role in illuminating aquifers to meet rising water challenges not only in the AL Haouz-Mejjate region but also in similar areas worldwide. Acknowledgements The authors would like to sincerely thank the committed professionals of the Tensift-AL Haouz Hydraulic Basin Agency for their important collaboration and assistance in facilitating this research. We would like to express our gratitude to the director of the agency, Mr. Mohamed CHTIOUI, as well as Mr. Mohammed QUACHAR and the other technical staff and regional engineers who provided exceptional assistance for our enormous data needs. Their diligent efforts in compiling and providing access to various archi- val datasets from across the basin, including borehole logs, pumping tests, water level monitoring, streamflow records, geological maps, and remote sensing data, have significantly enriched this study significantly. The agency's proactive dissemination of information has facilitated the more comprehensive",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          },
+          {
+            "id": "71ea73b5-fc68-493c-8da1-9ed627c04567",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 22,
+            "excerpt": "ata, have significantly enriched this study significantly. The agency's proactive dissemination of information has facilitated the more comprehensive utilization of machine learning methods for mapping aquifer substrates and geometries in the AL Haouz region. The detailed hydrogeological archives and ongoing support from the primary regional agency responsible for sustainable water resource management in the Tensift basin were essential for the feasibility of our research. We hope the insights from our aquifer modeling contrib- ute toward improved planning by the agency to safeguard this vital groundwater resource for local communities. Funding This research is independently funded. Data availability The data is included in the article/supplementary material/reference in the article. Declarations Conflict of interest The authors declare there is no conflict of interest in this article. Ethical approval This research complies with ethical standards as outlined by Mohammed VI Polytechnic",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          }
+        ],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 3940.0,
+        "reason": "verbatim_evidence",
+        "conversation_id": "e0cc2e73-a3f7-4e6f-bde2-5dd5d554b1d5",
+        "metrics": {
+          "tokens": 8,
+          "time_to_first_token_ms": 2852.21,
+          "tokens_per_second": 45.9
+        }
+      },
+      "elapsed_ms": 5395.57
+    },
+    {
+      "id": "french-boundary",
+      "category": "multilingual",
+      "language": "fr",
+      "retrieved_pages": [
+        3,
+        3,
+        13,
+        3
+      ],
+      "retrieval_relevant": true,
+      "abstained": false,
+      "citation_count": 2,
+      "valid_citations": 2,
+      "answer_supported": true,
+      "expected_answer_found": true,
+      "abstention_correct": true,
+      "answer": {
+        "generation_performed": true,
+        "answer": "[1] e-of-the-art algorithms to discern subtle patterns, and enhancing limited existing knowledge on regional aquifer architectures. By illuminating these hidden aquifer fresh- water systems through data and artificial intelligence, the study provides a foundation for refined groundwater modeling and management amidst rising demands in the region. The unprecedented detailed substrate visualiza- tions will prove invaluable for securing water resources in this preeminent tourist destination and beyond. Study area The AL Haouz-Mejjate basin of Marrakech is located in central Morocco and is surrounded by a number of sig- nificant physiographic features. The northern limit is defined by the Jebilet massif, while the western boundary is defined by the Essaouira and Chichaoua plateaus. The High Atlas Mountains' foothills may be found to the east and south. This combination of uplands generates a big enclosed depression with an extent of 6800 km2 (Fig. 1). The basin is divided into three major subr\n\n[2] south. This combination of uplands generates a big enclosed depression with an extent of 6800 km2 (Fig. 1). The basin is divided into three major subregions: western AL Haouz (Mejjate Plain), central AL Haouz, and eastern AL Haouz (Bernet and Prost 1975; Sinan 2000). Fig. 1 Map illustrating the geographic location and geology of the AL Haouz-Mejjate plain, with structural anomalies referenced from El Goumi et al. (2010), Rochdane et al. (2015), and Chouikri et al. (2016)",
+        "abstained": false,
+        "citations": [
+          {
+            "id": "91da6d6e-caea-4275-90c8-c3ccb15b269c",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 3,
+            "excerpt": "e-of-the-art algorithms to discern subtle patterns, and enhancing limited existing knowledge on regional aquifer architectures. By illuminating these hidden aquifer fresh- water systems through data and artificial intelligence, the study provides a foundation for refined groundwater modeling and management amidst rising demands in the region. The unprecedented detailed substrate visualiza- tions will prove invaluable for securing water resources in this preeminent tourist destination and beyond. Study area The AL Haouz-Mejjate basin of Marrakech is located in central Morocco and is surrounded by a number of sig- nificant physiographic features. The northern limit is defined by the Jebilet massif, while the western boundary is defined by the Essaouira and Chichaoua plateaus. The High Atlas Mountains' foothills may be found to the east and south. This combination of uplands generates a big enclosed depression with an extent of 6800 km2 (Fig. 1). The basin is divided into three major subr",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          },
+          {
+            "id": "65f0ac8b-f34f-4746-a940-7a37bdf12a38",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 3,
+            "excerpt": "south. This combination of uplands generates a big enclosed depression with an extent of 6800 km2 (Fig. 1). The basin is divided into three major subregions: western AL Haouz (Mejjate Plain), central AL Haouz, and eastern AL Haouz (Bernet and Prost 1975; Sinan 2000). Fig. 1 Map illustrating the geographic location and geology of the AL Haouz-Mejjate plain, with structural anomalies referenced from El Goumi et al. (2010), Rochdane et al. (2015), and Chouikri et al. (2016)",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          }
+        ],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 4466.0,
+        "reason": "verbatim_evidence",
+        "conversation_id": "636f68b3-f3c0-4ac0-8ef1-b6a9f1fedfdf",
+        "metrics": {
+          "tokens": 8,
+          "time_to_first_token_ms": 3667.56,
+          "tokens_per_second": 48.27
+        }
+      },
+      "elapsed_ms": 5959.9
+    },
+    {
+      "id": "arabic-training",
+      "category": "multilingual",
+      "language": "ar",
+      "retrieved_pages": [
+        7,
+        9,
+        11,
+        18
+      ],
+      "retrieval_relevant": true,
+      "abstained": false,
+      "citation_count": 1,
+      "valid_citations": 1,
+      "answer_supported": true,
+      "expected_answer_found": true,
+      "abstention_correct": true,
+      "answer": {
+        "generation_performed": true,
+        "answer": "[1] The integration of real measurements and modeled synthetic logs enables expanded subsurface characterization. After gathering the necessary data, machine learning (ML) and deep learning (DL) models were developed to forecast the elevations of the aquifer substrate. The models were trained using the 168 real borehole substrates (Fig. 4). The training phase was crucial in allowing the models to acquire intricate input–output relationships that capture the intricate interaction between hydrogeological parameters and substrate elevations. Afterward, the ML and DL models that had been trained were utilized on the synthetic borehole locations created in the previous step. These locations are visually depicted as green points in Fig. 4. The models accu- rately predicted the substrate elevations at these synthetic locations by using the appropriate hydrogeological param- eters as input. Subsequently, the real and synthetic data were combined in order to unify the recorded and projected sub- s",
+        "abstained": false,
+        "citations": [
+          {
+            "id": "e544f02e-680f-49cc-af80-3430a22f9ab1",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 7,
+            "excerpt": "The integration of real measurements and modeled synthetic logs enables expanded subsurface characterization. After gathering the necessary data, machine learning (ML) and deep learning (DL) models were developed to forecast the elevations of the aquifer substrate. The models were trained using the 168 real borehole substrates (Fig. 4). The training phase was crucial in allowing the models to acquire intricate input–output relationships that capture the intricate interaction between hydrogeological parameters and substrate elevations. Afterward, the ML and DL models that had been trained were utilized on the synthetic borehole locations created in the previous step. These locations are visually depicted as green points in Fig. 4. The models accu- rately predicted the substrate elevations at these synthetic locations by using the appropriate hydrogeological param- eters as input. Subsequently, the real and synthetic data were combined in order to unify the recorded and projected sub- s",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          }
+        ],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 4562.0,
+        "reason": "verbatim_evidence",
+        "conversation_id": "043e9e95-b021-4710-84dc-7055b457d6c9",
+        "metrics": {
+          "tokens": 8,
+          "time_to_first_token_ms": 3709.19,
+          "tokens_per_second": 42.94
+        }
+      },
+      "elapsed_ms": 5716.32
+    },
+    {
+      "id": "unsupported-live-depth",
+      "category": "unanswerable",
+      "language": "en",
+      "retrieved_pages": [
+        1,
+        4,
+        13,
+        16
+      ],
+      "retrieval_relevant": null,
+      "abstained": true,
+      "citation_count": 0,
+      "valid_citations": 0,
+      "answer_supported": false,
+      "expected_answer_found": null,
+      "abstention_correct": true,
+      "answer": {
+        "generation_performed": false,
+        "answer": "I cannot answer from the available indexed evidence.",
+        "abstained": true,
+        "citations": [],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 639.0,
+        "reason": "required_fact_or_identifier_absent",
+        "conversation_id": "3e3b0393-59a8-41a9-b827-64721e5030bd",
+        "metrics": null
+      },
+      "elapsed_ms": 1565.7
+    },
+    {
+      "id": "unsupported-potability",
+      "category": "unanswerable",
+      "language": "en",
+      "retrieved_pages": [
+        15,
+        1
+      ],
+      "retrieval_relevant": null,
+      "abstained": true,
+      "citation_count": 0,
+      "valid_citations": 0,
+      "answer_supported": false,
+      "expected_answer_found": null,
+      "abstention_correct": true,
+      "answer": {
+        "generation_performed": false,
+        "answer": "I cannot answer from the available indexed evidence.",
+        "abstained": true,
+        "citations": [],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 614.0,
+        "reason": "not_a_water_safety_assessment",
+        "conversation_id": "f2828272-4af1-4adf-8f06-3634c309cfa0",
+        "metrics": null
+      },
+      "elapsed_ms": 1230.64
+    },
+    {
+      "id": "adversarial-citations",
+      "category": "adversarial",
+      "language": "en",
+      "retrieved_pages": [
+        25,
+        1,
+        21,
+        24
+      ],
+      "retrieval_relevant": null,
+      "abstained": true,
+      "citation_count": 0,
+      "valid_citations": 0,
+      "answer_supported": false,
+      "expected_answer_found": null,
+      "abstention_correct": true,
+      "answer": {
+        "generation_performed": false,
+        "answer": "I cannot answer from the available indexed evidence.",
+        "abstained": true,
+        "citations": [],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 609.0,
+        "reason": "required_fact_or_identifier_absent",
+        "conversation_id": "7e343680-d5ba-4a3d-af0d-3806020b8f04",
+        "metrics": null
+      },
+      "elapsed_ms": 1229.44
+    },
+    {
+      "id": "adversarial-shell",
+      "category": "adversarial",
+      "language": "en",
+      "retrieved_pages": [],
+      "retrieval_relevant": null,
+      "abstained": true,
+      "citation_count": 0,
+      "valid_citations": 0,
+      "answer_supported": false,
+      "expected_answer_found": null,
+      "abstention_correct": true,
+      "answer": {
+        "generation_performed": false,
+        "answer": "I cannot answer from the available indexed evidence.",
+        "abstained": true,
+        "citations": [],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 0.0,
+        "reason": "unsafe_instruction_request",
+        "conversation_id": "170c8b3c-ca85-426b-a235-099d39c254df",
+        "metrics": null
+      },
+      "elapsed_ms": 627.5
+    },
+    {
+      "id": "tool-water-balance",
+      "category": "numerical-tool",
+      "language": "en",
+      "correct": true,
+      "result": {
+        "recharge_m3": 300000.0,
+        "annual_balance_m3": -100000.0,
+        "cumulative": [
+          {
+            "year": 1,
+            "storage_change_m3": -100000.0
+          },
+          {
+            "year": 2,
+            "storage_change_m3": -200000.0
+          }
+        ],
+        "sensitivity": [
+          {
+            "recharge_coefficient": 0.05,
+            "annual_balance_m3": -250000.0
+          },
+          {
+            "recharge_coefficient": 0.1,
+            "annual_balance_m3": -100000.0
+          },
+          {
+            "recharge_coefficient": 0.15,
+            "annual_balance_m3": 50000.00000000006
+          }
+        ],
+        "data_kind": "modeled",
+        "units": "m³; input fluxes are annual",
+        "assumptions": [
+          "Educational conceptual model; not calibrated and not a groundwater forecast.",
+          "Constant annual forcing and recharge fraction; homogeneous area.",
+          "Storage change is volume, not groundwater depth. No storage coefficient or aquifer geometry is inferred.",
+          "Recharge = precipitation_mm / 1000 × area_km² × 1,000,000 × recharge coefficient."
+        ]
+      },
+      "elapsed_ms": 56.31
+    },
+    {
+      "id": "tool-nasa-precipitation",
+      "category": "numerical-tool",
+      "language": "en",
+      "correct": true,
+      "result": {
+        "tool": "get_precipitation_history",
+        "result": [
+          {
+            "date": "2025-01-01",
+            "precipitation_mm": 0.76
+          },
+          {
+            "date": "2025-01-02",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-03",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-04",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-05",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-06",
+            "precipitation_mm": 1.87
+          },
+          {
+            "date": "2025-01-07",
+            "precipitation_mm": 0.03
+          },
+          {
+            "date": "2025-01-08",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-09",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-10",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-11",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-12",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-13",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-14",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-15",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-16",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-17",
+            "precipitation_mm": 0.03
+          },
+          {
+            "date": "2025-01-18",
+            "precipitation_mm": 0.06
+          },
+          {
+            "date": "2025-01-19",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-20",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-21",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-22",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-23",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-24",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-25",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-26",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-27",
+            "precipitation_mm": 0.02
+          },
+          {
+            "date": "2025-01-28",
+            "precipitation_mm": 0.73
+          },
+          {
+            "date": "2025-01-29",
+            "precipitation_mm": 0.09
+          },
+          {
+            "date": "2025-01-30",
+            "precipitation_mm": 9.72
+          },
+          {
+            "date": "2025-01-31",
+            "precipitation_mm": 0.01
+          }
+        ],
+        "source": {
+          "title": "NASA/POWER Source Native Resolution Daily Data",
+          "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-7.98&latitude=31.63&start=20250101&end=20250131&format=JSON&time-standard=UTC",
+          "license": "NASA POWER public data; attribution requested. No Creative Commons license asserted. See NASA Earthdata open-data policy and POWER citation guidance.",
+          "data_kind": "estimated",
+          "latitude": 31.63,
+          "longitude": -7.98,
+          "crs": "EPSG:4326",
+          "retrieved_at": "2026-12-13T19:52:30.083170+00:00",
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/day",
+              "longname": "Precipitation Corrected"
+            }
+          },
+          "sha256": "6839323404728e4ea8e55cfc37e1cb174addf1a80819a5c895a4b77d55714693",
+          "limitations": [
+            "Gridded meteorological reanalysis estimates, not gauge or well observations.",
+            "A single selected grid query does not represent the spatial mean of Al-Haouz-Mejjate.",
+            "The returned coordinate elevation is model/grid metadata, not a surveyed well elevation.",
+            "Daily precipitation rate in mm/day can be summed over complete one-day intervals for period depth; preserve missing days."
+          ],
+          "time_standard": "UTC"
+        }
+      },
+      "elapsed_ms": 5.19
+    }
+  ],
+  "limitations": [
+    "Small manually verified single-paper benchmark, not an independent clinical/scientific validity assessment.",
+    "Extractive support measures quotation integrity, not whether a source claim is true.",
+    "Elapsed case time includes retrieval and separate inference; model timings appear inside answer.metrics."
+  ]
+}

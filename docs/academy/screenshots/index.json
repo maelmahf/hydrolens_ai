@@ -1,0 +1,147 @@
+[
+  {
+    "title": "Observatory: estimated climate context",
+    "raw": "observatory-desktop.png",
+    "annotated": "observatory-annotated.svg",
+    "source": "frontend/app/(research)/observatory/page.tsx; backend/app/environment.py",
+    "capture_view": "first 1000 pixels of raw image; full PNG preserved",
+    "callouts": [
+      {
+        "number": 1,
+        "title": "Export current data",
+        "explanation": "Browser CSV from displayed rows. No LLM involved."
+      },
+      {
+        "number": 2,
+        "title": "Dataset provenance",
+        "explanation": "NASA POWER estimates; map query point is not a well."
+      },
+      {
+        "number": 3,
+        "title": "Date filters",
+        "explanation": "GET /api/environment supplies records; date selection filters browser rows."
+      },
+      {
+        "number": 4,
+        "title": "Map and chart",
+        "explanation": "MapLibre query point; Recharts precipitation mm and air temperature C."
+      }
+    ]
+  },
+  {
+    "title": "Library: real indexing of synthetic PDF",
+    "raw": "library-indexed-desktop.png",
+    "annotated": "library-indexed-annotated.svg",
+    "source": "frontend/app/(research)/library/page.tsx; backend/app/research_api.py; backend/app/rag/ingest.py",
+    "capture_view": "first 1000 pixels of raw image; full PNG preserved",
+    "callouts": [
+      {
+        "number": 1,
+        "title": "Select original fixture",
+        "explanation": "PDF and TXT supported; permission confirmation required."
+      },
+      {
+        "number": 2,
+        "title": "Upload and index",
+        "explanation": "POST /api/documents validates, extracts, embeds and commits."
+      },
+      {
+        "number": 3,
+        "title": "Actual ingestion status",
+        "explanation": "201 indexed response: three physical pages, three real embeddings."
+      },
+      {
+        "number": 4,
+        "title": "Persisted document",
+        "explanation": "GET /api/documents: stored metadata, page count and chunk count."
+      }
+    ]
+  },
+  {
+    "title": "Assistant: trace a real supported answer",
+    "raw": "assistant-supported-desktop.png",
+    "annotated": "assistant-supported-annotated.svg",
+    "source": "frontend/app/(research)/assistant/page.tsx; frontend/lib/chat.ts; backend/app/rag/answer.py",
+    "capture_view": "first 1000 pixels of raw image; full PNG preserved",
+    "callouts": [
+      {
+        "number": 1,
+        "title": "Question in document scope",
+        "explanation": "POST /api/chat/stream with the synthetic fixture document ID."
+      },
+      {
+        "number": 2,
+        "title": "Extractive answer",
+        "explanation": "Real local Qwen selects a passage; backend emits unchanged source text."
+      },
+      {
+        "number": 3,
+        "title": "Measured model and latency",
+        "explanation": "Model metadata comes from actual response; SSE is buffered after validation."
+      },
+      {
+        "number": 4,
+        "title": "Open persisted source",
+        "explanation": "Source card has chunk UUID and page; GET /api/documents/{id}/chunks."
+      }
+    ]
+  },
+  {
+    "title": "Citation: verify page and exact supporting text",
+    "raw": "citation-passage-desktop.png",
+    "annotated": "citation-passage-annotated.svg",
+    "source": "frontend/components/passage-viewer.tsx; backend/app/research_api.py; backend/app/db.py",
+    "capture_view": "first 1000 pixels of raw image; full PNG preserved",
+    "callouts": [
+      {
+        "number": 1,
+        "title": "Document identity",
+        "explanation": "Title comes from indexed metadata, not a generated reference."
+      },
+      {
+        "number": 2,
+        "title": "Physical page",
+        "explanation": "Stored page 1 of the original three-page PDF."
+      },
+      {
+        "number": 3,
+        "title": "Source-owned passage",
+        "explanation": "GET /api/documents/{id}/chunks supplies exact persisted text."
+      },
+      {
+        "number": 4,
+        "title": "Close accessible dialog",
+        "explanation": "PassageViewer focuses cited chunk and restores source context."
+      }
+    ]
+  },
+  {
+    "title": "Simulator: deterministic fictional water balance",
+    "raw": "simulator-desktop.png",
+    "annotated": "simulator-annotated.svg",
+    "source": "frontend/app/(research)/simulator/page.tsx; backend/app/simulation/__init__.py",
+    "capture_view": "first 1000 pixels of raw image; full PNG preserved",
+    "callouts": [
+      {
+        "number": 1,
+        "title": "Transparent scientific equation",
+        "explanation": "Recharge + inflow - pumping - other discharge - outflow."
+      },
+      {
+        "number": 2,
+        "title": "Explicit units and assumptions",
+        "explanation": "60 mm recharge equivalent over 1 km2; volume terms in m3/year."
+      },
+      {
+        "number": 3,
+        "title": "Run deterministic calculation",
+        "explanation": "POST /api/simulate invokes Python arithmetic, not model arithmetic."
+      },
+      {
+        "number": 4,
+        "title": "Actual baseline result",
+        "explanation": "60000 + 10000 - 75000 - 15000 = -20000 m3/year."
+      }
+    ]
+  }
+]

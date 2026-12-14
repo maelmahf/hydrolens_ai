@@ -1,0 +1,196 @@
+{
+  "executed_at": "2026-12-14T09:17:53.886364+00:00",
+  "origin": "actual calculations on original synthetic PDF; alternative windowing is NOT production configuration",
+  "size_series_fixed_overlap32": [
+    {
+      "chunk_size": 64,
+      "overlap": 32,
+      "chunks": 59,
+      "fact_substrings_present": {
+        "annual recharge of 60 mm": true,
+        "annual pumping is 75 mm": false,
+        "10 mm": true,
+        "15 mm": true,
+        "TEST-01": true,
+        "TEST-02": true,
+        "TEST-03": true
+      }
+    },
+    {
+      "chunk_size": 128,
+      "overlap": 32,
+      "chunks": 21,
+      "fact_substrings_present": {
+        "annual recharge of 60 mm": true,
+        "annual pumping is 75 mm": false,
+        "10 mm": true,
+        "15 mm": true,
+        "TEST-01": true,
+        "TEST-02": true,
+        "TEST-03": true
+      }
+    },
+    {
+      "chunk_size": 256,
+      "overlap": 32,
+      "chunks": 10,
+      "fact_substrings_present": {
+        "annual recharge of 60 mm": true,
+        "annual pumping is 75 mm": false,
+        "10 mm": true,
+        "15 mm": true,
+        "TEST-01": true,
+        "TEST-02": true,
+        "TEST-03": true
+      }
+    }
+  ],
+  "overlap_series_fixed_size128": [
+    {
+      "chunk_size": 128,
+      "overlap": 0,
+      "chunks": 16,
+      "fact_substrings_present": {
+        "annual recharge of 60 mm": true,
+        "annual pumping is 75 mm": false,
+        "10 mm": true,
+        "15 mm": true,
+        "TEST-01": true,
+        "TEST-02": false,
+        "TEST-03": true
+      }
+    },
+    {
+      "chunk_size": 128,
+      "overlap": 32,
+      "chunks": 21,
+      "fact_substrings_present": {
+        "annual recharge of 60 mm": true,
+        "annual pumping is 75 mm": false,
+        "10 mm": true,
+        "15 mm": true,
+        "TEST-01": true,
+        "TEST-02": true,
+        "TEST-03": true
+      }
+    },
+    {
+      "chunk_size": 128,
+      "overlap": 64,
+      "chunks": 30,
+      "fact_substrings_present": {
+        "annual recharge of 60 mm": true,
+        "annual pumping is 75 mm": false,
+        "10 mm": true,
+        "15 mm": true,
+        "TEST-01": true,
+        "TEST-02": true,
+        "TEST-03": true
+      }
+    }
+  ],
+  "topk_series": [
+    {
+      "top_k": 1,
+      "question": "What is the annual recharge of the fictional aquifer?",
+      "results": [
+        {
+          "id": "d48fe301-9348-432f-a147-a0d44be54188",
+          "document_id": "c8bc8f9f-5153-46e6-9391-2a209f425de6",
+          "title": "Fictional Test Aquifer - Synthetic Academy Fixture",
+          "page": 1,
+          "excerpt": "HYDROLENS ACADEMY / ORIGINAL TEACHING MATERIAL SYNTHETIC - DO NOT USE AS ENVIRONMENTAL EVIDENCE Annual recharge and pumping SYNTHETIC SCIENTIFIC TEACHING FIXTURE - NOT FIELD DATA The fictional Test Aquifer receives an annual recharge of 60 mm. Average annual pumping from the fictional Test Aquifer is 75 mm. These invented values are annual depth-equivalent terms over the same fictional area. They do not describe Al-Haouz-Mejjate, IWRI, UM6P or any real aquifer. Fictional facts only | CC0 1.0 | No real monitoring station locations Physical page 1 of 3",
+          "similarity": 0.6986441837894415
+        }
+      ]
+    },
+    {
+      "top_k": 3,
+      "question": "What is the annual recharge of the fictional aquifer?",
+      "results": [
+        {
+          "id": "d48fe301-9348-432f-a147-a0d44be54188",
+          "document_id": "c8bc8f9f-5153-46e6-9391-2a209f425de6",
+          "title": "Fictional Test Aquifer - Synthetic Academy Fixture",
+          "page": 1,
+          "excerpt": "HYDROLENS ACADEMY / ORIGINAL TEACHING MATERIAL SYNTHETIC - DO NOT USE AS ENVIRONMENTAL EVIDENCE Annual recharge and pumping SYNTHETIC SCIENTIFIC TEACHING FIXTURE - NOT FIELD DATA The fictional Test Aquifer receives an annual recharge of 60 mm. Average annual pumping from the fictional Test Aquifer is 75 mm. These invented values are annual depth-equivalent terms over the same fictional area. They do not describe Al-Haouz-Mejjate, IWRI, UM6P or any real aquifer. Fictional facts only | CC0 1.0 | No real monitoring station locations Physical page 1 of 3",
+          "similarity": 0.6986441837894415
+        },
+        {
+          "id": "2bccc74d-4e93-434b-b812-6f7afb245e54",
+          "document_id": "c8bc8f9f-5153-46e6-9391-2a209f425de6",
+          "title": "Fictional Test Aquifer - Synthetic Academy Fixture",
+          "page": 2,
+          "excerpt": "HYDROLENS ACADEMY / ORIGINAL TEACHING MATERIAL SYNTHETIC - DO NOT USE AS ENVIRONMENTAL EVIDENCE Additional inflow and discharge SYNTHETIC SCIENTIFIC TEACHING FIXTURE - NOT FIELD DATA An additional 10 mm of annual inflow enters the fictional Test Aquifer. Other discharge from the fictional aquifer accounts for 15 mm annually. For the teaching calculation only, additional outflow is assumed to be zero. The storage balance is not supplied here. Calculate it independently from the source terms. The exercise is an educational accounting model, not a calibrated groundwater forecast. Fictional facts only | CC0 1.0 | No real monitoring station locations Physical page 2 of 3",
+          "similarity": 0.5981082749369094
+        },
+        {
+          "id": "a1a96278-2a6a-464f-8cb7-31f9ae4b51db",
+          "document_id": "c8bc8f9f-5153-46e6-9391-2a209f425de6",
+          "title": "Fictional Test Aquifer - Synthetic Academy Fixture",
+          "page": 3,
+          "excerpt": "HYDROLENS ACADEMY / ORIGINAL TEACHING MATERIAL SYNTHETIC - DO NOT USE AS ENVIRONMENTAL EVIDENCE Fictional monitoring identifiers SYNTHETIC SCIENTIFIC TEACHING FIXTURE - NOT FIELD DATA The fictional monitoring program contains three stations: TEST-01, TEST-02 and TEST-03. These are invented identifiers for testing retrieval and citations. No geographical positions or actual measurements are assigned to these fictional identifiers. This original fixture is dedicated to the public domain under CC0 1.0. Fictional facts only | CC0 1.0 | No real monitoring station locations Physical page 3 of 3",
+          "similarity": 0.4011481671038465
+        }
+      ]
+    }
+  ],
+  "threshold_series": [
+    {
+      "cosine_floor": 0.2,
+      "retained_pages": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "cosine_floor": 0.35,
+      "retained_pages": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "cosine_floor": 0.6,
+      "retained_pages": [
+        1
+      ]
+    },
+    {
+      "cosine_floor": 0.9,
+      "retained_pages": []
+    }
+  ],
+  "threshold_note": "Measured cosine post-filter on all3 stored fixture chunks. Production additionally fuses lexical ranks and applies metadata/answerability rules.",
+  "temperature_series": [
+    {
+      "temperature": 0,
+      "seed": 42,
+      "context": 1024,
+      "prompt": "Using only this SYNTHETIC fact: fictional aquifer annual recharge is 60 mm. State that recharge with units in one sentence. Do not add other facts.",
+      "actual_response": "The fictional aquifer annually receives 60 millimeters of recharge.",
+      "tokens": 15,
+      "duration_ns": 1989770500
+    },
+    {
+      "temperature": 0.7,
+      "seed": 42,
+      "context": 1024,
+      "prompt": "Using only this SYNTHETIC fact: fictional aquifer annual recharge is 60 mm. State that recharge with units in one sentence. Do not add other facts.",
+      "actual_response": "The fictional aquifer receives an annual recharge of 60 millimeters.",
+      "tokens": 16,
+      "duration_ns": 1299329792
+    }
+  ],
+  "missing_model_probe": {
+    "status": 404,
+    "passed": true,
+    "action": "invalid request only; no installed models removed and no service stopped"
+  },
+  "not_executed": [
+    "Changing embedding model requires another installed embedding model; no new model downloaded.",
+    "Ollama/PostgreSQL service stops, memory exhaustion, actual GPU/cluster experiments require separate permission/capability."
+  ]
+}

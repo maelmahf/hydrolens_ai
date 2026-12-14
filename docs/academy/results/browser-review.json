@@ -1,0 +1,21 @@
+{
+  "method": "Original unique checks; replace only harness strict-locator error with independently executed corrected nonmodel check. Original model responses unchanged.",
+  "sources": [
+    "browser-lab.json",
+    "browser-navigation.json"
+  ],
+  "passed": 24,
+  "failed": 2,
+  "failed_checks": [
+    {
+      "id": "PW-RAG-crosspage-balance",
+      "status": "failed",
+      "error": "Expected abstention; actual response quoted source without supplying the requested missing fact."
+    },
+    {
+      "id": "PW-RAG-temperature",
+      "status": "failed",
+      "error": "Expected abstention; actual response quoted source without supplying the requested missing fact."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "provider": "NASA POWER",
+  "dataset": "NASA/POWER Source Native Resolution Daily Data",
+  "data_kind": "estimated",
+  "source_model": "MERRA2",
+  "sample_point": {
+    "longitude": -7.98,
+    "latitude": 31.63,
+    "crs": "EPSG:4326",
+    "description": "Illustrative gridded query point near Marrakech; not a monitoring station or validated aquifer centroid"
+  },
+  "start": "2025-01-01",
+  "end": "2025-01-31",
+  "time_standard": "UTC",
+  "parameters": {
+    "T2M": {
+      "units": "C",
+      "longname": "Temperature at 2 Meters"
+    },
+    "PRECTOTCORR": {
+      "units": "mm/day",
+      "longname": "Precipitation Corrected"
+    }
+  },
+  "source_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-7.98&latitude=31.63&start=20250101&end=20250131&format=JSON&time-standard=UTC",
+  "documentation_url": "https://power.larc.nasa.gov/docs/services/api/temporal/daily/",
+  "access_policy_url": "https://power.larc.nasa.gov/docs/methodology/data/",
+  "retrieved_at": "2026-12-13T19:52:30.083170+00:00",
+  "sha256": "6839323404728e4ea8e55cfc37e1cb174addf1a80819a5c895a4b77d55714693",
+  "api_version": "v2.10.5",
+  "fill_value": -999.0,
+  "license_note": "NASA POWER public data; attribution requested. No Creative Commons license asserted. See NASA Earthdata open-data policy and POWER citation guidance.",
+  "limitations": [
+    "Gridded meteorological reanalysis estimates, not gauge or well observations.",
+    "A single selected grid query does not represent the spatial mean of Al-Haouz-Mejjate.",
+    "The returned coordinate elevation is model/grid metadata, not a surveyed well elevation.",
+    "Daily precipitation rate in mm/day can be summed over complete one-day intervals for period depth; preserve missing days."
+  ]
+}

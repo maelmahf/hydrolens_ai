@@ -1,0 +1,325 @@
+{
+  "checks": [
+    {
+      "id": "home",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "chapter-atlas-ai-architecture",
+      "passed": true,
+      "detail": "expected diagrams3, rendered3"
+    },
+    {
+      "id": "chapter-atlas-backend-architecture",
+      "passed": true,
+      "detail": "expected diagrams3, rendered3"
+    },
+    {
+      "id": "chapter-atlas-database-architecture",
+      "passed": true,
+      "detail": "expected diagrams2, rendered2"
+    },
+    {
+      "id": "chapter-atlas-embeddings",
+      "passed": true,
+      "detail": "expected diagrams4, rendered4"
+    },
+    {
+      "id": "chapter-atlas-frontend-architecture",
+      "passed": true,
+      "detail": "expected diagrams2, rendered2"
+    },
+    {
+      "id": "chapter-atlas-gis",
+      "passed": true,
+      "detail": "expected diagrams3, rendered3"
+    },
+    {
+      "id": "chapter-atlas-hpc",
+      "passed": true,
+      "detail": "expected diagrams2, rendered2"
+    },
+    {
+      "id": "chapter-atlas-hydrogeology",
+      "passed": true,
+      "detail": "expected diagrams3, rendered3"
+    },
+    {
+      "id": "chapter-atlas-infrastructure",
+      "passed": true,
+      "detail": "expected diagrams4, rendered4"
+    },
+    {
+      "id": "chapter-atlas-network-architecture",
+      "passed": true,
+      "detail": "expected diagrams2, rendered2"
+    },
+    {
+      "id": "chapter-atlas-quantization",
+      "passed": true,
+      "detail": "expected diagrams2, rendered2"
+    },
+    {
+      "id": "chapter-atlas-rag-workflows",
+      "passed": true,
+      "detail": "expected diagrams3, rendered3"
+    },
+    {
+      "id": "chapter-atlas-scientific-simulation",
+      "passed": true,
+      "detail": "expected diagrams2, rendered2"
+    },
+    {
+      "id": "chapter-atlas-security",
+      "passed": true,
+      "detail": "expected diagrams2, rendered2"
+    },
+    {
+      "id": "chapter-atlas-system-architecture",
+      "passed": true,
+      "detail": "expected diagrams2, rendered2"
+    },
+    {
+      "id": "chapter-atlas-transformer",
+      "passed": true,
+      "detail": "expected diagrams3, rendered3"
+    },
+    {
+      "id": "chapter-lab-00-startup-guide",
+      "passed": true,
+      "detail": "expected diagrams0, rendered0"
+    },
+    {
+      "id": "chapter-lab-01-application-testing",
+      "passed": true,
+      "detail": "expected diagrams0, rendered0"
+    },
+    {
+      "id": "chapter-lab-02-api-testing",
+      "passed": true,
+      "detail": "expected diagrams1, rendered1"
+    },
+    {
+      "id": "chapter-lab-03-database-testing",
+      "passed": true,
+      "detail": "expected diagrams2, rendered2"
+    },
+    {
+      "id": "chapter-lab-04-pdf-ingestion",
+      "passed": true,
+      "detail": "expected diagrams1, rendered1"
+    },
+    {
+      "id": "chapter-lab-05-embeddings",
+      "passed": true,
+      "detail": "expected diagrams1, rendered1"
+    },
+    {
+      "id": "chapter-lab-06-pgvector",
+      "passed": true,
+      "detail": "expected diagrams0, rendered0"
+    },
+    {
+      "id": "chapter-lab-07-rag-pipeline",
+      "passed": true,
+      "detail": "expected diagrams1, rendered1"
+    },
+    {
+      "id": "chapter-lab-08-citation-verification",
+      "passed": true,
+      "detail": "expected diagrams1, rendered1"
+    },
+    {
+      "id": "chapter-lab-09-ollama-testing",
+      "passed": true,
+      "detail": "expected diagrams1, rendered1"
+    },
+    {
+      "id": "chapter-lab-10-model-benchmarking",
+      "passed": true,
+      "detail": "expected diagrams1, rendered1"
+    },
+    {
+      "id": "chapter-lab-11-postgis",
+      "passed": true,
+      "detail": "expected diagrams1, rendered1"
+    },
+    {
+      "id": "chapter-lab-12-environmental-data",
+      "passed": true,
+      "detail": "expected diagrams1, rendered1"
+    },
+    {
+      "id": "chapter-lab-13-scientific-simulation",
+      "passed": true,
+      "detail": "expected diagrams1, rendered1"
+    },
+    {
+      "id": "chapter-lab-14-docker-testing",
+      "passed": true,
+      "detail": "expected diagrams1, rendered1"
+    },
+    {
+      "id": "chapter-lab-15-automated-testing",
+      "passed": true,
+      "detail": "expected diagrams0, rendered0"
+    },
+    {
+      "id": "chapter-lab-16-playwright-testing",
+      "passed": true,
+      "detail": "expected diagrams1, rendered1"
+    },
+    {
+      "id": "chapter-lab-17-security-testing",
+      "passed": true,
+      "detail": "expected diagrams0, rendered0"
+    },
+    {
+      "id": "chapter-lab-18-debugging",
+      "passed": true,
+      "detail": "expected diagrams0, rendered0"
+    },
+    {
+      "id": "chapter-lab-19-interview-demo",
+      "passed": true,
+      "detail": "expected diagrams0, rendered0"
+    },
+    {
+      "id": "demo-architecture",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "demo-vectors",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "demo-chunks",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "demo-rag",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "demo-tokens",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "demo-attention",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "demo-memory",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "demo-database",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "demo-spatial",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "demo-balance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "demo-network",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "demo-slurm",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "cosine-manual-example",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "water-balance-independent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "invalid-demo-input",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "quiz-answers-not-revealed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "quiz-engine-score",
+      "passed": true,
+      "detail": "Automated harness inputs, not a learner-understanding score"
+    },
+    {
+      "id": "progress-persists",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "progress-after-reload",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "private-denied-/.env",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "private-denied-/.hydrolens/academy/runtime.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "private-denied-/.git/config",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "mobile-no-page-overflow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "uncaught-errors",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "failed-network-requests",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "file-open-without-server",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "console_errors": [],
+  "failed_requests": [],
+  "summary": {
+    "passed": 63,
+    "failed": 0
+  }
+}

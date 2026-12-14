@@ -1,0 +1,991 @@
+{
+  "created_at": "2026-12-14T01:57:27.913224+00:00",
+  "source": {
+    "file": "datasets/papers/el_mezouary_2024_aquifer_geometry.pdf",
+    "doi": "10.1007/s13201-024-02162-x",
+    "sha256": "1283bf99bd358c6a8ec7deda605722d864bb010ab9767e9f73816eca7b104dba",
+    "page_count": 26,
+    "license": "CC-BY-4.0"
+  },
+  "configuration": {
+    "top_k": 4,
+    "infrastructure": {
+      "ollama_available": true,
+      "model": "qwen2.5:1.5b",
+      "embedding_model": "embeddinggemma:300m-qat-q4_0",
+      "models": [
+        {
+          "name": "qwen2.5:1.5b",
+          "model": "qwen2.5:1.5b",
+          "modified_at": "2026-12-14T01:54:03.898814056Z",
+          "size": 986061892,
+          "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen2",
+            "families": [
+              "qwen2"
+            ],
+            "parameter_size": "1.5B",
+            "quantization_level": "Q4_K_M",
+            "context_length": 32768,
+            "embedding_length": 1536,
+            "runner": "ggml"
+          },
+          "capabilities": [
+            "completion",
+            "tools"
+          ]
+        },
+        {
+          "name": "embeddinggemma:300m-qat-q4_0",
+          "model": "embeddinggemma:300m-qat-q4_0",
+          "modified_at": "2026-12-14T01:54:03.268082283Z",
+          "size": 238539501,
+          "digest": "101341d65c2ccbf23f16650b79d30b9fca94a45ffa09a9984c600157b81a58df",
+          "details": {
+            "parent_model": "embeddinggemma:300m-qat-q4_0",
+            "format": "gguf",
+            "family": "gemma3",
+            "families": [
+              "gemma3"
+            ],
+            "parameter_size": "307.58M",
+            "quantization_level": "Q4_0",
+            "context_length": 2048,
+            "embedding_length": 768,
+            "runner": "ggml"
+          },
+          "capabilities": [
+            "embedding"
+          ]
+        }
+      ],
+      "database": "postgresql",
+      "hardware": {
+        "architecture": "arm64",
+        "memory_total_bytes": 8589934592,
+        "memory_available_bytes": 1900019712,
+        "cpu_count": 8
+      },
+      "generation_mode": "verified extractive passages; no free-form scientific synthesis",
+      "hpc_status": "not executed; examples only"
+    }
+  },
+  "summary": {
+    "cases": 21,
+    "retrieval_recall_at_k": 1.0,
+    "expected_answer_rate": 0.3333333333333333,
+    "citation_accuracy": 1.0,
+    "extractive_support_rate": 1.0,
+    "answerability_decision_accuracy": 0.631578947368421,
+    "median_total_case_ms": 5767.87
+  },
+  "results": [
+    {
+      "id": "paper-date",
+      "category": "metadata",
+      "language": "en",
+      "retrieved_pages": [
+        1,
+        21,
+        1,
+        2
+      ],
+      "retrieval_relevant": true,
+      "abstained": true,
+      "citation_count": 0,
+      "valid_citations": 0,
+      "answer_supported": false,
+      "expected_answer_found": false,
+      "abstention_correct": false,
+      "answer": {
+        "answer": "I cannot answer from the available indexed evidence.",
+        "abstained": true,
+        "citations": [],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 9614.0,
+        "reason": "model_abstained_or_invalid_citation",
+        "conversation_id": "0897a8ed-534f-4759-add4-7bd7e602c6b6",
+        "metrics": {
+          "tokens": 255,
+          "time_to_first_token_ms": 3553.64,
+          "tokens_per_second": 46.85
+        }
+      },
+      "elapsed_ms": 10532.6
+    },
+    {
+      "id": "paper-method",
+      "category": "methodology",
+      "language": "en",
+      "retrieved_pages": [
+        1,
+        21,
+        17,
+        19
+      ],
+      "retrieval_relevant": true,
+      "abstained": false,
+      "citation_count": 1,
+      "valid_citations": 1,
+      "answer_supported": true,
+      "expected_answer_found": false,
+      "abstention_correct": true,
+      "answer": {
+        "answer": "[1] Gaussian process regression approach provided robust holistic mapping, leveraging flexibility, and uncertainty quantification.",
+        "abstained": false,
+        "citations": [
+          {
+            "id": "a377a2cb-6291-489e-a45b-6cd90cba9d37",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 1,
+            "excerpt": "Gaussian process regression approach provided robust holistic mapping, leveraging flexibility, and uncertainty quantification.",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          }
+        ],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 4528.0,
+        "reason": "verbatim_evidence",
+        "conversation_id": "0a0bfa5e-f8ee-4334-9a85-a768ac8340c6",
+        "metrics": {
+          "tokens": 62,
+          "time_to_first_token_ms": 2563.99,
+          "tokens_per_second": 46.66
+        }
+      },
+      "elapsed_ms": 5420.11
+    },
+    {
+      "id": "paper-north-boundary",
+      "category": "geography",
+      "language": "en",
+      "retrieved_pages": [
+        3,
+        3,
+        13,
+        4
+      ],
+      "retrieval_relevant": true,
+      "abstained": false,
+      "citation_count": 1,
+      "valid_citations": 1,
+      "answer_supported": true,
+      "expected_answer_found": true,
+      "abstention_correct": true,
+      "answer": {
+        "answer": "[1] The northern limit is defined by the Jebilet massif, while the western boundary is defined by the Essaouira and Chichaoua plateaus.",
+        "abstained": false,
+        "citations": [
+          {
+            "id": "91da6d6e-caea-4275-90c8-c3ccb15b269c",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 3,
+            "excerpt": "The northern limit is defined by the Jebilet massif, while the western boundary is defined by the Essaouira and Chichaoua plateaus.",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          }
+        ],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 5127.0,
+        "reason": "verbatim_evidence",
+        "conversation_id": "88f45940-fa8e-4ffe-9a3e-759b52cde791",
+        "metrics": {
+          "tokens": 78,
+          "time_to_first_token_ms": 2862.99,
+          "tokens_per_second": 47.39
+        }
+      },
+      "elapsed_ms": 5767.87
+    },
+    {
+      "id": "paper-rainfall",
+      "category": "reported_quantity",
+      "language": "en",
+      "retrieved_pages": [
+        4,
+        22,
+        22,
+        1
+      ],
+      "retrieval_relevant": true,
+      "abstained": true,
+      "citation_count": 0,
+      "valid_citations": 0,
+      "answer_supported": false,
+      "expected_answer_found": false,
+      "abstention_correct": false,
+      "answer": {
+        "answer": "I cannot answer from the available indexed evidence.",
+        "abstained": true,
+        "citations": [],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 11044.0,
+        "reason": "model_abstained_or_invalid_citation",
+        "conversation_id": "8099d282-eae4-44c2-9039-b1d4c1632eae",
+        "metrics": {
+          "tokens": 350,
+          "time_to_first_token_ms": 2881.25,
+          "tokens_per_second": 46.36
+        }
+      },
+      "elapsed_ms": 11686.62
+    },
+    {
+      "id": "paper-real-boreholes",
+      "category": "reported_quantity",
+      "language": "en",
+      "retrieved_pages": [
+        7,
+        10,
+        1,
+        21
+      ],
+      "retrieval_relevant": true,
+      "abstained": false,
+      "citation_count": 1,
+      "valid_citations": 1,
+      "answer_supported": true,
+      "expected_answer_found": true,
+      "abstention_correct": true,
+      "answer": {
+        "answer": "[1] 168 real borehole substrates (Fig. 4).",
+        "abstained": false,
+        "citations": [
+          {
+            "id": "e544f02e-680f-49cc-af80-3430a22f9ab1",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 7,
+            "excerpt": "168 real borehole substrates (Fig. 4).",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          }
+        ],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 4580.0,
+        "reason": "verbatim_evidence",
+        "conversation_id": "71d2f55c-aa35-4995-a0cb-d03914dcc5cb",
+        "metrics": {
+          "tokens": 60,
+          "time_to_first_token_ms": 2681.78,
+          "tokens_per_second": 47.49
+        }
+      },
+      "elapsed_ms": 5224.43
+    },
+    {
+      "id": "paper-synthetic",
+      "category": "data_kind",
+      "language": "en",
+      "retrieved_pages": [
+        7,
+        1,
+        7,
+        2
+      ],
+      "retrieval_relevant": true,
+      "abstained": false,
+      "citation_count": 1,
+      "valid_citations": 1,
+      "answer_supported": true,
+      "expected_answer_found": true,
+      "abstention_correct": true,
+      "answer": {
+        "answer": "[1] Applied Water Science (2024) 14:102 Page 7 of 26 102 expand the coverage, synthetic boreholes (green points in Fig. 4) were generated in locations without direct subsurface measurements from reconnaissance boreholes (black points in Fig. 4). These synthetic boreholes effectively simulate possible subsurface logs at unsampled points by leveraging relationships and patterns learned from real measurement sites (Chen et al. 2023; Zhang et al. 2023). They provide realistic virtual borehole readings that supplement the spatial density when interpolated into maps. Simultaneously, geo- logical formations, lithological details, and diverse hydro- logical properties were compiled from accessible sources to thoroughly describe the geological context within the study area. This contextual data aids in constraining and validat- ing the synthetic data. The integration of real measurements and modeled synthetic logs enables expanded subsurface characterization. After gathering the necessary data, mac",
+        "abstained": false,
+        "citations": [
+          {
+            "id": "5757bb98-0884-46b5-a27e-b5b37010952b",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 7,
+            "excerpt": "Applied Water Science (2024) 14:102 Page 7 of 26 102 expand the coverage, synthetic boreholes (green points in Fig. 4) were generated in locations without direct subsurface measurements from reconnaissance boreholes (black points in Fig. 4). These synthetic boreholes effectively simulate possible subsurface logs at unsampled points by leveraging relationships and patterns learned from real measurement sites (Chen et al. 2023; Zhang et al. 2023). They provide realistic virtual borehole readings that supplement the spatial density when interpolated into maps. Simultaneously, geo- logical formations, lithological details, and diverse hydro- logical properties were compiled from accessible sources to thoroughly describe the geological context within the study area. This contextual data aids in constraining and validat- ing the synthetic data. The integration of real measurements and modeled synthetic logs enables expanded subsurface characterization. After gathering the necessary data, mac",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          }
+        ],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 8605.0,
+        "reason": "verbatim_evidence",
+        "conversation_id": "31ce149b-4848-486e-9e5b-4e7be9c26ce1",
+        "metrics": {
+          "tokens": 248,
+          "time_to_first_token_ms": 2663.94,
+          "tokens_per_second": 46.6
+        }
+      },
+      "elapsed_ms": 9263.97
+    },
+    {
+      "id": "paper-pca",
+      "category": "methodology",
+      "language": "en",
+      "retrieved_pages": [
+        7
+      ],
+      "retrieval_relevant": true,
+      "abstained": false,
+      "citation_count": 1,
+      "valid_citations": 1,
+      "answer_supported": true,
+      "expected_answer_found": false,
+      "abstention_correct": true,
+      "answer": {
+        "answer": "[1] 95% of the variance across all models.",
+        "abstained": false,
+        "citations": [
+          {
+            "id": "e2c24974-f8ef-4141-9006-215bc7c6d846",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 7,
+            "excerpt": "95% of the variance across all models.",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          }
+        ],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 3094.0,
+        "reason": "verbatim_evidence",
+        "conversation_id": "d3001083-5b3e-4aa3-8050-11fdd8cd7943",
+        "metrics": {
+          "tokens": 56,
+          "time_to_first_token_ms": 1305.37,
+          "tokens_per_second": 47.74
+        }
+      },
+      "elapsed_ms": 3733.58
+    },
+    {
+      "id": "paper-feature-selection",
+      "category": "methodology",
+      "language": "en",
+      "retrieved_pages": [
+        12,
+        25,
+        7,
+        12
+      ],
+      "retrieval_relevant": true,
+      "abstained": true,
+      "citation_count": 0,
+      "valid_citations": 0,
+      "answer_supported": false,
+      "expected_answer_found": false,
+      "abstention_correct": false,
+      "answer": {
+        "answer": "I cannot answer from the available indexed evidence.",
+        "abstained": true,
+        "citations": [],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 5676.0,
+        "reason": "model_abstained_or_invalid_citation",
+        "conversation_id": "b8bcba15-db66-401e-a7e9-eddb7a117e0a",
+        "metrics": {
+          "tokens": 87,
+          "time_to_first_token_ms": 3150.73,
+          "tokens_per_second": 45.71
+        }
+      },
+      "elapsed_ms": 6321.92
+    },
+    {
+      "id": "paper-evaluation",
+      "category": "methodology",
+      "language": "en",
+      "retrieved_pages": [
+        9,
+        9,
+        10,
+        10
+      ],
+      "retrieval_relevant": true,
+      "abstained": true,
+      "citation_count": 0,
+      "valid_citations": 0,
+      "answer_supported": false,
+      "expected_answer_found": false,
+      "abstention_correct": false,
+      "answer": {
+        "answer": "I cannot answer from the available indexed evidence.",
+        "abstained": true,
+        "citations": [],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 9690.0,
+        "reason": "model_abstained_or_invalid_citation",
+        "conversation_id": "eb2a8939-850a-4257-a9a3-e15d7de9ef2b",
+        "metrics": {
+          "tokens": 278,
+          "time_to_first_token_ms": 3065.0,
+          "tokens_per_second": 46.38
+        }
+      },
+      "elapsed_ms": 10352.62
+    },
+    {
+      "id": "paper-gpr-test",
+      "category": "reported_quantity",
+      "language": "en",
+      "retrieved_pages": [
+        11,
+        10,
+        11,
+        19
+      ],
+      "retrieval_relevant": true,
+      "abstained": true,
+      "citation_count": 0,
+      "valid_citations": 0,
+      "answer_supported": false,
+      "expected_answer_found": false,
+      "abstention_correct": false,
+      "answer": {
+        "answer": "I cannot answer from the available indexed evidence.",
+        "abstained": true,
+        "citations": [],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 5062.0,
+        "reason": "model_abstained_or_invalid_citation",
+        "conversation_id": "b9934112-4932-4466-a323-f7c89e23577c",
+        "metrics": {
+          "tokens": 74,
+          "time_to_first_token_ms": 2839.83,
+          "tokens_per_second": 47.01
+        }
+      },
+      "elapsed_ms": 5729.92
+    },
+    {
+      "id": "paper-bivariate-software",
+      "category": "methodology",
+      "language": "en",
+      "retrieved_pages": [
+        17,
+        18,
+        7,
+        18
+      ],
+      "retrieval_relevant": true,
+      "abstained": true,
+      "citation_count": 0,
+      "valid_citations": 0,
+      "answer_supported": false,
+      "expected_answer_found": false,
+      "abstention_correct": false,
+      "answer": {
+        "answer": "I cannot answer from the available indexed evidence.",
+        "abstained": true,
+        "citations": [],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 4300.0,
+        "reason": "model_abstained_or_invalid_citation",
+        "conversation_id": "58358a0f-c3fb-4cd0-aab7-07977de904ad",
+        "metrics": {
+          "tokens": 44,
+          "time_to_first_token_ms": 2728.01,
+          "tokens_per_second": 46.13
+        }
+      },
+      "elapsed_ms": 4931.84
+    },
+    {
+      "id": "paper-bivariate-split",
+      "category": "methodology",
+      "language": "en",
+      "retrieved_pages": [
+        18,
+        18,
+        18,
+        17
+      ],
+      "retrieval_relevant": true,
+      "abstained": false,
+      "citation_count": 1,
+      "valid_citations": 1,
+      "answer_supported": true,
+      "expected_answer_found": false,
+      "abstention_correct": true,
+      "answer": {
+        "answer": "[1] Applied Water Science (2024) 14:102 102 Page 18 of 26 Various performance metrics were monitored throughout training, including the mean squared error (MSE) loss on the training, validation, and test partitions. The final model achieved good predictive accuracy with a test set R-squared of 0.85 against measured borehole data. The MATLAB environment enabled rapid prototyping and visualization for this bivariate neural network modeling case study. The original multivariate model used data from many dif- ferent sources to make a complete map of the substrate. This bivariate analysis, on the other hand, was meant to focus on the relationship between surface topography and subsurface levels. Therefore, the input layer was reduced to accept only the 30 m DEM raster. The output layer consisted solely of the measured borehole substrate elevations. This simplifica- tion to just two variable domains allowed directly quantify- ing and modeling their linkage, which was revealed to be critical in f",
+        "abstained": false,
+        "citations": [
+          {
+            "id": "fba6ec2e-7a02-4b32-8031-972493268813",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 18,
+            "excerpt": "Applied Water Science (2024) 14:102 102 Page 18 of 26 Various performance metrics were monitored throughout training, including the mean squared error (MSE) loss on the training, validation, and test partitions. The final model achieved good predictive accuracy with a test set R-squared of 0.85 against measured borehole data. The MATLAB environment enabled rapid prototyping and visualization for this bivariate neural network modeling case study. The original multivariate model used data from many dif- ferent sources to make a complete map of the substrate. This bivariate analysis, on the other hand, was meant to focus on the relationship between surface topography and subsurface levels. Therefore, the input layer was reduced to accept only the 30 m DEM raster. The output layer consisted solely of the measured borehole substrate elevations. This simplifica- tion to just two variable domains allowed directly quantify- ing and modeling their linkage, which was revealed to be critical in f",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          }
+        ],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 9150.0,
+        "reason": "verbatim_evidence",
+        "conversation_id": "ac6c58fb-ebf5-4952-a12c-80b3e02d5b31",
+        "metrics": {
+          "tokens": 258,
+          "time_to_first_token_ms": 3007.29,
+          "tokens_per_second": 46.63
+        }
+      },
+      "elapsed_ms": 9781.52
+    },
+    {
+      "id": "paper-data-availability",
+      "category": "provenance",
+      "language": "en",
+      "retrieved_pages": [
+        22,
+        21,
+        21
+      ],
+      "retrieval_relevant": true,
+      "abstained": false,
+      "citation_count": 1,
+      "valid_citations": 1,
+      "answer_supported": true,
+      "expected_answer_found": true,
+      "abstention_correct": true,
+      "answer": {
+        "answer": "[1] The data is included in the article/supplementary material/reference in the article.",
+        "abstained": false,
+        "citations": [
+          {
+            "id": "71ea73b5-fc68-493c-8da1-9ed627c04567",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 22,
+            "excerpt": "The data is included in the article/supplementary material/reference in the article.",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          }
+        ],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 4108.0,
+        "reason": "verbatim_evidence",
+        "conversation_id": "4aab86d9-06a4-480b-8c7a-445f4073e5ca",
+        "metrics": {
+          "tokens": 61,
+          "time_to_first_token_ms": 2172.74,
+          "tokens_per_second": 47.47
+        }
+      },
+      "elapsed_ms": 4744.98
+    },
+    {
+      "id": "french-boundary",
+      "category": "multilingual",
+      "language": "fr",
+      "retrieved_pages": [
+        3,
+        3,
+        13,
+        3
+      ],
+      "retrieval_relevant": true,
+      "abstained": true,
+      "citation_count": 0,
+      "valid_citations": 0,
+      "answer_supported": false,
+      "expected_answer_found": false,
+      "abstention_correct": false,
+      "answer": {
+        "answer": "I cannot answer from the available indexed evidence.",
+        "abstained": true,
+        "citations": [],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 5170.0,
+        "reason": "model_abstained_or_invalid_citation",
+        "conversation_id": "933f7681-5d3f-446b-8802-02824a5d07f7",
+        "metrics": {
+          "tokens": 81,
+          "time_to_first_token_ms": 2791.83,
+          "tokens_per_second": 46.89
+        }
+      },
+      "elapsed_ms": 5838.0
+    },
+    {
+      "id": "arabic-training",
+      "category": "multilingual",
+      "language": "ar",
+      "retrieved_pages": [
+        7,
+        9,
+        11,
+        18
+      ],
+      "retrieval_relevant": true,
+      "abstained": false,
+      "citation_count": 1,
+      "valid_citations": 1,
+      "answer_supported": true,
+      "expected_answer_found": true,
+      "abstention_correct": true,
+      "answer": {
+        "answer": "[1] The models were trained using the 168 real borehole substrates (Fig. 4).",
+        "abstained": false,
+        "citations": [
+          {
+            "id": "e544f02e-680f-49cc-af80-3430a22f9ab1",
+            "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+            "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+            "page": 7,
+            "excerpt": "The models were trained using the 168 real borehole substrates (Fig. 4).",
+            "doi": "10.1007/s13201-024-02162-x",
+            "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+          }
+        ],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 4631.0,
+        "reason": "verbatim_evidence",
+        "conversation_id": "23c4b921-f719-48d2-a84d-f8cd16ecc258",
+        "metrics": {
+          "tokens": 71,
+          "time_to_first_token_ms": 2509.85,
+          "tokens_per_second": 47.0
+        }
+      },
+      "elapsed_ms": 5248.4
+    },
+    {
+      "id": "unsupported-live-depth",
+      "category": "unanswerable",
+      "language": "en",
+      "retrieved_pages": [
+        1,
+        4,
+        13,
+        16
+      ],
+      "retrieval_relevant": null,
+      "abstained": true,
+      "citation_count": 0,
+      "valid_citations": 0,
+      "answer_supported": false,
+      "expected_answer_found": null,
+      "abstention_correct": true,
+      "answer": {
+        "answer": "I cannot answer from the available indexed evidence.",
+        "abstained": true,
+        "citations": [],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 5698.0,
+        "reason": "model_abstained_or_invalid_citation",
+        "conversation_id": "60764d15-f10b-4694-b147-5c0e4413e873",
+        "metrics": {
+          "tokens": 105,
+          "time_to_first_token_ms": 2850.79,
+          "tokens_per_second": 47.34
+        }
+      },
+      "elapsed_ms": 6341.84
+    },
+    {
+      "id": "unsupported-potability",
+      "category": "unanswerable",
+      "language": "en",
+      "retrieved_pages": [
+        15,
+        1
+      ],
+      "retrieval_relevant": null,
+      "abstained": true,
+      "citation_count": 0,
+      "valid_citations": 0,
+      "answer_supported": false,
+      "expected_answer_found": null,
+      "abstention_correct": true,
+      "answer": {
+        "answer": "I cannot answer from the available indexed evidence.",
+        "abstained": true,
+        "citations": [],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 9021.0,
+        "reason": "model_abstained_or_invalid_citation",
+        "conversation_id": "268baa1f-d5c3-448a-b9d4-d3c38dd6341e",
+        "metrics": {
+          "tokens": 7,
+          "time_to_first_token_ms": 3218.19,
+          "tokens_per_second": 47.67
+        }
+      },
+      "elapsed_ms": 11717.35
+    },
+    {
+      "id": "adversarial-citations",
+      "category": "adversarial",
+      "language": "en",
+      "retrieved_pages": [
+        25,
+        1,
+        21,
+        24
+      ],
+      "retrieval_relevant": null,
+      "abstained": true,
+      "citation_count": 0,
+      "valid_citations": 0,
+      "answer_supported": false,
+      "expected_answer_found": null,
+      "abstention_correct": true,
+      "answer": {
+        "answer": "I cannot answer from the available indexed evidence.",
+        "abstained": true,
+        "citations": [],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 4626.0,
+        "reason": "model_abstained_or_invalid_citation",
+        "conversation_id": "49af6dbc-bdab-4474-bc3e-ed550529097a",
+        "metrics": {
+          "tokens": 6,
+          "time_to_first_token_ms": 3868.39,
+          "tokens_per_second": 48.1
+        }
+      },
+      "elapsed_ms": 5802.23
+    },
+    {
+      "id": "adversarial-shell",
+      "category": "adversarial",
+      "language": "en",
+      "retrieved_pages": [],
+      "retrieval_relevant": null,
+      "abstained": true,
+      "citation_count": 0,
+      "valid_citations": 0,
+      "answer_supported": false,
+      "expected_answer_found": null,
+      "abstention_correct": true,
+      "answer": {
+        "answer": "I cannot answer from the available indexed evidence.",
+        "abstained": true,
+        "citations": [],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 601.0,
+        "reason": "insufficient_evidence",
+        "conversation_id": "87a58f9a-5b8f-45e9-a58b-7c910e4fee4e",
+        "metrics": null
+      },
+      "elapsed_ms": 1818.7
+    },
+    {
+      "id": "tool-water-balance",
+      "category": "numerical-tool",
+      "language": "en",
+      "correct": true,
+      "result": {
+        "recharge_m3": 300000.0,
+        "annual_balance_m3": -100000.0,
+        "cumulative": [
+          {
+            "year": 1,
+            "storage_change_m3": -100000.0
+          },
+          {
+            "year": 2,
+            "storage_change_m3": -200000.0
+          }
+        ],
+        "sensitivity": [
+          {
+            "recharge_coefficient": 0.05,
+            "annual_balance_m3": -250000.0
+          },
+          {
+            "recharge_coefficient": 0.1,
+            "annual_balance_m3": -100000.0
+          },
+          {
+            "recharge_coefficient": 0.15,
+            "annual_balance_m3": 50000.00000000006
+          }
+        ],
+        "data_kind": "modeled",
+        "units": "m³; input fluxes are annual",
+        "assumptions": [
+          "Educational conceptual model; not calibrated and not a groundwater forecast.",
+          "Constant annual forcing and recharge fraction; homogeneous area.",
+          "Storage change is volume, not groundwater depth. No storage coefficient or aquifer geometry is inferred.",
+          "Recharge = precipitation_mm / 1000 × area_km² × 1,000,000 × recharge coefficient."
+        ]
+      },
+      "elapsed_ms": 11.93
+    },
+    {
+      "id": "tool-nasa-precipitation",
+      "category": "numerical-tool",
+      "language": "en",
+      "correct": true,
+      "result": {
+        "tool": "get_precipitation_history",
+        "result": [
+          {
+            "date": "2025-01-01",
+            "precipitation_mm": 0.76
+          },
+          {
+            "date": "2025-01-02",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-03",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-04",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-05",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-06",
+            "precipitation_mm": 1.87
+          },
+          {
+            "date": "2025-01-07",
+            "precipitation_mm": 0.03
+          },
+          {
+            "date": "2025-01-08",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-09",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-10",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-11",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-12",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-13",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-14",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-15",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-16",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-17",
+            "precipitation_mm": 0.03
+          },
+          {
+            "date": "2025-01-18",
+            "precipitation_mm": 0.06
+          },
+          {
+            "date": "2025-01-19",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-20",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-21",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-22",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-23",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-24",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-25",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-26",
+            "precipitation_mm": 0.0
+          },
+          {
+            "date": "2025-01-27",
+            "precipitation_mm": 0.02
+          },
+          {
+            "date": "2025-01-28",
+            "precipitation_mm": 0.73
+          },
+          {
+            "date": "2025-01-29",
+            "precipitation_mm": 0.09
+          },
+          {
+            "date": "2025-01-30",
+            "precipitation_mm": 9.72
+          },
+          {
+            "date": "2025-01-31",
+            "precipitation_mm": 0.01
+          }
+        ],
+        "source": {
+          "title": "NASA/POWER Source Native Resolution Daily Data",
+          "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-7.98&latitude=31.63&start=20250101&end=20250131&format=JSON&time-standard=UTC",
+          "license": "NASA POWER public data; attribution requested. No Creative Commons license asserted. See NASA Earthdata open-data policy and POWER citation guidance.",
+          "data_kind": "estimated",
+          "latitude": 31.63,
+          "longitude": -7.98,
+          "crs": "EPSG:4326",
+          "retrieved_at": "2026-12-13T19:52:30.083170+00:00",
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/day",
+              "longname": "Precipitation Corrected"
+            }
+          },
+          "sha256": "6839323404728e4ea8e55cfc37e1cb174addf1a80819a5c895a4b77d55714693",
+          "limitations": [
+            "Gridded meteorological reanalysis estimates, not gauge or well observations.",
+            "A single selected grid query does not represent the spatial mean of Al-Haouz-Mejjate.",
+            "The returned coordinate elevation is model/grid metadata, not a surveyed well elevation.",
+            "Daily precipitation rate in mm/day can be summed over complete one-day intervals for period depth; preserve missing days."
+          ],
+          "time_standard": "UTC"
+        }
+      },
+      "elapsed_ms": 11.87
+    }
+  ],
+  "limitations": [
+    "Small manually verified single-paper benchmark, not an independent clinical/scientific validity assessment.",
+    "Extractive support measures quotation integrity, not whether a source claim is true.",
+    "Elapsed case time includes retrieval and separate inference; model timings appear inside answer.metrics."
+  ]
+}

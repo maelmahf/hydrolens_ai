@@ -1,0 +1,106 @@
+{
+  "executed_at": "2026-12-14T09:04:26.775089+00:00",
+  "environment": "isolated academy API; dedicated PostgreSQL",
+  "passed": 10,
+  "failed": 0,
+  "cases": [
+    {
+      "id": "health",
+      "method": "GET",
+      "path": "/health",
+      "expected_status": 200,
+      "actual_status": 200,
+      "passed": true
+    },
+    {
+      "id": "ready",
+      "method": "GET",
+      "path": "/ready",
+      "expected_status": 200,
+      "actual_status": 200,
+      "passed": true
+    },
+    {
+      "id": "observations",
+      "method": "GET",
+      "path": "/api/observations",
+      "expected_status": 200,
+      "actual_status": 200,
+      "passed": true
+    },
+    {
+      "id": "real-estimates",
+      "method": "GET",
+      "path": "/api/environment",
+      "expected_status": 200,
+      "actual_status": 200,
+      "passed": true,
+      "records": 31,
+      "data_kind": "estimated"
+    },
+    {
+      "id": "geojson",
+      "method": "GET",
+      "path": "/api/environment/geojson",
+      "expected_status": 200,
+      "actual_status": 200,
+      "passed": true
+    },
+    {
+      "id": "invalid-date",
+      "method": "GET",
+      "path": "/api/observations?start=bad",
+      "expected_status": 422,
+      "actual_status": 422,
+      "passed": true
+    },
+    {
+      "id": "reversed-dates",
+      "method": "GET",
+      "path": "/api/observations?start=2026-12-02&end=2026-12-01",
+      "expected_status": 422,
+      "actual_status": 422,
+      "passed": true
+    },
+    {
+      "id": "negative-pumping",
+      "method": "POST",
+      "path": "/api/simulate",
+      "expected_status": 422,
+      "actual_status": 422,
+      "passed": true
+    },
+    {
+      "id": "unknown-tool",
+      "method": "POST",
+      "path": "/api/tools",
+      "expected_status": 422,
+      "actual_status": 422,
+      "passed": true
+    },
+    {
+      "id": "balance",
+      "method": "POST",
+      "path": "/api/simulate",
+      "expected_status": 200,
+      "actual_status": 200,
+      "passed": true,
+      "recharge_m3": 60000.0,
+      "annual_balance_m3": -20000.0,
+      "cumulative": [
+        {
+          "year": 1,
+          "storage_change_m3": -20000.0
+        },
+        {
+          "year": 2,
+          "storage_change_m3": -40000.0
+        },
+        {
+          "year": 3,
+          "storage_change_m3": -60000.0
+        }
+      ]
+    }
+  ]
+}

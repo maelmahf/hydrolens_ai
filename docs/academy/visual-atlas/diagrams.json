@@ -1,0 +1,467 @@
+{
+  "version": 1,
+  "palette": {
+    "frontend": "#2563eb",
+    "backend": "#15803d",
+    "storage": "#d97706",
+    "ai": "#7c3aed",
+    "science": "#0891b2",
+    "infrastructure": "#64748b",
+    "boundary": "#dc2626"
+  },
+  "counts": {
+    "atlas": 42,
+    "lab": 14,
+    "total": 56
+  },
+  "diagrams": [
+    {
+      "file": "ai-architecture.md",
+      "group": "atlas",
+      "diagram_index": 1,
+      "title": "AI, machine learning and deep learning are nested ideas",
+      "status": "Conceptual taxonomy; HydroLens consumes trained models.",
+      "svg_path": "diagrams/ai-architecture-01.svg"
+    },
+    {
+      "file": "ai-architecture.md",
+      "group": "atlas",
+      "diagram_index": 2,
+      "title": "Training changes weights; RAG changes supplied evidence",
+      "status": "Conceptual comparison with the implemented RAG branch.",
+      "svg_path": "diagrams/ai-architecture-02.svg"
+    },
+    {
+      "file": "ai-architecture.md",
+      "group": "atlas",
+      "diagram_index": 3,
+      "title": "Native Ollama keeps model execution separate from the application",
+      "status": "Implemented local default; cloud path is not used.",
+      "svg_path": "diagrams/ai-architecture-03.svg"
+    },
+    {
+      "file": "backend-architecture.md",
+      "group": "atlas",
+      "diagram_index": 1,
+      "title": "A request encounters controls before domain logic",
+      "status": "Implemented.",
+      "svg_path": "diagrams/backend-architecture-01.svg"
+    },
+    {
+      "file": "backend-architecture.md",
+      "group": "atlas",
+      "diagram_index": 2,
+      "title": "Session ownership prevents forgotten connections",
+      "status": "Implemented.",
+      "svg_path": "diagrams/backend-architecture-02.svg"
+    },
+    {
+      "file": "backend-architecture.md",
+      "group": "atlas",
+      "diagram_index": 3,
+      "title": "ORM classes and public response contracts are different objects",
+      "status": "Implemented mappings and explicit response serialization.",
+      "svg_path": "diagrams/backend-architecture-03.svg"
+    },
+    {
+      "file": "database-architecture.md",
+      "group": "atlas",
+      "diagram_index": 1,
+      "title": "Evidence ownership is a foreign-key relationship",
+      "status": "Implemented schema.",
+      "svg_path": "diagrams/database-architecture-01.svg"
+    },
+    {
+      "file": "database-architecture.md",
+      "group": "atlas",
+      "diagram_index": 2,
+      "title": "Three indexes answer different questions",
+      "status": "Implemented indexes; actual use depends on the query plan.",
+      "svg_path": "diagrams/database-architecture-02.svg"
+    },
+    {
+      "file": "embeddings.md",
+      "group": "atlas",
+      "diagram_index": 1,
+      "title": "Text and model identity define a vector space",
+      "status": "Implemented flow; two-dimensional arrows are illustrative.",
+      "svg_path": "diagrams/embeddings-01.svg"
+    },
+    {
+      "file": "embeddings.md",
+      "group": "atlas",
+      "diagram_index": 2,
+      "title": "Compare direction, magnitude and distance",
+      "status": "Illustrative vectors; not model output.",
+      "svg_path": "diagrams/embeddings-02.svg"
+    },
+    {
+      "file": "embeddings.md",
+      "group": "atlas",
+      "diagram_index": 3,
+      "title": "Exact search, HNSW, IVFFlat and reranking",
+      "status": "HNSW configured; alternative algorithms conceptual.",
+      "svg_path": "diagrams/embeddings-03.svg"
+    },
+    {
+      "file": "embeddings.md",
+      "group": "atlas",
+      "diagram_index": 4,
+      "title": "HNSW links and IVFFlat lists organize different candidate routes",
+      "status": "Conceptual toy index structures; HNSW is configured by the migration, IVFFlat is not.",
+      "svg_path": "diagrams/embeddings-04.svg"
+    },
+    {
+      "file": "frontend-architecture.md",
+      "group": "atlas",
+      "diagram_index": 1,
+      "title": "An environmental filter produces a new chart and table",
+      "status": "Implemented.",
+      "svg_path": "diagrams/frontend-architecture-01.svg"
+    },
+    {
+      "file": "frontend-architecture.md",
+      "group": "atlas",
+      "diagram_index": 2,
+      "title": "A citation dialog has its own focus lifecycle",
+      "status": "Implemented.",
+      "svg_path": "diagrams/frontend-architecture-02.svg"
+    },
+    {
+      "file": "gis.md",
+      "group": "atlas",
+      "diagram_index": 1,
+      "title": "A geographic point is not a monitoring station",
+      "status": "Implemented environmental/GIS path.",
+      "svg_path": "diagrams/gis-01.svg"
+    },
+    {
+      "file": "gis.md",
+      "group": "atlas",
+      "diagram_index": 2,
+      "title": "Transforming a CRS changes coordinates; assigning an SRID does not",
+      "status": "Conceptual PostGIS laboratory, not current application storage.",
+      "svg_path": "diagrams/gis-02.svg"
+    },
+    {
+      "file": "gis.md",
+      "group": "atlas",
+      "diagram_index": 3,
+      "title": "Spatial indexing filters candidates before exact geometry tests",
+      "status": "Conceptual PostGIS exercise; no production station table exists.",
+      "svg_path": "diagrams/gis-03.svg"
+    },
+    {
+      "file": "hpc.md",
+      "group": "atlas",
+      "diagram_index": 1,
+      "title": "A scheduler grants bounded resources to a job",
+      "status": "Conceptual HPC cluster topology.",
+      "svg_path": "diagrams/hpc-01.svg"
+    },
+    {
+      "file": "hpc.md",
+      "group": "atlas",
+      "diagram_index": 2,
+      "title": "SLURM state tells you where to investigate",
+      "status": "Conceptual scheduler lifecycle, not a recorded HydroLens job.",
+      "svg_path": "diagrams/hpc-02.svg"
+    },
+    {
+      "file": "hydrogeology.md",
+      "group": "atlas",
+      "diagram_index": 1,
+      "title": "Recharge is one pathway in the water cycle",
+      "status": "Conceptual; arrows show water fluxes, not measured magnitudes.",
+      "svg_path": "diagrams/hydrogeology-01.svg"
+    },
+    {
+      "file": "hydrogeology.md",
+      "group": "atlas",
+      "diagram_index": 2,
+      "title": "Confined and unconfined aquifers need different interpretation",
+      "status": "Conceptual cross-section logic, not an Al-Haouz geological map.",
+      "svg_path": "diagrams/hydrogeology-02.svg"
+    },
+    {
+      "file": "hydrogeology.md",
+      "group": "atlas",
+      "diagram_index": 3,
+      "title": "Scientific uncertainty belongs beside the plotted number",
+      "status": "Implemented data-kind distinction; uncertainty propagation is conceptual.",
+      "svg_path": "diagrams/hydrogeology-03.svg"
+    },
+    {
+      "file": "infrastructure.md",
+      "group": "atlas",
+      "diagram_index": 1,
+      "title": "Startup and shutdown preserve different kinds of state",
+      "status": "Implemented native lifecycle; run commands are in the startup lab.",
+      "svg_path": "diagrams/infrastructure-01.svg"
+    },
+    {
+      "file": "infrastructure.md",
+      "group": "atlas",
+      "diagram_index": 2,
+      "title": "An image is a recipe snapshot; a container is a running instance",
+      "status": "Configured Docker architecture, not observed container runtime.",
+      "svg_path": "diagrams/infrastructure-02.svg"
+    },
+    {
+      "file": "infrastructure.md",
+      "group": "atlas",
+      "diagram_index": 3,
+      "title": "HTTP, HTTPS and a CI pipeline solve different problems",
+      "status": "Configured HTTP proxy/CI; TLS deployment and Git history are conceptual.",
+      "svg_path": "diagrams/infrastructure-03.svg"
+    },
+    {
+      "file": "infrastructure.md",
+      "group": "atlas",
+      "diagram_index": 4,
+      "title": "Future offline mobile and headless Drupal are separate boundaries",
+      "status": "Future conceptual architecture, not implemented features.",
+      "svg_path": "diagrams/infrastructure-04.svg"
+    },
+    {
+      "file": "network-architecture.md",
+      "group": "atlas",
+      "diagram_index": 1,
+      "title": "Native browser-to-database path",
+      "status": "Implemented native layout.",
+      "svg_path": "diagrams/network-architecture-01.svg"
+    },
+    {
+      "file": "network-architecture.md",
+      "group": "atlas",
+      "diagram_index": 2,
+      "title": "Compose DNS is not the host loopback interface",
+      "status": "Configured, not a claim of container execution.",
+      "svg_path": "diagrams/network-architecture-02.svg"
+    },
+    {
+      "file": "quantization.md",
+      "group": "atlas",
+      "diagram_index": 1,
+      "title": "Weights, cache and runtime buffers all occupy memory",
+      "status": "Conceptual budget connected to actual configured models.",
+      "svg_path": "diagrams/quantization-01.svg"
+    },
+    {
+      "file": "quantization.md",
+      "group": "atlas",
+      "diagram_index": 2,
+      "title": "Cold and warm runs answer different performance questions",
+      "status": "Implemented benchmark workflow.",
+      "svg_path": "diagrams/quantization-02.svg"
+    },
+    {
+      "file": "rag-workflows.md",
+      "group": "atlas",
+      "diagram_index": 1,
+      "title": "Upload, extraction, chunking and vector insertion",
+      "status": "Implemented.",
+      "svg_path": "diagrams/rag-workflows-01.svg"
+    },
+    {
+      "file": "rag-workflows.md",
+      "group": "atlas",
+      "diagram_index": 2,
+      "title": "Question, hybrid retrieval, prompt and citation validation",
+      "status": "Implemented.",
+      "svg_path": "diagrams/rag-workflows-02.svg"
+    },
+    {
+      "file": "rag-workflows.md",
+      "group": "atlas",
+      "diagram_index": 3,
+      "title": "Model token stream is not the browser evidence stream",
+      "status": "Implemented two-stage streaming.",
+      "svg_path": "diagrams/rag-workflows-03.svg"
+    },
+    {
+      "file": "scientific-simulation.md",
+      "group": "atlas",
+      "diagram_index": 1,
+      "title": "Annual volumetric balance is a conservation calculation",
+      "status": "Implemented.",
+      "svg_path": "diagrams/scientific-simulation-01.svg"
+    },
+    {
+      "file": "scientific-simulation.md",
+      "group": "atlas",
+      "diagram_index": 2,
+      "title": "Sensitivity is different from a probability forecast",
+      "status": "Implemented three-coefficient sensitivity; future calibrated adapter boundary.",
+      "svg_path": "diagrams/scientific-simulation-02.svg"
+    },
+    {
+      "file": "security.md",
+      "group": "atlas",
+      "diagram_index": 1,
+      "title": "The upload and prompt boundaries defend different assets",
+      "status": "Implemented controls; not a security certification.",
+      "svg_path": "diagrams/security-01.svg"
+    },
+    {
+      "file": "security.md",
+      "group": "atlas",
+      "diagram_index": 2,
+      "title": "Local trust, credentials and operational errors are separate states",
+      "status": "Implemented local policy.",
+      "svg_path": "diagrams/security-02.svg"
+    },
+    {
+      "file": "system-architecture.md",
+      "group": "atlas",
+      "diagram_index": 1,
+      "title": "One user question crosses four trust domains",
+      "status": "Implemented native path.",
+      "svg_path": "diagrams/system-architecture-01.svg"
+    },
+    {
+      "file": "system-architecture.md",
+      "group": "atlas",
+      "diagram_index": 2,
+      "title": "External information enters through named, limited doors",
+      "status": "Implemented connections; no cloud-AI fallback.",
+      "svg_path": "diagrams/system-architecture-02.svg"
+    },
+    {
+      "file": "transformer.md",
+      "group": "atlas",
+      "diagram_index": 1,
+      "title": "Tokenization, token embeddings and next-token prediction",
+      "status": "Conceptual decoder-style teaching model.",
+      "svg_path": "diagrams/transformer-01.svg"
+    },
+    {
+      "file": "transformer.md",
+      "group": "atlas",
+      "diagram_index": 2,
+      "title": "Q, K and V make attention a weighted information lookup",
+      "status": "Conceptual mathematics; values are not HydroLens model weights.",
+      "svg_path": "diagrams/transformer-02.svg"
+    },
+    {
+      "file": "transformer.md",
+      "group": "atlas",
+      "diagram_index": 3,
+      "title": "KV cache trades recomputation for memory",
+      "status": "Conceptual runtime behavior; cache layout belongs to Ollama/model backend.",
+      "svg_path": "diagrams/transformer-03.svg"
+    },
+    {
+      "file": "02-api-testing.md",
+      "group": "lab",
+      "diagram_index": 1,
+      "title": "Request trace: frontend is not required",
+      "status": "See chapter",
+      "svg_path": "diagrams/lab-02-api-testing-01.svg"
+    },
+    {
+      "file": "03-database-testing.md",
+      "group": "lab",
+      "diagram_index": 1,
+      "title": "Relationships and lifecycle",
+      "status": "See chapter",
+      "svg_path": "diagrams/lab-03-database-testing-01.svg"
+    },
+    {
+      "file": "03-database-testing.md",
+      "group": "lab",
+      "diagram_index": 2,
+      "title": "Inspect indexes and constraints before guessing performance",
+      "status": "See chapter",
+      "svg_path": "diagrams/lab-03-database-testing-02.svg"
+    },
+    {
+      "file": "04-pdf-ingestion.md",
+      "group": "lab",
+      "diagram_index": 1,
+      "title": "Trace the implemented transformation",
+      "status": "See chapter",
+      "svg_path": "diagrams/lab-04-pdf-ingestion-01.svg"
+    },
+    {
+      "file": "05-embeddings.md",
+      "group": "lab",
+      "diagram_index": 1,
+      "title": "Lab05 — Understand an embedding without pretending it is a fact table",
+      "status": "See chapter",
+      "svg_path": "diagrams/lab-05-embeddings-01.svg"
+    },
+    {
+      "file": "07-rag-pipeline.md",
+      "group": "lab",
+      "diagram_index": 1,
+      "title": "Lab07 — Trace source evidence through the real local RAG pipeline",
+      "status": "See chapter",
+      "svg_path": "diagrams/lab-07-rag-pipeline-01.svg"
+    },
+    {
+      "file": "08-citation-verification.md",
+      "group": "lab",
+      "diagram_index": 1,
+      "title": "Lab08 — A citation can be valid and still be the wrong answer",
+      "status": "See chapter",
+      "svg_path": "diagrams/lab-08-citation-verification-01.svg"
+    },
+    {
+      "file": "09-ollama-testing.md",
+      "group": "lab",
+      "diagram_index": 1,
+      "title": "Lab09 — Inspect local inference without confusing service status with a model run",
+      "status": "See chapter",
+      "svg_path": "diagrams/lab-09-ollama-testing-01.svg"
+    },
+    {
+      "file": "10-model-benchmarking.md",
+      "group": "lab",
+      "diagram_index": 1,
+      "title": "Lab10 — Measure cold/warm inference and understand what was measured",
+      "status": "See chapter",
+      "svg_path": "diagrams/lab-10-model-benchmarking-01.svg"
+    },
+    {
+      "file": "11-postgis.md",
+      "group": "lab",
+      "diagram_index": 1,
+      "title": "Temporary synthetic stations: explain index-assisted distance",
+      "status": "the inspected native PostgreSQL target has pgvector; native PostGIS availability was not established. The supplied Docker PostgreSQL image installs PostGIS, but Docker runtime was not available during the earlier native milestone. This chapter is an actionable **conditional** exercise, not evidence of a successful spatial query. Do not install extensions or change a shared database without authorization.",
+      "svg_path": "diagrams/lab-11-postgis-01.svg"
+    },
+    {
+      "file": "12-environmental-data.md",
+      "group": "lab",
+      "diagram_index": 1,
+      "title": "DATA-01 — Bytes → records → display",
+      "status": "See chapter",
+      "svg_path": "diagrams/lab-12-environmental-data-01.svg"
+    },
+    {
+      "file": "13-scientific-simulation.md",
+      "group": "lab",
+      "diagram_index": 1,
+      "title": "Units first",
+      "status": "See chapter",
+      "svg_path": "diagrams/lab-13-scientific-simulation-01.svg"
+    },
+    {
+      "file": "14-docker-testing.md",
+      "group": "lab",
+      "diagram_index": 1,
+      "title": "Debugging network hops",
+      "status": "See chapter",
+      "svg_path": "diagrams/lab-14-docker-testing-01.svg"
+    },
+    {
+      "file": "16-playwright-testing.md",
+      "group": "lab",
+      "diagram_index": 1,
+      "title": "Lab16 — Inspect the real interface and separate browser contracts from inference",
+      "status": "See chapter",
+      "svg_path": "diagrams/lab-16-playwright-testing-01.svg"
+    }
+  ]
+}

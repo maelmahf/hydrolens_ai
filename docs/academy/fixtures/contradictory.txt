@@ -1,0 +1,1 @@
+SYNTHETIC CONTRADICTION FIXTURE - NOT FIELD DATA. A deliberately conflicting fictional note claims that annual recharge of the Test Aquifer is 90 mm, not 60 mm. This is an intentional contradiction for testing source comparison, not a correction to the original fixture.

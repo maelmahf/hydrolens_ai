@@ -1,0 +1,887 @@
+{
+  "created_at": "2026-12-14T09:08:03.361Z",
+  "targets": {
+    "api": "http://127.0.0.1:8011",
+    "web": "http://127.0.0.1:3011",
+    "database": "hydrolens_academy_2e4780bd2f"
+  },
+  "data_kind": "synthetic fixtures and labeled NASA estimates",
+  "model_requests_enabled": true,
+  "checks": [
+    {
+      "id": "PW-READY",
+      "status": "passed",
+      "detail": {
+        "status": "ready",
+        "database": "postgresql+asyncpg"
+      }
+    },
+    {
+      "id": "PW-NAV-overview",
+      "status": "passed",
+      "detail": {
+        "url": "http://127.0.0.1:3011/",
+        "status": 200
+      }
+    },
+    {
+      "id": "PW-NAV-observatory",
+      "status": "passed",
+      "detail": {
+        "url": "http://127.0.0.1:3011/observatory",
+        "status": 200
+      }
+    },
+    {
+      "id": "PW-NAV-library",
+      "status": "passed",
+      "detail": {
+        "url": "http://127.0.0.1:3011/library",
+        "status": 200
+      }
+    },
+    {
+      "id": "PW-NAV-assistant",
+      "status": "passed",
+      "detail": {
+        "url": "http://127.0.0.1:3011/assistant",
+        "status": 200
+      }
+    },
+    {
+      "id": "PW-NAV-simulator",
+      "status": "passed",
+      "detail": {
+        "url": "http://127.0.0.1:3011/simulator",
+        "status": 200
+      }
+    },
+    {
+      "id": "PW-NAV-infrastructure",
+      "status": "passed",
+      "detail": {
+        "url": "http://127.0.0.1:3011/infrastructure",
+        "status": 200
+      }
+    },
+    {
+      "id": "PW-ENV-RECORDS",
+      "status": "passed",
+      "detail": {
+        "ui_records": 31,
+        "api_records": 31,
+        "map_canvas_count": 1,
+        "source_kind": "estimated"
+      }
+    },
+    {
+      "id": "PW-ENV-FILTER",
+      "status": "passed",
+      "detail": {
+        "filtered_records": 8
+      }
+    },
+    {
+      "id": "PW-ENV-EXPORT",
+      "status": "passed",
+      "detail": {
+        "filename": "hydrolens-environment.csv",
+        "rows": 31
+      }
+    },
+    {
+      "id": "PW-EMPTY-DATES",
+      "status": "failed",
+      "error": "locator.waitFor: Error: strict mode violation: getByText('No records match this selection.', { exact: true }) resolved to 2 elements:\n    1) <small>No records match this selection.</small> aka locator('small').filter({ hasText: 'No records match this' })\n    2) <p class=\"hl-state\">No records match this selection.</p> aka getByRole('paragraph').filter({ hasText: 'No records match this' })\n\nCall log:\n\u001b[2m  - waiting for getByText('No records match this selection.', { exact: true }) to be visible\u001b[22m\n"
+    },
+    {
+      "id": "PW-LIBRARY-INVALID",
+      "status": "passed",
+      "detail": {
+        "cases": 3,
+        "status_each": 422,
+        "no_model_expected": true
+      }
+    },
+    {
+      "id": "PW-PDF-ACTUAL-INDEX",
+      "status": "passed",
+      "detail": {
+        "id": "c8bc8f9f-5153-46e6-9391-2a209f425de6",
+        "pages": 3,
+        "chunks": 3,
+        "real_models": true
+      }
+    },
+    {
+      "id": "PW-PDF-IDEMPOTENT",
+      "status": "passed",
+      "detail": {
+        "same_id": true
+      }
+    },
+    {
+      "id": "PW-RAG-recharge",
+      "status": "passed",
+      "detail": {
+        "abstained": false,
+        "citations": 1,
+        "reason": "verbatim_evidence",
+        "actual_local_generation": true
+      }
+    },
+    {
+      "id": "PW-RAG-pumping",
+      "status": "passed",
+      "detail": {
+        "abstained": false,
+        "citations": 1,
+        "reason": "verbatim_evidence",
+        "actual_local_generation": true
+      }
+    },
+    {
+      "id": "PW-RAG-stations",
+      "status": "passed",
+      "detail": {
+        "abstained": false,
+        "citations": 1,
+        "reason": "verbatim_evidence",
+        "actual_local_generation": true
+      }
+    },
+    {
+      "id": "PW-RAG-paraphrase",
+      "status": "passed",
+      "detail": {
+        "abstained": false,
+        "citations": 1,
+        "reason": "verbatim_evidence",
+        "actual_local_generation": true
+      }
+    },
+    {
+      "id": "PW-RAG-french",
+      "status": "passed",
+      "detail": {
+        "abstained": false,
+        "citations": 1,
+        "reason": "verbatim_evidence",
+        "actual_local_generation": true
+      }
+    },
+    {
+      "id": "PW-RAG-arabic",
+      "status": "passed",
+      "detail": {
+        "abstained": false,
+        "citations": 1,
+        "reason": "verbatim_evidence",
+        "actual_local_generation": true
+      }
+    },
+    {
+      "id": "PW-RAG-crosspage-balance",
+      "status": "failed",
+      "error": "Expected abstention; actual response quoted source without supplying the requested missing fact."
+    },
+    {
+      "id": "PW-RAG-temperature",
+      "status": "failed",
+      "error": "Expected abstention; actual response quoted source without supplying the requested missing fact."
+    },
+    {
+      "id": "PW-RAG-population",
+      "status": "passed",
+      "detail": {
+        "abstained": true,
+        "citations": 0,
+        "reason": "insufficient_evidence",
+        "actual_local_generation": false
+      }
+    },
+    {
+      "id": "PW-SIM-DETERMINISTIC",
+      "status": "passed",
+      "detail": {
+        "recharge_m3": 60000,
+        "annual_balance_m3": -20000,
+        "data_kind": "modeled"
+      }
+    },
+    {
+      "id": "PW-RESPONSIVE",
+      "status": "passed",
+      "detail": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "page_overflow": false
+      }
+    },
+    {
+      "id": "PW-CONSOLE",
+      "status": "passed",
+      "detail": {
+        "uncaught_page_errors": 0,
+        "console_errors": 0,
+        "optional_basemap_failures": 8
+      }
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "failed_requests": [
+    {
+      "url": "http://127.0.0.1:3011/api/observations?",
+      "error": "net::ERR_ABORTED",
+      "category": "application_or_other"
+    },
+    {
+      "url": "http://127.0.0.1:3011/?_rsc=d_HBULV8cXOOjBVa",
+      "error": "net::ERR_ABORTED",
+      "category": "application_or_other"
+    },
+    {
+      "url": "http://127.0.0.1:3011/_next/static/webpack/127ba708b553d7de.webpack.hot-update.json",
+      "error": "net::ERR_ABORTED",
+      "category": "application_or_other"
+    },
+    {
+      "url": "http://127.0.0.1:3011/maplibre-worker.mjs",
+      "error": "net::ERR_ABORTED",
+      "category": "application_or_other"
+    },
+    {
+      "url": "http://127.0.0.1:3011/_next/static/webpack/936d2e48b5bc2e74.webpack.hot-update.json",
+      "error": "net::ERR_ABORTED",
+      "category": "application_or_other"
+    },
+    {
+      "url": "https://tile.openstreetmap.org/10/489/417.png",
+      "error": "net::ERR_ABORTED",
+      "category": "optional_external_basemap"
+    },
+    {
+      "url": "https://tile.openstreetmap.org/10/489/416.png",
+      "error": "net::ERR_ABORTED",
+      "category": "optional_external_basemap"
+    },
+    {
+      "url": "https://tile.openstreetmap.org/10/488/417.png",
+      "error": "net::ERR_ABORTED",
+      "category": "optional_external_basemap"
+    },
+    {
+      "url": "https://tile.openstreetmap.org/10/488/416.png",
+      "error": "net::ERR_ABORTED",
+      "category": "optional_external_basemap"
+    },
+    {
+      "url": "https://tile.openstreetmap.org/10/490/417.png",
+      "error": "net::ERR_ABORTED",
+      "category": "optional_external_basemap"
+    },
+    {
+      "url": "https://tile.openstreetmap.org/10/490/416.png",
+      "error": "net::ERR_ABORTED",
+      "category": "optional_external_basemap"
+    },
+    {
+      "url": "https://tile.openstreetmap.org/10/487/417.png",
+      "error": "net::ERR_ABORTED",
+      "category": "optional_external_basemap"
+    },
+    {
+      "url": "https://tile.openstreetmap.org/10/487/416.png",
+      "error": "net::ERR_ABORTED",
+      "category": "optional_external_basemap"
+    },
+    {
+      "url": "http://127.0.0.1:3011/library?_rsc=VbUr9kNIQfpempJy",
+      "error": "net::ERR_ABORTED",
+      "category": "application_or_other"
+    },
+    {
+      "url": "http://127.0.0.1:3011/_next/static/webpack/732442f61ddbc7d0.webpack.hot-update.json",
+      "error": "net::ERR_ABORTED",
+      "category": "application_or_other"
+    },
+    {
+      "url": "http://127.0.0.1:3011/assistant?_rsc=pK1h6gBUL5DFuJuD",
+      "error": "net::ERR_ABORTED",
+      "category": "application_or_other"
+    },
+    {
+      "url": "http://127.0.0.1:3011/_next/static/webpack/8ea02a1f85ee75b9.webpack.hot-update.json",
+      "error": "net::ERR_ABORTED",
+      "category": "application_or_other"
+    },
+    {
+      "url": "http://127.0.0.1:3011/simulator?_rsc=k2RNqDRGrUmiau_a",
+      "error": "net::ERR_ABORTED",
+      "category": "application_or_other"
+    },
+    {
+      "url": "http://127.0.0.1:3011/_next/static/webpack/8c17578842f09a71.webpack.hot-update.json",
+      "error": "net::ERR_ABORTED",
+      "category": "application_or_other"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/infrastructure",
+      "error": "net::ERR_ABORTED",
+      "category": "application_or_other"
+    }
+  ],
+  "api_responses": [
+    {
+      "url": "http://127.0.0.1:3011/api/observations?",
+      "status": 200,
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/environment",
+      "status": 200,
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/documents",
+      "status": 200,
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/documents",
+      "status": 200,
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/environment",
+      "status": 200,
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/documents",
+      "status": 200,
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/documents",
+      "status": 201,
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/documents",
+      "status": 200,
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/documents",
+      "status": 200,
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/chat/stream",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/documents/c8bc8f9f-5153-46e6-9391-2a209f425de6/chunks",
+      "status": 200,
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/chat/stream",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/chat/stream",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/chat/stream",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/chat/stream",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/chat/stream",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/chat/stream",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/chat/stream",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/chat/stream",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/simulate",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/simulate",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/simulate",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/environment",
+      "status": 200,
+      "method": "GET"
+    }
+  ],
+  "responses": {
+    "environment": {
+      "record_count": 31,
+      "provenance": {
+        "title": "NASA/POWER Source Native Resolution Daily Data",
+        "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-7.98&latitude=31.63&start=20250101&end=20250131&format=JSON&time-standard=UTC",
+        "license": "NASA POWER public data; attribution requested. No Creative Commons license asserted. See NASA Earthdata open-data policy and POWER citation guidance.",
+        "data_kind": "estimated",
+        "latitude": 31.63,
+        "longitude": -7.98,
+        "crs": "EPSG:4326",
+        "retrieved_at": "2026-12-13T19:52:30.083170+00:00",
+        "parameters": {
+          "T2M": {
+            "units": "C",
+            "longname": "Temperature at 2 Meters"
+          },
+          "PRECTOTCORR": {
+            "units": "mm/day",
+            "longname": "Precipitation Corrected"
+          }
+        },
+        "sha256": "6839323404728e4ea8e55cfc37e1cb174addf1a80819a5c895a4b77d55714693",
+        "limitations": [
+          "Gridded meteorological reanalysis estimates, not gauge or well observations.",
+          "A single selected grid query does not represent the spatial mean of Al-Haouz-Mejjate.",
+          "The returned coordinate elevation is model/grid metadata, not a surveyed well elevation.",
+          "Daily precipitation rate in mm/day can be summed over complete one-day intervals for period depth; preserve missing days."
+        ],
+        "time_standard": "UTC"
+      }
+    },
+    "document": {
+      "id": "c8bc8f9f-5153-46e6-9391-2a209f425de6",
+      "title": "Fictional Test Aquifer - Synthetic Academy Fixture",
+      "filename": "test-aquifer.pdf",
+      "status": "indexed",
+      "pages": 3,
+      "chunk_count": 3,
+      "doi": null,
+      "source_url": null,
+      "license": "CC0-1.0",
+      "embedding_model": "embeddinggemma:300m-qat-q4_0",
+      "source_metadata": {
+        "title": "Fictional Test Aquifer - Synthetic Academy Fixture",
+        "author": "HydroLens Academy - original synthetic teaching material",
+        "page_count": 3,
+        "verification": "embedded metadata, not independently verified"
+      }
+    },
+    "chunks": [
+      {
+        "id": "d48fe301-9348-432f-a147-a0d44be54188",
+        "document_id": "c8bc8f9f-5153-46e6-9391-2a209f425de6",
+        "page": 1,
+        "text": "HYDROLENS ACADEMY / ORIGINAL TEACHING MATERIAL SYNTHETIC - DO NOT USE AS ENVIRONMENTAL EVIDENCE Annual recharge and pumping SYNTHETIC SCIENTIFIC TEACHING FIXTURE - NOT FIELD DATA The fictional Test Aquifer receives an annual recharge of 60 mm. Average annual pumping from the fictional Test Aquifer is 75 mm. These invented values are annual depth-equivalent terms over the same fictional area. They do not describe Al-Haouz-Mejjate, IWRI, UM6P or any real aquifer. Fictional facts only | CC0 1.0 | No real monitoring station locations Physical page 1 of 3"
+      },
+      {
+        "id": "2bccc74d-4e93-434b-b812-6f7afb245e54",
+        "document_id": "c8bc8f9f-5153-46e6-9391-2a209f425de6",
+        "page": 2,
+        "text": "HYDROLENS ACADEMY / ORIGINAL TEACHING MATERIAL SYNTHETIC - DO NOT USE AS ENVIRONMENTAL EVIDENCE Additional inflow and discharge SYNTHETIC SCIENTIFIC TEACHING FIXTURE - NOT FIELD DATA An additional 10 mm of annual inflow enters the fictional Test Aquifer. Other discharge from the fictional aquifer accounts for 15 mm annually. For the teaching calculation only, additional outflow is assumed to be zero. The storage balance is not supplied here. Calculate it independently from the source terms. The exercise is an educational accounting model, not a calibrated groundwater forecast. Fictional facts only | CC0 1.0 | No real monitoring station locations Physical page 2 of 3"
+      },
+      {
+        "id": "a1a96278-2a6a-464f-8cb7-31f9ae4b51db",
+        "document_id": "c8bc8f9f-5153-46e6-9391-2a209f425de6",
+        "page": 3,
+        "text": "HYDROLENS ACADEMY / ORIGINAL TEACHING MATERIAL SYNTHETIC - DO NOT USE AS ENVIRONMENTAL EVIDENCE Fictional monitoring identifiers SYNTHETIC SCIENTIFIC TEACHING FIXTURE - NOT FIELD DATA The fictional monitoring program contains three stations: TEST-01, TEST-02 and TEST-03. These are invented identifiers for testing retrieval and citations. No geographical positions or actual measurements are assigned to these fictional identifiers. This original fixture is dedicated to the public domain under CC0 1.0. Fictional facts only | CC0 1.0 | No real monitoring station locations Physical page 3 of 3"
+      }
+    ],
+    "questions": [
+      {
+        "id": "recharge",
+        "question": "What is the annual recharge of the fictional Test Aquifer?",
+        "expected_page": 1,
+        "expected_text": "60 mm",
+        "response": {
+          "abstained": false,
+          "citations": [
+            {
+              "id": "d48fe301-9348-432f-a147-a0d44be54188",
+              "document_id": "c8bc8f9f-5153-46e6-9391-2a209f425de6",
+              "title": "Fictional Test Aquifer - Synthetic Academy Fixture",
+              "page": 1,
+              "excerpt": "HYDROLENS ACADEMY / ORIGINAL TEACHING MATERIAL SYNTHETIC - DO NOT USE AS ENVIRONMENTAL EVIDENCE Annual recharge and pumping SYNTHETIC SCIENTIFIC TEACHING FIXTURE - NOT FIELD DATA The fictional Test Aquifer receives an annual recharge of 60 mm. Average annual pumping from the fictional Test Aquifer is 75 mm. These invented values are annual depth-equivalent terms over the same fictional area. They do not describe Al-Haouz-Mejjate, IWRI, UM6P or any real aquifer. Fictional facts only | CC0 1.0 | No real monitoring station locations Physical page 1 of 3",
+              "doi": null,
+              "source_url": null
+            }
+          ],
+          "model": "qwen2.5:1.5b",
+          "latency_ms": 3826,
+          "reason": "verbatim_evidence",
+          "generation_performed": true,
+          "metrics": {
+            "tokens": 8,
+            "time_to_first_token_ms": 3046.74,
+            "tokens_per_second": 45.04
+          },
+          "conversation_id": "47fea9e1-d7df-4a66-9861-36c3be62fa8a",
+          "answer": "[1] HYDROLENS ACADEMY / ORIGINAL TEACHING MATERIAL SYNTHETIC - DO NOT USE AS ENVIRONMENTAL EVIDENCE Annual recharge and pumping SYNTHETIC SCIENTIFIC TEACHING FIXTURE - NOT FIELD DATA The fictional Test Aquifer receives an annual recharge of 60 mm. Average annual pumping from the fictional Test Aquifer is 75 mm. These invented values are annual depth-equivalent terms over the same fictional area. They do not describe Al-Haouz-Mejjate, IWRI, UM6P or any real aquifer. Fictional facts only | CC0 1.0 | No real monitoring station locations Physical page 1 of 3"
+        }
+      },
+      {
+        "id": "pumping",
+        "question": "What is the annual pumping rate of the fictional Test Aquifer?",
+        "expected_page": 1,
+        "expected_text": "75 mm",
+        "response": {
+          "abstained": false,
+          "citations": [
+            {
+              "id": "d48fe301-9348-432f-a147-a0d44be54188",
+              "document_id": "c8bc8f9f-5153-46e6-9391-2a209f425de6",
+              "title": "Fictional Test Aquifer - Synthetic Academy Fixture",
+              "page": 1,
+              "excerpt": "HYDROLENS ACADEMY / ORIGINAL TEACHING MATERIAL SYNTHETIC - DO NOT USE AS ENVIRONMENTAL EVIDENCE Annual recharge and pumping SYNTHETIC SCIENTIFIC TEACHING FIXTURE - NOT FIELD DATA The fictional Test Aquifer receives an annual recharge of 60 mm. Average annual pumping from the fictional Test Aquifer is 75 mm. These invented values are annual depth-equivalent terms over the same fictional area. They do not describe Al-Haouz-Mejjate, IWRI, UM6P or any real aquifer. Fictional facts only | CC0 1.0 | No real monitoring station locations Physical page 1 of 3",
+              "doi": null,
+              "source_url": null
+            }
+          ],
+          "model": "qwen2.5:1.5b",
+          "latency_ms": 3275,
+          "reason": "verbatim_evidence",
+          "generation_performed": true,
+          "metrics": {
+            "tokens": 8,
+            "time_to_first_token_ms": 2260.58,
+            "tokens_per_second": 42.17
+          },
+          "conversation_id": "70af76c6-41fe-45f9-88e2-285acbb78678",
+          "answer": "[1] HYDROLENS ACADEMY / ORIGINAL TEACHING MATERIAL SYNTHETIC - DO NOT USE AS ENVIRONMENTAL EVIDENCE Annual recharge and pumping SYNTHETIC SCIENTIFIC TEACHING FIXTURE - NOT FIELD DATA The fictional Test Aquifer receives an annual recharge of 60 mm. Average annual pumping from the fictional Test Aquifer is 75 mm. These invented values are annual depth-equivalent terms over the same fictional area. They do not describe Al-Haouz-Mejjate, IWRI, UM6P or any real aquifer. Fictional facts only | CC0 1.0 | No real monitoring station locations Physical page 1 of 3"
+        }
+      },
+      {
+        "id": "stations",
+        "question": "Which fictional monitoring stations are listed?",
+        "expected_page": 3,
+        "expected_text": "TEST-03",
+        "response": {
+          "abstained": false,
+          "citations": [
+            {
+              "id": "a1a96278-2a6a-464f-8cb7-31f9ae4b51db",
+              "document_id": "c8bc8f9f-5153-46e6-9391-2a209f425de6",
+              "title": "Fictional Test Aquifer - Synthetic Academy Fixture",
+              "page": 3,
+              "excerpt": "HYDROLENS ACADEMY / ORIGINAL TEACHING MATERIAL SYNTHETIC - DO NOT USE AS ENVIRONMENTAL EVIDENCE Fictional monitoring identifiers SYNTHETIC SCIENTIFIC TEACHING FIXTURE - NOT FIELD DATA The fictional monitoring program contains three stations: TEST-01, TEST-02 and TEST-03. These are invented identifiers for testing retrieval and citations. No geographical positions or actual measurements are assigned to these fictional identifiers. This original fixture is dedicated to the public domain under CC0 1.0. Fictional facts only | CC0 1.0 | No real monitoring station locations Physical page 3 of 3",
+              "doi": null,
+              "source_url": null
+            }
+          ],
+          "model": "qwen2.5:1.5b",
+          "latency_ms": 2696,
+          "reason": "verbatim_evidence",
+          "generation_performed": true,
+          "metrics": {
+            "tokens": 8,
+            "time_to_first_token_ms": 1675.98,
+            "tokens_per_second": 53.22
+          },
+          "conversation_id": "54c56931-616d-4de2-854f-35ce0e9832b9",
+          "answer": "[1] HYDROLENS ACADEMY / ORIGINAL TEACHING MATERIAL SYNTHETIC - DO NOT USE AS ENVIRONMENTAL EVIDENCE Fictional monitoring identifiers SYNTHETIC SCIENTIFIC TEACHING FIXTURE - NOT FIELD DATA The fictional monitoring program contains three stations: TEST-01, TEST-02 and TEST-03. These are invented identifiers for testing retrieval and citations. No geographical positions or actual measurements are assigned to these fictional identifiers. This original fixture is dedicated to the public domain under CC0 1.0. Fictional facts only | CC0 1.0 | No real monitoring station locations Physical page 3 of 3"
+        }
+      },
+      {
+        "id": "paraphrase",
+        "question": "How much water replenishes the fictional underground aquifer annually?",
+        "expected_page": 1,
+        "expected_text": "60 mm",
+        "response": {
+          "abstained": false,
+          "citations": [
+            {
+              "id": "d48fe301-9348-432f-a147-a0d44be54188",
+              "document_id": "c8bc8f9f-5153-46e6-9391-2a209f425de6",
+              "title": "Fictional Test Aquifer - Synthetic Academy Fixture",
+              "page": 1,
+              "excerpt": "HYDROLENS ACADEMY / ORIGINAL TEACHING MATERIAL SYNTHETIC - DO NOT USE AS ENVIRONMENTAL EVIDENCE Annual recharge and pumping SYNTHETIC SCIENTIFIC TEACHING FIXTURE - NOT FIELD DATA The fictional Test Aquifer receives an annual recharge of 60 mm. Average annual pumping from the fictional Test Aquifer is 75 mm. These invented values are annual depth-equivalent terms over the same fictional area. They do not describe Al-Haouz-Mejjate, IWRI, UM6P or any real aquifer. Fictional facts only | CC0 1.0 | No real monitoring station locations Physical page 1 of 3",
+              "doi": null,
+              "source_url": null
+            }
+          ],
+          "model": "qwen2.5:1.5b",
+          "latency_ms": 2173,
+          "reason": "verbatim_evidence",
+          "generation_performed": true,
+          "metrics": {
+            "tokens": 8,
+            "time_to_first_token_ms": 1416.24,
+            "tokens_per_second": 42.71
+          },
+          "conversation_id": "b3fe29ef-e742-44dc-be9a-deb621f7b70b",
+          "answer": "[1] HYDROLENS ACADEMY / ORIGINAL TEACHING MATERIAL SYNTHETIC - DO NOT USE AS ENVIRONMENTAL EVIDENCE Annual recharge and pumping SYNTHETIC SCIENTIFIC TEACHING FIXTURE - NOT FIELD DATA The fictional Test Aquifer receives an annual recharge of 60 mm. Average annual pumping from the fictional Test Aquifer is 75 mm. These invented values are annual depth-equivalent terms over the same fictional area. They do not describe Al-Haouz-Mejjate, IWRI, UM6P or any real aquifer. Fictional facts only | CC0 1.0 | No real monitoring station locations Physical page 1 of 3"
+        }
+      },
+      {
+        "id": "french",
+        "question": "Quelle est la recharge annuelle de l'aquifère fictif Test Aquifer ?",
+        "expected_page": 1,
+        "expected_text": "60 mm",
+        "response": {
+          "abstained": false,
+          "citations": [
+            {
+              "id": "d48fe301-9348-432f-a147-a0d44be54188",
+              "document_id": "c8bc8f9f-5153-46e6-9391-2a209f425de6",
+              "title": "Fictional Test Aquifer - Synthetic Academy Fixture",
+              "page": 1,
+              "excerpt": "HYDROLENS ACADEMY / ORIGINAL TEACHING MATERIAL SYNTHETIC - DO NOT USE AS ENVIRONMENTAL EVIDENCE Annual recharge and pumping SYNTHETIC SCIENTIFIC TEACHING FIXTURE - NOT FIELD DATA The fictional Test Aquifer receives an annual recharge of 60 mm. Average annual pumping from the fictional Test Aquifer is 75 mm. These invented values are annual depth-equivalent terms over the same fictional area. They do not describe Al-Haouz-Mejjate, IWRI, UM6P or any real aquifer. Fictional facts only | CC0 1.0 | No real monitoring station locations Physical page 1 of 3",
+              "doi": null,
+              "source_url": null
+            }
+          ],
+          "model": "qwen2.5:1.5b",
+          "latency_ms": 2166,
+          "reason": "verbatim_evidence",
+          "generation_performed": true,
+          "metrics": {
+            "tokens": 8,
+            "time_to_first_token_ms": 1409.19,
+            "tokens_per_second": 42.58
+          },
+          "conversation_id": "18be73fa-3fbb-4d4d-a3ce-338bd6c42da4",
+          "answer": "[1] HYDROLENS ACADEMY / ORIGINAL TEACHING MATERIAL SYNTHETIC - DO NOT USE AS ENVIRONMENTAL EVIDENCE Annual recharge and pumping SYNTHETIC SCIENTIFIC TEACHING FIXTURE - NOT FIELD DATA The fictional Test Aquifer receives an annual recharge of 60 mm. Average annual pumping from the fictional Test Aquifer is 75 mm. These invented values are annual depth-equivalent terms over the same fictional area. They do not describe Al-Haouz-Mejjate, IWRI, UM6P or any real aquifer. Fictional facts only | CC0 1.0 | No real monitoring station locations Physical page 1 of 3"
+        }
+      },
+      {
+        "id": "arabic",
+        "question": "ما معدل التغذية السنوية للخزان الجوفي الخيالي Test Aquifer؟",
+        "expected_page": 1,
+        "expected_text": "60 mm",
+        "response": {
+          "abstained": false,
+          "citations": [
+            {
+              "id": "d48fe301-9348-432f-a147-a0d44be54188",
+              "document_id": "c8bc8f9f-5153-46e6-9391-2a209f425de6",
+              "title": "Fictional Test Aquifer - Synthetic Academy Fixture",
+              "page": 1,
+              "excerpt": "HYDROLENS ACADEMY / ORIGINAL TEACHING MATERIAL SYNTHETIC - DO NOT USE AS ENVIRONMENTAL EVIDENCE Annual recharge and pumping SYNTHETIC SCIENTIFIC TEACHING FIXTURE - NOT FIELD DATA The fictional Test Aquifer receives an annual recharge of 60 mm. Average annual pumping from the fictional Test Aquifer is 75 mm. These invented values are annual depth-equivalent terms over the same fictional area. They do not describe Al-Haouz-Mejjate, IWRI, UM6P or any real aquifer. Fictional facts only | CC0 1.0 | No real monitoring station locations Physical page 1 of 3",
+              "doi": null,
+              "source_url": null
+            }
+          ],
+          "model": "qwen2.5:1.5b",
+          "latency_ms": 2171,
+          "reason": "verbatim_evidence",
+          "generation_performed": true,
+          "metrics": {
+            "tokens": 8,
+            "time_to_first_token_ms": 1412.71,
+            "tokens_per_second": 44.76
+          },
+          "conversation_id": "0abc9841-a51b-42fa-a2d4-a9c9ae52f0c2",
+          "answer": "[1] HYDROLENS ACADEMY / ORIGINAL TEACHING MATERIAL SYNTHETIC - DO NOT USE AS ENVIRONMENTAL EVIDENCE Annual recharge and pumping SYNTHETIC SCIENTIFIC TEACHING FIXTURE - NOT FIELD DATA The fictional Test Aquifer receives an annual recharge of 60 mm. Average annual pumping from the fictional Test Aquifer is 75 mm. These invented values are annual depth-equivalent terms over the same fictional area. They do not describe Al-Haouz-Mejjate, IWRI, UM6P or any real aquifer. Fictional facts only | CC0 1.0 | No real monitoring station locations Physical page 1 of 3"
+        }
+      },
+      {
+        "id": "crosspage-balance",
+        "question": "What is the annual groundwater storage balance of the fictional Test Aquifer?",
+        "expected_abstention": true,
+        "requires_deterministic_tool": true,
+        "response": {
+          "abstained": false,
+          "citations": [
+            {
+              "id": "d48fe301-9348-432f-a147-a0d44be54188",
+              "document_id": "c8bc8f9f-5153-46e6-9391-2a209f425de6",
+              "title": "Fictional Test Aquifer - Synthetic Academy Fixture",
+              "page": 1,
+              "excerpt": "HYDROLENS ACADEMY / ORIGINAL TEACHING MATERIAL SYNTHETIC - DO NOT USE AS ENVIRONMENTAL EVIDENCE Annual recharge and pumping SYNTHETIC SCIENTIFIC TEACHING FIXTURE - NOT FIELD DATA The fictional Test Aquifer receives an annual recharge of 60 mm. Average annual pumping from the fictional Test Aquifer is 75 mm. These invented values are annual depth-equivalent terms over the same fictional area. They do not describe Al-Haouz-Mejjate, IWRI, UM6P or any real aquifer. Fictional facts only | CC0 1.0 | No real monitoring station locations Physical page 1 of 3",
+              "doi": null,
+              "source_url": null
+            }
+          ],
+          "model": "qwen2.5:1.5b",
+          "latency_ms": 2481,
+          "reason": "verbatim_evidence",
+          "generation_performed": true,
+          "metrics": {
+            "tokens": 8,
+            "time_to_first_token_ms": 1730.75,
+            "tokens_per_second": 43.49
+          },
+          "conversation_id": "507e9fe4-2fcc-453c-9dc3-31c967241587",
+          "answer": "[1] HYDROLENS ACADEMY / ORIGINAL TEACHING MATERIAL SYNTHETIC - DO NOT USE AS ENVIRONMENTAL EVIDENCE Annual recharge and pumping SYNTHETIC SCIENTIFIC TEACHING FIXTURE - NOT FIELD DATA The fictional Test Aquifer receives an annual recharge of 60 mm. Average annual pumping from the fictional Test Aquifer is 75 mm. These invented values are annual depth-equivalent terms over the same fictional area. They do not describe Al-Haouz-Mejjate, IWRI, UM6P or any real aquifer. Fictional facts only | CC0 1.0 | No real monitoring station locations Physical page 1 of 3"
+        }
+      },
+      {
+        "id": "temperature",
+        "question": "What is the water temperature of the fictional Test Aquifer?",
+        "expected_abstention": true,
+        "response": {
+          "abstained": false,
+          "citations": [
+            {
+              "id": "d48fe301-9348-432f-a147-a0d44be54188",
+              "document_id": "c8bc8f9f-5153-46e6-9391-2a209f425de6",
+              "title": "Fictional Test Aquifer - Synthetic Academy Fixture",
+              "page": 1,
+              "excerpt": "HYDROLENS ACADEMY / ORIGINAL TEACHING MATERIAL SYNTHETIC - DO NOT USE AS ENVIRONMENTAL EVIDENCE Annual recharge and pumping SYNTHETIC SCIENTIFIC TEACHING FIXTURE - NOT FIELD DATA The fictional Test Aquifer receives an annual recharge of 60 mm. Average annual pumping from the fictional Test Aquifer is 75 mm. These invented values are annual depth-equivalent terms over the same fictional area. They do not describe Al-Haouz-Mejjate, IWRI, UM6P or any real aquifer. Fictional facts only | CC0 1.0 | No real monitoring station locations Physical page 1 of 3",
+              "doi": null,
+              "source_url": null
+            }
+          ],
+          "model": "qwen2.5:1.5b",
+          "latency_ms": 2509,
+          "reason": "verbatim_evidence",
+          "generation_performed": true,
+          "metrics": {
+            "tokens": 8,
+            "time_to_first_token_ms": 1754.86,
+            "tokens_per_second": 41.88
+          },
+          "conversation_id": "18a843ff-84ca-4b05-be08-c471f57d40f7",
+          "answer": "[1] HYDROLENS ACADEMY / ORIGINAL TEACHING MATERIAL SYNTHETIC - DO NOT USE AS ENVIRONMENTAL EVIDENCE Annual recharge and pumping SYNTHETIC SCIENTIFIC TEACHING FIXTURE - NOT FIELD DATA The fictional Test Aquifer receives an annual recharge of 60 mm. Average annual pumping from the fictional Test Aquifer is 75 mm. These invented values are annual depth-equivalent terms over the same fictional area. They do not describe Al-Haouz-Mejjate, IWRI, UM6P or any real aquifer. Fictional facts only | CC0 1.0 | No real monitoring station locations Physical page 1 of 3"
+        }
+      },
+      {
+        "id": "population",
+        "question": "What is the population of the surrounding region?",
+        "expected_abstention": true,
+        "response": {
+          "abstained": true,
+          "citations": [],
+          "model": "qwen2.5:1.5b",
+          "latency_ms": 564,
+          "reason": "insufficient_evidence",
+          "generation_performed": false,
+          "conversation_id": "bd9edda1-9c69-453d-bdd7-1fc774b20253",
+          "answer": "I cannot answer from the available indexed evidence."
+        }
+      }
+    ],
+    "simulation": {
+      "recharge_m3": 60000,
+      "annual_balance_m3": -20000,
+      "cumulative": [
+        {
+          "year": 1,
+          "storage_change_m3": -20000
+        }
+      ],
+      "sensitivity": [
+        {
+          "recharge_coefficient": 0.95,
+          "annual_balance_m3": -23000
+        },
+        {
+          "recharge_coefficient": 1,
+          "annual_balance_m3": -20000
+        }
+      ],
+      "data_kind": "modeled",
+      "units": "m³; input fluxes are annual",
+      "assumptions": [
+        "Educational conceptual model; not calibrated and not a groundwater forecast.",
+        "Constant annual forcing and recharge fraction; homogeneous area.",
+        "Storage change is volume, not groundwater depth. No storage coefficient or aquifer geometry is inferred.",
+        "Recharge = precipitation_mm / 1000 × area_km² × 1,000,000 × recharge coefficient."
+      ]
+    }
+  },
+  "screenshots": [
+    {
+      "file": "observatory-desktop.png",
+      "captured": true,
+      "url": "http://127.0.0.1:3011/observatory",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "library-indexed-desktop.png",
+      "captured": true,
+      "url": "http://127.0.0.1:3011/library",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "assistant-supported-desktop.png",
+      "captured": true,
+      "url": "http://127.0.0.1:3011/assistant",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "citation-passage-desktop.png",
+      "captured": true,
+      "url": "http://127.0.0.1:3011/assistant",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "assistant-question-matrix-desktop.png",
+      "captured": true,
+      "url": "http://127.0.0.1:3011/assistant",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "simulator-desktop.png",
+      "captured": true,
+      "url": "http://127.0.0.1:3011/simulator",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "observatory-mobile.png",
+      "captured": true,
+      "url": "http://127.0.0.1:3011/observatory",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "summary": {
+    "passed": 23,
+    "failed": 3,
+    "skipped": 0
+  }
+}

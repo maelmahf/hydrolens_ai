@@ -1,0 +1,294 @@
+{
+  "created_at": "2026-12-14T09:10:56.315Z",
+  "targets": {
+    "api": "http://127.0.0.1:8011",
+    "web": "http://127.0.0.1:3011",
+    "database": "hydrolens_academy_2e4780bd2f"
+  },
+  "data_kind": "synthetic fixtures and labeled NASA estimates",
+  "model_requests_enabled": false,
+  "checks": [
+    {
+      "id": "PW-READY",
+      "status": "passed",
+      "detail": {
+        "status": "ready",
+        "database": "postgresql+asyncpg"
+      }
+    },
+    {
+      "id": "PW-NAV-overview",
+      "status": "passed",
+      "detail": {
+        "url": "http://127.0.0.1:3011/",
+        "status": 200
+      }
+    },
+    {
+      "id": "PW-NAV-observatory",
+      "status": "passed",
+      "detail": {
+        "url": "http://127.0.0.1:3011/observatory",
+        "status": 200
+      }
+    },
+    {
+      "id": "PW-NAV-library",
+      "status": "passed",
+      "detail": {
+        "url": "http://127.0.0.1:3011/library",
+        "status": 200
+      }
+    },
+    {
+      "id": "PW-NAV-assistant",
+      "status": "passed",
+      "detail": {
+        "url": "http://127.0.0.1:3011/assistant",
+        "status": 200
+      }
+    },
+    {
+      "id": "PW-NAV-simulator",
+      "status": "passed",
+      "detail": {
+        "url": "http://127.0.0.1:3011/simulator",
+        "status": 200
+      }
+    },
+    {
+      "id": "PW-NAV-infrastructure",
+      "status": "passed",
+      "detail": {
+        "url": "http://127.0.0.1:3011/infrastructure",
+        "status": 200
+      }
+    },
+    {
+      "id": "PW-ENV-RECORDS",
+      "status": "passed",
+      "detail": {
+        "ui_records": 31,
+        "api_records": 31,
+        "map_canvas_count": 1,
+        "source_kind": "estimated"
+      }
+    },
+    {
+      "id": "PW-ENV-FILTER",
+      "status": "passed",
+      "detail": {
+        "filtered_records": 8
+      }
+    },
+    {
+      "id": "PW-ENV-EXPORT",
+      "status": "passed",
+      "detail": {
+        "filename": "hydrolens-environment.csv",
+        "rows": 31
+      }
+    },
+    {
+      "id": "PW-EMPTY-DATES",
+      "status": "passed",
+      "detail": {
+        "empty_state_observed": true
+      }
+    },
+    {
+      "id": "PW-LIBRARY-INVALID",
+      "status": "passed",
+      "detail": {
+        "cases": 3,
+        "status_each": 422,
+        "no_model_expected": true
+      }
+    },
+    {
+      "id": "PW-PDF-RAG-MODEL",
+      "status": "skipped",
+      "reason": "--with-model not supplied; no inference or document indexing performed"
+    },
+    {
+      "id": "PW-SIM-DETERMINISTIC",
+      "status": "passed",
+      "detail": {
+        "recharge_m3": 60000,
+        "annual_balance_m3": -20000,
+        "data_kind": "modeled"
+      }
+    },
+    {
+      "id": "PW-RESPONSIVE",
+      "status": "passed",
+      "detail": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "page_overflow": false
+      }
+    },
+    {
+      "id": "PW-CONSOLE",
+      "status": "passed",
+      "detail": {
+        "uncaught_page_errors": 0,
+        "console_errors": 0,
+        "optional_basemap_failures": 0
+      }
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "failed_requests": [
+    {
+      "url": "http://127.0.0.1:3011/api/observations?",
+      "error": "net::ERR_ABORTED",
+      "category": "application_or_other"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/observations?",
+      "error": "net::ERR_ABORTED",
+      "category": "application_or_other"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/environment",
+      "error": "net::ERR_ABORTED",
+      "category": "application_or_other"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/documents",
+      "error": "net::ERR_ABORTED",
+      "category": "application_or_other"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/infrastructure",
+      "error": "net::ERR_ABORTED",
+      "category": "application_or_other"
+    }
+  ],
+  "api_responses": [
+    {
+      "url": "http://127.0.0.1:3011/api/environment",
+      "status": 200,
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/simulate",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/simulate",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/simulate",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:3011/api/environment",
+      "status": 200,
+      "method": "GET"
+    }
+  ],
+  "responses": {
+    "environment": {
+      "record_count": 31,
+      "provenance": {
+        "title": "NASA/POWER Source Native Resolution Daily Data",
+        "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-7.98&latitude=31.63&start=20250101&end=20250131&format=JSON&time-standard=UTC",
+        "license": "NASA POWER public data; attribution requested. No Creative Commons license asserted. See NASA Earthdata open-data policy and POWER citation guidance.",
+        "data_kind": "estimated",
+        "latitude": 31.63,
+        "longitude": -7.98,
+        "crs": "EPSG:4326",
+        "retrieved_at": "2026-12-13T19:52:30.083170+00:00",
+        "parameters": {
+          "T2M": {
+            "units": "C",
+            "longname": "Temperature at 2 Meters"
+          },
+          "PRECTOTCORR": {
+            "units": "mm/day",
+            "longname": "Precipitation Corrected"
+          }
+        },
+        "sha256": "6839323404728e4ea8e55cfc37e1cb174addf1a80819a5c895a4b77d55714693",
+        "limitations": [
+          "Gridded meteorological reanalysis estimates, not gauge or well observations.",
+          "A single selected grid query does not represent the spatial mean of Al-Haouz-Mejjate.",
+          "The returned coordinate elevation is model/grid metadata, not a surveyed well elevation.",
+          "Daily precipitation rate in mm/day can be summed over complete one-day intervals for period depth; preserve missing days."
+        ],
+        "time_standard": "UTC"
+      }
+    },
+    "simulation": {
+      "recharge_m3": 60000,
+      "annual_balance_m3": -20000,
+      "cumulative": [
+        {
+          "year": 1,
+          "storage_change_m3": -20000
+        }
+      ],
+      "sensitivity": [
+        {
+          "recharge_coefficient": 0.95,
+          "annual_balance_m3": -23000
+        },
+        {
+          "recharge_coefficient": 1,
+          "annual_balance_m3": -20000
+        }
+      ],
+      "data_kind": "modeled",
+      "units": "m³; input fluxes are annual",
+      "assumptions": [
+        "Educational conceptual model; not calibrated and not a groundwater forecast.",
+        "Constant annual forcing and recharge fraction; homogeneous area.",
+        "Storage change is volume, not groundwater depth. No storage coefficient or aquifer geometry is inferred.",
+        "Recharge = precipitation_mm / 1000 × area_km² × 1,000,000 × recharge coefficient."
+      ]
+    }
+  },
+  "screenshots": [
+    {
+      "file": "observatory-desktop.png",
+      "captured": true,
+      "url": "http://127.0.0.1:3011/observatory",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "simulator-desktop.png",
+      "captured": true,
+      "url": "http://127.0.0.1:3011/simulator",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "observatory-mobile.png",
+      "captured": true,
+      "url": "http://127.0.0.1:3011/observatory",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "summary": {
+    "passed": 15,
+    "failed": 0,
+    "skipped": 1
+  }
+}

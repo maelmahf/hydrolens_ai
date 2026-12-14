@@ -1,0 +1,34 @@
+{
+  "title": "Fictional Test Aquifer - Synthetic Academy Fixture",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "data_kind": "synthetic",
+  "page_count": 3,
+  "sha256": "9d0be0b7fe5ad8c31a2273974d1e54fc0b32e1abe96474c662c84cc62afa4d4f",
+  "bytes": 4511,
+  "authors": [
+    "HydroLens Academy - original synthetic teaching material"
+  ],
+  "facts": {
+    "recharge_mm_year": 60,
+    "pumping_mm_year": 75,
+    "inflow_mm_year": 10,
+    "other_discharge_mm_year": 15,
+    "outflow_mm_year": 0,
+    "stations": [
+      "TEST-01",
+      "TEST-02",
+      "TEST-03"
+    ]
+  },
+  "independent_expected_calculation": {
+    "annual_storage_change_mm": -20,
+    "area_km2": 1,
+    "annual_storage_change_m3": -20000.0
+  },
+  "limitations": [
+    "No actual aquifer, measurements, coordinates, water temperature or population are provided.",
+    "The balance is deliberately omitted from the PDF; a deterministic calculation is required.",
+    "TXT uses page labels in text but its ingestion physical page remains1. Use PDF to test real page metadata."
+  ]
+}

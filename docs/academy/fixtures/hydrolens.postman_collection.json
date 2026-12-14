@@ -1,0 +1,370 @@
+{
+  "info": {
+    "name": "HydroLens Academy \u2014 isolated API inspection",
+    "description": "Generated from inspected application OpenAPI/source; no credentials or production IDs. Set baseUrl to the isolated academy API. File upload requests require choosing local synthetic fixture files. No destructive routes are invented.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:8011",
+      "type": "string"
+    },
+    {
+      "key": "apiToken",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "documentId",
+      "value": "",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "GET /health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/health",
+        "description": "main.health. Expected HTTP 200; {\"status\":\"ok\",\"storage\":\"\u2026\"}. Isolated lab only. Process liveness does not prove DB/models."
+      },
+      "response": []
+    },
+    {
+      "name": "GET /ready",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/ready",
+        "description": "main.ready. Expected HTTP 200; {\"status\":\"ready\",\"database\":\"postgresql+asyncpg\"}. Isolated lab only. 503 means DB/schema unavailable; inspect migration selection."
+      },
+      "response": []
+    },
+    {
+      "name": "GET /metrics",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/metrics",
+        "description": "main.metrics. Expected HTTP 200; Prometheus text counters. Isolated lab only. Normal requests only; early rejects are not all included."
+      },
+      "response": []
+    },
+    {
+      "name": "GET /api/observations",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "X-API-Key",
+            "value": "{{apiToken}}",
+            "type": "text"
+          }
+        ],
+        "url": "{{baseUrl}}/api/observations?basin=Demo%20basin%20North",
+        "description": "main.observations. Expected HTTP 200; observations array and filtered summary. Isolated lab only. 422 reversed/malformed date; empty query result is valid."
+      },
+      "response": []
+    },
+    {
+      "name": "GET /api/documents",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "X-API-Key",
+            "value": "{{apiToken}}",
+            "type": "text"
+          }
+        ],
+        "url": "{{baseUrl}}/api/documents",
+        "description": "research_api.documents. Expected HTTP 200; array of DocumentOut objects. Isolated lab only. 503 DB/schema error; empty list is not an outage."
+      },
+      "response": []
+    },
+    {
+      "name": "POST /api/documents",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "X-API-Key",
+            "value": "{{apiToken}}",
+            "type": "text"
+          }
+        ],
+        "url": "{{baseUrl}}/api/documents",
+        "description": "research_api.upload. Expected HTTP 201; DocumentOut, including id/pages/chunk_count/status=indexed. Isolated lab only. 422 parser/metadata;413 size;503 embeddings;409 concurrent duplicate.",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": ""
+            },
+            {
+              "key": "title",
+              "value": "Academy synthetic Test Aquifer",
+              "type": "text"
+            },
+            {
+              "key": "license",
+              "value": "Original synthetic teaching fixture",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET /api/documents/{document_id}/chunks",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "X-API-Key",
+            "value": "{{apiToken}}",
+            "type": "text"
+          }
+        ],
+        "url": "{{baseUrl}}/api/documents/{{documentId}}/chunks",
+        "description": "research_api.chunks. Expected HTTP 200; array of id/document_id/page/text. Isolated lab only. 404 missing document; never use a guessed production ID."
+      },
+      "response": []
+    },
+    {
+      "name": "POST /api/chat",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "X-API-Key",
+            "value": "{{apiToken}}",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": "{{baseUrl}}/api/chat",
+        "description": "research_api.chat / respond. Expected HTTP 200; AnswerOut: answer,abstained,citations,reason,generation_performed,model,latency_ms,conversation_id. Isolated lab only. 422 invalid input;404 scoped document missing;503 local inference/DB unavailable.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"question\": \"What is the annual recharge of the fictional Test Aquifer?\",\n  \"top_k\": 4\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST /api/chat/stream",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "X-API-Key",
+            "value": "{{apiToken}}",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": "{{baseUrl}}/api/chat/stream",
+        "description": "research_api.chat_stream / respond. Expected HTTP 200; SSE metadata,text,done after verified answer. Isolated lab only. 503 can occur before SSE; first event is not model TTFT.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"question\": \"What is the annual recharge of the fictional Test Aquifer?\",\n  \"top_k\": 4\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET /api/conversations",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "X-API-Key",
+            "value": "{{apiToken}}",
+            "type": "text"
+          }
+        ],
+        "url": "{{baseUrl}}/api/conversations",
+        "description": "research_api.conversations. Expected HTTP 200; latest50 id/question/response/created_at objects. Isolated lab only. Shared library/history; read only the isolated lab."
+      },
+      "response": []
+    },
+    {
+      "name": "GET /api/environment",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "X-API-Key",
+            "value": "{{apiToken}}",
+            "type": "text"
+          }
+        ],
+        "url": "{{baseUrl}}/api/environment?start=2025-01-01&end=2025-01-07",
+        "description": "research_api.environmental_data. Expected HTTP 200; records plus provenance, optional dataset_id. Isolated lab only. 422 reversed dates;404 dataset missing;503 cached source integrity/unavailable."
+      },
+      "response": []
+    },
+    {
+      "name": "POST /api/environment/import",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "X-API-Key",
+            "value": "{{apiToken}}",
+            "type": "text"
+          }
+        ],
+        "url": "{{baseUrl}}/api/environment/import",
+        "description": "research_api.import_environment. Expected HTTP 201; records/provenance/dataset_id. Isolated lab only. 422 columns,duplicates,NaN,coordinates; oversized request can413.",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": ""
+            },
+            {
+              "key": "title",
+              "value": "Academy synthetic climate",
+              "type": "text"
+            },
+            {
+              "key": "data_kind",
+              "value": "synthetic",
+              "type": "text"
+            },
+            {
+              "key": "latitude",
+              "value": "31.63",
+              "type": "text"
+            },
+            {
+              "key": "longitude",
+              "value": "-7.98",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET /api/environment/geojson",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "X-API-Key",
+            "value": "{{apiToken}}",
+            "type": "text"
+          }
+        ],
+        "url": "{{baseUrl}}/api/environment/geojson",
+        "description": "research_api.geojson. Expected HTTP 200; FeatureCollection with bundled NASA query point. Isolated lab only. 503 source integrity failure. This endpoint does not dynamically export an imported dataset."
+      },
+      "response": []
+    },
+    {
+      "name": "POST /api/simulate",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "X-API-Key",
+            "value": "{{apiToken}}",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": "{{baseUrl}}/api/simulate",
+        "description": "research_api.scenario. Expected HTTP 200; recharge_m3,annual_balance_m3,cumulative,sensitivity,assumptions. Isolated lab only. 422 negatives,area0,coefficient>1,years outside1\u2013100,extra fields.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"precipitation_mm\": 300,\n  \"recharge_coefficient\": 0.2,\n  \"area_km2\": 1,\n  \"pumping_m3\": 75000,\n  \"inflow_m3\": 10000,\n  \"other_discharge_m3\": 15000,\n  \"outflow_m3\": 0,\n  \"years\": 1\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET /api/infrastructure",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "X-API-Key",
+            "value": "{{apiToken}}",
+            "type": "text"
+          }
+        ],
+        "url": "{{baseUrl}}/api/infrastructure",
+        "description": "research_api.infrastructure. Expected HTTP 200; ollama_available,models,model,embedding_model,database,hardware. Isolated lab only. A200 response may correctly contain ollama_available=false."
+      },
+      "response": []
+    },
+    {
+      "name": "POST /api/tools",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "X-API-Key",
+            "value": "{{apiToken}}",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": "{{baseUrl}}/api/tools",
+        "description": "tools.tool. Expected HTTP 200; tool/result/source or unavailable result. Isolated lab only. 422 unknown tool/missing required input;503 retrieval model unavailable. No arbitrary SQL/shell.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"get_precipitation_history\",\n  \"start\": \"2025-01-01\",\n  \"end\": \"2025-01-07\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    }
+  ]
+}

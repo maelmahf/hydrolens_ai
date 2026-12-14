@@ -1,0 +1,37 @@
+{
+  "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+  "authors": [
+    "Lhoussaine El Mezouary",
+    "Abdessamad Hadri",
+    "Mohamed Hakim Kharrou",
+    "Younes Fakır",
+    "Abderrahman Elfarchouni",
+    "Lhoussaine Bouchaou",
+    "Abdelghani Chehbouni"
+  ],
+  "doi": "10.1007/s13201-024-02162-x",
+  "published_online": "2024-04-13",
+  "journal": "Applied Water Science",
+  "volume": "14",
+  "article_number": "102",
+  "source_url": "https://link.springer.com/content/pdf/10.1007/s13201-024-02162-x.pdf",
+  "publisher_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_verified_at": "2026-12-13",
+  "license_evidence": "Publisher Rights and permissions plus original PDF page 22 Open Access statement. Third-party credit exceptions remain applicable.",
+  "retrieved_at": "2026-12-13T19:58:37.792105+00:00",
+  "sha256": "1283bf99bd358c6a8ec7deda605722d864bb010ab9767e9f73816eca7b104dba",
+  "bytes": 8188411,
+  "page_count": 26,
+  "data_kind": "published_research",
+  "attribution": "El Mezouary et al. (2024), Applied Water Science 14:102, DOI 10.1007/s13201-024-02162-x. © The Authors, CC BY 4.0.",
+  "transformations": "Original PDF is unmodified. Evaluation quotes extracted with pypdf 7.3.1 and normalized using whitespace splitting/joining only.",
+  "limitations": [
+    "Published model findings are claims in the cited source, not independently reproduced HydroLens results.",
+    "Source includes both real and synthetic boreholes. Do not label its predictions observed groundwater measurements.",
+    "PDF extraction preserves hyphenation artifacts and some formulas contain glyph names. Citation pages use 1-based physical PDF page numbering.",
+    "Figure 4 color description differs between page 6 caption and page 7 prose; do not infer station type from color alone.",
+    "No precise monitoring coordinates or groundwater depth time series are extracted from this paper."
+  ]
+}

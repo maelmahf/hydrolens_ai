@@ -1,0 +1,1013 @@
+{
+  "version": 1,
+  "inspected_at": "2026-12-14",
+  "palette": {
+    "frontend": "#2563eb",
+    "backend": "#15803d",
+    "storage": "#d97706",
+    "ai": "#7c3aed",
+    "science": "#0891b2",
+    "infrastructure": "#64748b",
+    "boundary": "#dc2626"
+  },
+  "chapters": [
+    {
+      "file": "system-architecture.md",
+      "title": "System architecture: follow the evidence",
+      "status": "Implemented native architecture, with configured and future boundaries identified explicitly",
+      "diagrams": [
+        "diagram-01",
+        "diagram-02"
+      ]
+    },
+    {
+      "file": "frontend-architecture.md",
+      "title": "Frontend architecture: state becomes a scientific view",
+      "status": "Implemented Next",
+      "diagrams": [
+        "diagram-03",
+        "diagram-04"
+      ]
+    },
+    {
+      "file": "backend-architecture.md",
+      "title": "Backend architecture: validate, coordinate, release",
+      "status": "Implemented FastAPI service boundaries and async session lifecycle",
+      "diagrams": [
+        "diagram-05",
+        "diagram-06",
+        "diagram-41"
+      ]
+    },
+    {
+      "file": "database-architecture.md",
+      "title": "Database architecture: identity, evidence and indexes",
+      "status": "Implemented PostgreSQL/pgvector target and explicitly different SQLite fallback",
+      "diagrams": [
+        "diagram-07",
+        "diagram-08"
+      ]
+    },
+    {
+      "file": "network-architecture.md",
+      "title": "Network architecture: ports are not interchangeable",
+      "status": "Native topology is implemented; Compose topology is configuration-validated and runtime-dependent",
+      "diagrams": [
+        "diagram-09",
+        "diagram-10"
+      ]
+    },
+    {
+      "file": "ai-architecture.md",
+      "title": "AI architecture: learned weights, local inference, source evidence",
+      "status": "Implemented local embedding/selection adapters with conceptual AI fundamentals; no model training is implemented in this repository",
+      "diagrams": [
+        "diagram-11",
+        "diagram-12",
+        "diagram-13"
+      ]
+    },
+    {
+      "file": "rag-workflows.md",
+      "title": "RAG workflows: PDF bytes to auditable answer",
+      "status": "Implemented pipeline; synchronous ingestion and buffered verified SSE are explicit design choices",
+      "diagrams": [
+        "diagram-14",
+        "diagram-15",
+        "diagram-16"
+      ]
+    },
+    {
+      "file": "embeddings.md",
+      "title": "Embeddings: geometry is a ranking tool, not a truth detector",
+      "status": "Implemented768-dimensional local document/query embeddings, with explicitly illustrative low-dimensional mathematics",
+      "diagrams": [
+        "diagram-17",
+        "diagram-18",
+        "diagram-19",
+        "hnsw-links-and-ivfflat-lists-organize-different-candidate-routes"
+      ]
+    },
+    {
+      "file": "transformer.md",
+      "title": "Transformer fundamentals: from tokens to a next-token distribution",
+      "status": "Conceptual explanation of model internals",
+      "diagrams": [
+        "diagram-20",
+        "diagram-21",
+        "diagram-22"
+      ]
+    },
+    {
+      "file": "quantization.md",
+      "title": "Quantization and inference resources: count bytes before choosing a model",
+      "status": "Installed model identities are recorded; the memory arithmetic below is an explicitly simplified estimate",
+      "diagrams": [
+        "diagram-23",
+        "diagram-24"
+      ]
+    },
+    {
+      "file": "gis.md",
+      "title": "GIS: coordinates, pixels and spatial meaning",
+      "status": "Implemented WGS84 query-point GeoJSON and MapLibre raster context",
+      "diagrams": [
+        "diagram-25",
+        "diagram-26",
+        "diagram-27"
+      ]
+    },
+    {
+      "file": "hydrogeology.md",
+      "title": "Hydrogeology: storage, flow and the limits of a dashboard",
+      "status": "Conceptual hydrological explanations; no newly observed field measurements or invented monitoring sites",
+      "diagrams": [
+        "diagram-28",
+        "diagram-29",
+        "diagram-30"
+      ]
+    },
+    {
+      "file": "scientific-simulation.md",
+      "title": "Scientific simulation: close a transparent water balance",
+      "status": "Implemented deterministic educational model, not calibrated groundwater forecasting or MODFLOW execution",
+      "diagrams": [
+        "diagram-31",
+        "diagram-32"
+      ]
+    },
+    {
+      "file": "infrastructure.md",
+      "title": "Infrastructure: startup, containers, delivery and future clients",
+      "status": "Native startup is implemented; Docker/NGINX/CI configuration exists, while container execution and remote CI results require separate evidence",
+      "diagrams": [
+        "diagram-33",
+        "diagram-34",
+        "diagram-35",
+        "diagram-36"
+      ]
+    },
+    {
+      "file": "hpc.md",
+      "title": "HPC and SLURM: an allocation is not a completed computation",
+      "status": "Example workload scripts exist; actual scheduler/GPU execution is untested without a cluster",
+      "diagrams": [
+        "diagram-37",
+        "diagram-38"
+      ]
+    },
+    {
+      "file": "security.md",
+      "title": "Security: data must not become authority",
+      "status": "Implemented local prototype controls, with residual deployment limitations stated separately",
+      "diagrams": [
+        "diagram-39",
+        "diagram-40"
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "diagram-01",
+      "title": "One user question crosses four trust domains",
+      "status": "Implemented native path"
+    },
+    {
+      "id": "diagram-02",
+      "title": "External information enters through named, limited doors",
+      "status": "Implemented connections; no cloud-AI fallback"
+    },
+    {
+      "id": "diagram-03",
+      "title": "An environmental filter produces a new chart and table",
+      "status": "Implemented"
+    },
+    {
+      "id": "diagram-04",
+      "title": "A citation dialog has its own focus lifecycle",
+      "status": "Implemented"
+    },
+    {
+      "id": "diagram-05",
+      "title": "A request encounters controls before domain logic",
+      "status": "Implemented"
+    },
+    {
+      "id": "diagram-06",
+      "title": "Session ownership prevents forgotten connections",
+      "status": "Implemented"
+    },
+    {
+      "id": "diagram-07",
+      "title": "Evidence ownership is a foreign-key relationship",
+      "status": "Implemented schema"
+    },
+    {
+      "id": "diagram-08",
+      "title": "Three indexes answer different questions",
+      "status": "Implemented indexes; actual use depends on the query plan"
+    },
+    {
+      "id": "diagram-09",
+      "title": "Native browser-to-database path",
+      "status": "Implemented native layout"
+    },
+    {
+      "id": "diagram-10",
+      "title": "Compose DNS is not the host loopback interface",
+      "status": "Configured, not a claim of container execution"
+    },
+    {
+      "id": "diagram-11",
+      "title": "AI, machine learning and deep learning are nested ideas",
+      "status": "Conceptual taxonomy; HydroLens consumes trained models"
+    },
+    {
+      "id": "diagram-12",
+      "title": "Training changes weights; RAG changes supplied evidence",
+      "status": "Conceptual comparison with the implemented RAG branch"
+    },
+    {
+      "id": "diagram-13",
+      "title": "Native Ollama keeps model execution separate from the application",
+      "status": "Implemented local default; cloud path is not used"
+    },
+    {
+      "id": "diagram-14",
+      "title": "Upload, extraction, chunking and vector insertion",
+      "status": "Implemented"
+    },
+    {
+      "id": "diagram-15",
+      "title": "Question, hybrid retrieval, prompt and citation validation",
+      "status": "Implemented"
+    },
+    {
+      "id": "diagram-16",
+      "title": "Model token stream is not the browser evidence stream",
+      "status": "Implemented two-stage streaming"
+    },
+    {
+      "id": "diagram-17",
+      "title": "Text and model identity define a vector space",
+      "status": "Implemented flow; two-dimensional arrows are illustrative"
+    },
+    {
+      "id": "diagram-18",
+      "title": "Compare direction, magnitude and distance",
+      "status": "Illustrative vectors; not model output"
+    },
+    {
+      "id": "diagram-19",
+      "title": "Exact search, HNSW, IVFFlat and reranking",
+      "status": "HNSW configured; alternative algorithms conceptual"
+    },
+    {
+      "id": "diagram-20",
+      "title": "Tokenization, token embeddings and next-token prediction",
+      "status": "Conceptual decoder-style teaching model"
+    },
+    {
+      "id": "diagram-21",
+      "title": "Q, K and V make attention a weighted information lookup",
+      "status": "Conceptual mathematics; values are not HydroLens model weights"
+    },
+    {
+      "id": "diagram-22",
+      "title": "KV cache trades recomputation for memory",
+      "status": "Conceptual runtime behavior; cache layout belongs to Ollama/model backend"
+    },
+    {
+      "id": "diagram-23",
+      "title": "Weights, cache and runtime buffers all occupy memory",
+      "status": "Conceptual budget connected to actual configured models"
+    },
+    {
+      "id": "diagram-24",
+      "title": "Cold and warm runs answer different performance questions",
+      "status": "Implemented benchmark workflow"
+    },
+    {
+      "id": "diagram-25",
+      "title": "A geographic point is not a monitoring station",
+      "status": "Implemented environmental/GIS path"
+    },
+    {
+      "id": "diagram-26",
+      "title": "Transforming a CRS changes coordinates; assigning an SRID does not",
+      "status": "Conceptual PostGIS laboratory, not current application storage"
+    },
+    {
+      "id": "diagram-27",
+      "title": "Spatial indexing filters candidates before exact geometry tests",
+      "status": "Conceptual PostGIS exercise; no production station table exists"
+    },
+    {
+      "id": "diagram-28",
+      "title": "Recharge is one pathway in the water cycle",
+      "status": "Conceptual; arrows show water fluxes, not measured magnitudes"
+    },
+    {
+      "id": "diagram-29",
+      "title": "Confined and unconfined aquifers need different interpretation",
+      "status": "Conceptual cross-section logic, not an Al-Haouz geological map"
+    },
+    {
+      "id": "diagram-30",
+      "title": "Scientific uncertainty belongs beside the plotted number",
+      "status": "Implemented data-kind distinction; uncertainty propagation is conceptual"
+    },
+    {
+      "id": "diagram-31",
+      "title": "Annual volumetric balance is a conservation calculation",
+      "status": "Implemented"
+    },
+    {
+      "id": "diagram-32",
+      "title": "Sensitivity is different from a probability forecast",
+      "status": "Implemented three-coefficient sensitivity; future calibrated adapter boundary"
+    },
+    {
+      "id": "diagram-33",
+      "title": "Startup and shutdown preserve different kinds of state",
+      "status": "Implemented native lifecycle; run commands are in the startup lab"
+    },
+    {
+      "id": "diagram-34",
+      "title": "An image is a recipe snapshot; a container is a running instance",
+      "status": "Configured Docker architecture, not observed container runtime"
+    },
+    {
+      "id": "diagram-35",
+      "title": "HTTP, HTTPS and a CI pipeline solve different problems",
+      "status": "Configured HTTP proxy/CI; TLS deployment and Git history are conceptual"
+    },
+    {
+      "id": "diagram-36",
+      "title": "Future offline mobile and headless Drupal are separate boundaries",
+      "status": "Future conceptual architecture, not implemented features"
+    },
+    {
+      "id": "diagram-37",
+      "title": "A scheduler grants bounded resources to a job",
+      "status": "Conceptual HPC cluster topology"
+    },
+    {
+      "id": "diagram-38",
+      "title": "SLURM state tells you where to investigate",
+      "status": "Conceptual scheduler lifecycle, not a recorded HydroLens job"
+    },
+    {
+      "id": "diagram-39",
+      "title": "The upload and prompt boundaries defend different assets",
+      "status": "Implemented controls; not a security certification"
+    },
+    {
+      "id": "diagram-40",
+      "title": "Local trust, credentials and operational errors are separate states",
+      "status": "Implemented local policy"
+    },
+    {
+      "id": "diagram-41",
+      "title": "ORM classes and public response contracts are different objects",
+      "status": "Implemented mappings and explicit response serialization"
+    },
+    {
+      "id": "hnsw-links-and-ivfflat-lists-organize-different-candidate-routes",
+      "title": "HNSW links and IVFFlat lists organize different candidate routes",
+      "status": "Conceptual toy index structures; HNSW configured, IVFFlat absent"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "Complete system architecture",
+      "file": "system-architecture.md",
+      "anchor": "one-user-question-crosses-four-trust-domains",
+      "status": "implemented"
+    },
+    {
+      "topic": "External service connections",
+      "file": "system-architecture.md",
+      "anchor": "external-information-enters-through-named-limited-doors",
+      "status": "implemented"
+    },
+    {
+      "topic": "Frontend architecture",
+      "file": "frontend-architecture.md",
+      "anchor": "an-environmental-filter-produces-a-new-chart-and-table",
+      "status": "implemented"
+    },
+    {
+      "topic": "Browser loading the frontend",
+      "file": "frontend-architecture.md",
+      "anchor": "an-environmental-filter-produces-a-new-chart-and-table",
+      "status": "implemented"
+    },
+    {
+      "topic": "Frontend requesting backend data",
+      "file": "frontend-architecture.md",
+      "anchor": "an-environmental-filter-produces-a-new-chart-and-table",
+      "status": "implemented"
+    },
+    {
+      "topic": "Dashboard rendering",
+      "file": "frontend-architecture.md",
+      "anchor": "an-environmental-filter-produces-a-new-chart-and-table",
+      "status": "implemented"
+    },
+    {
+      "topic": "Backend architecture",
+      "file": "backend-architecture.md",
+      "anchor": "a-request-encounters-controls-before-domain-logic",
+      "status": "implemented"
+    },
+    {
+      "topic": "FastAPI request processing",
+      "file": "backend-architecture.md",
+      "anchor": "a-request-encounters-controls-before-domain-logic",
+      "status": "implemented"
+    },
+    {
+      "topic": "Database connection lifecycle",
+      "file": "backend-architecture.md",
+      "anchor": "session-ownership-prevents-forgotten-connections",
+      "status": "implemented"
+    },
+    {
+      "topic": "SQL query execution",
+      "file": "backend-architecture.md",
+      "anchor": "session-ownership-prevents-forgotten-connections",
+      "status": "implemented"
+    },
+    {
+      "topic": "Error handling",
+      "file": "backend-architecture.md",
+      "anchor": "a-request-encounters-controls-before-domain-logic",
+      "status": "implemented"
+    },
+    {
+      "topic": "Database architecture",
+      "file": "database-architecture.md",
+      "anchor": "evidence-ownership-is-a-foreign-key-relationship",
+      "status": "implemented"
+    },
+    {
+      "topic": "Database relationships",
+      "file": "database-architecture.md",
+      "anchor": "evidence-ownership-is-a-foreign-key-relationship",
+      "status": "implemented"
+    },
+    {
+      "topic": "B-tree indexes",
+      "file": "database-architecture.md",
+      "anchor": "three-indexes-answer-different-questions",
+      "status": "implemented"
+    },
+    {
+      "topic": "Vector database insertion",
+      "file": "database-architecture.md",
+      "anchor": "evidence-ownership-is-a-foreign-key-relationship",
+      "status": "implemented"
+    },
+    {
+      "topic": "Network topology",
+      "file": "network-architecture.md",
+      "anchor": "native-browser-to-database-path",
+      "status": "implemented"
+    },
+    {
+      "topic": "Network architecture",
+      "file": "network-architecture.md",
+      "anchor": "native-browser-to-database-path",
+      "status": "implemented"
+    },
+    {
+      "topic": "Docker networking",
+      "file": "network-architecture.md",
+      "anchor": "compose-dns-is-not-the-host-loopback-interface",
+      "status": "configured"
+    },
+    {
+      "topic": "AI architecture",
+      "file": "ai-architecture.md",
+      "anchor": "native-ollama-keeps-model-execution-separate-from-the-application",
+      "status": "implemented"
+    },
+    {
+      "topic": "Artificial intelligence versus machine learning versus deep learning",
+      "file": "ai-architecture.md",
+      "anchor": "ai-machine-learning-and-deep-learning-are-nested-ideas",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Neural network architecture",
+      "file": "ai-architecture.md",
+      "anchor": "ai-machine-learning-and-deep-learning-are-nested-ideas",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Training versus inference",
+      "file": "ai-architecture.md",
+      "anchor": "training-changes-weights-rag-changes-supplied-evidence",
+      "status": "conceptual"
+    },
+    {
+      "topic": "RAG versus fine-tuning",
+      "file": "ai-architecture.md",
+      "anchor": "training-changes-weights-rag-changes-supplied-evidence",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Ollama architecture",
+      "file": "ai-architecture.md",
+      "anchor": "native-ollama-keeps-model-execution-separate-from-the-application",
+      "status": "implemented"
+    },
+    {
+      "topic": "Local versus cloud inference",
+      "file": "ai-architecture.md",
+      "anchor": "native-ollama-keeps-model-execution-separate-from-the-application",
+      "status": "implemented"
+    },
+    {
+      "topic": "CPU versus GPU inference",
+      "file": "ai-architecture.md",
+      "anchor": "native-ollama-keeps-model-execution-separate-from-the-application",
+      "status": "conceptual"
+    },
+    {
+      "topic": "PDF upload",
+      "file": "rag-workflows.md",
+      "anchor": "upload-extraction-chunking-and-vector-insertion",
+      "status": "implemented"
+    },
+    {
+      "topic": "PDF text extraction",
+      "file": "rag-workflows.md",
+      "anchor": "upload-extraction-chunking-and-vector-insertion",
+      "status": "implemented"
+    },
+    {
+      "topic": "Document chunking",
+      "file": "rag-workflows.md",
+      "anchor": "upload-extraction-chunking-and-vector-insertion",
+      "status": "implemented"
+    },
+    {
+      "topic": "Embedding generation",
+      "file": "rag-workflows.md",
+      "anchor": "upload-extraction-chunking-and-vector-insertion",
+      "status": "implemented"
+    },
+    {
+      "topic": "Semantic search",
+      "file": "rag-workflows.md",
+      "anchor": "question-hybrid-retrieval-prompt-and-citation-validation",
+      "status": "implemented"
+    },
+    {
+      "topic": "Hybrid retrieval",
+      "file": "rag-workflows.md",
+      "anchor": "question-hybrid-retrieval-prompt-and-citation-validation",
+      "status": "implemented"
+    },
+    {
+      "topic": "Prompt construction",
+      "file": "rag-workflows.md",
+      "anchor": "question-hybrid-retrieval-prompt-and-citation-validation",
+      "status": "implemented"
+    },
+    {
+      "topic": "Local LLM inference",
+      "file": "rag-workflows.md",
+      "anchor": "model-token-stream-is-not-the-browser-evidence-stream",
+      "status": "implemented"
+    },
+    {
+      "topic": "Streaming responses",
+      "file": "rag-workflows.md",
+      "anchor": "model-token-stream-is-not-the-browser-evidence-stream",
+      "status": "implemented"
+    },
+    {
+      "topic": "Citation generation",
+      "file": "rag-workflows.md",
+      "anchor": "question-hybrid-retrieval-prompt-and-citation-validation",
+      "status": "implemented"
+    },
+    {
+      "topic": "Text-to-vector transformation",
+      "file": "embeddings.md",
+      "anchor": "text-and-model-identity-define-a-vector-space",
+      "status": "implemented"
+    },
+    {
+      "topic": "Vector dimensions",
+      "file": "embeddings.md",
+      "anchor": "text-and-model-identity-define-a-vector-space",
+      "status": "implemented"
+    },
+    {
+      "topic": "Semantic similarity",
+      "file": "embeddings.md",
+      "anchor": "compare-direction-magnitude-and-distance",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Dot product",
+      "file": "embeddings.md",
+      "anchor": "compare-direction-magnitude-and-distance",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Euclidean distance",
+      "file": "embeddings.md",
+      "anchor": "compare-direction-magnitude-and-distance",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Cosine similarity",
+      "file": "embeddings.md",
+      "anchor": "compare-direction-magnitude-and-distance",
+      "status": "implemented"
+    },
+    {
+      "topic": "Exact nearest-neighbor search",
+      "file": "embeddings.md",
+      "anchor": "exact-search-hnsw-ivfflat-and-reranking",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Approximate nearest-neighbor search",
+      "file": "embeddings.md",
+      "anchor": "exact-search-hnsw-ivfflat-and-reranking",
+      "status": "configured"
+    },
+    {
+      "topic": "HNSW graph structure",
+      "file": "embeddings.md",
+      "anchor": "hnsw-links-and-ivfflat-lists-organize-different-candidate-routes",
+      "status": "configured"
+    },
+    {
+      "topic": "IVFFlat clustering",
+      "file": "embeddings.md",
+      "anchor": "hnsw-links-and-ivfflat-lists-organize-different-candidate-routes",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Keyword versus semantic search",
+      "file": "embeddings.md",
+      "anchor": "exact-search-hnsw-ivfflat-and-reranking",
+      "status": "implemented"
+    },
+    {
+      "topic": "Reranking",
+      "file": "embeddings.md",
+      "anchor": "exact-search-hnsw-ivfflat-and-reranking",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Retrieval evaluation",
+      "file": "embeddings.md",
+      "anchor": "exact-search-hnsw-ivfflat-and-reranking",
+      "status": "implemented"
+    },
+    {
+      "topic": "Tokenization",
+      "file": "transformer.md",
+      "anchor": "tokenization-token-embeddings-and-next-token-prediction",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Token embeddings",
+      "file": "transformer.md",
+      "anchor": "tokenization-token-embeddings-and-next-token-prediction",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Transformer architecture",
+      "file": "transformer.md",
+      "anchor": "tokenization-token-embeddings-and-next-token-prediction",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Next-token prediction",
+      "file": "transformer.md",
+      "anchor": "tokenization-token-embeddings-and-next-token-prediction",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Softmax",
+      "file": "transformer.md",
+      "anchor": "tokenization-token-embeddings-and-next-token-prediction",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Temperature",
+      "file": "transformer.md",
+      "anchor": "tokenization-token-embeddings-and-next-token-prediction",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Context windows",
+      "file": "transformer.md",
+      "anchor": "tokenization-token-embeddings-and-next-token-prediction",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Attention mechanism",
+      "file": "transformer.md",
+      "anchor": "q-k-and-v-make-attention-a-weighted-information-lookup",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Query, key and value matrices",
+      "file": "transformer.md",
+      "anchor": "q-k-and-v-make-attention-a-weighted-information-lookup",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Multi-head attention",
+      "file": "transformer.md",
+      "anchor": "q-k-and-v-make-attention-a-weighted-information-lookup",
+      "status": "conceptual"
+    },
+    {
+      "topic": "KV cache",
+      "file": "transformer.md",
+      "anchor": "kv-cache-trades-recomputation-for-memory",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Model quantization",
+      "file": "quantization.md",
+      "anchor": "weights-cache-and-runtime-buffers-all-occupy-memory",
+      "status": "implemented"
+    },
+    {
+      "topic": "Quantization memory calculations",
+      "file": "quantization.md",
+      "anchor": "weights-cache-and-runtime-buffers-all-occupy-memory",
+      "status": "conceptual"
+    },
+    {
+      "topic": "GPU memory management",
+      "file": "quantization.md",
+      "anchor": "weights-cache-and-runtime-buffers-all-occupy-memory",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Cold versus warm inference",
+      "file": "quantization.md",
+      "anchor": "cold-and-warm-runs-answer-different-performance-questions",
+      "status": "implemented"
+    },
+    {
+      "topic": "Geographic information system architecture",
+      "file": "gis.md",
+      "anchor": "a-geographic-point-is-not-a-monitoring-station",
+      "status": "implemented"
+    },
+    {
+      "topic": "Geographic data processing",
+      "file": "gis.md",
+      "anchor": "a-geographic-point-is-not-a-monitoring-station",
+      "status": "implemented"
+    },
+    {
+      "topic": "Geographic coordinate systems",
+      "file": "gis.md",
+      "anchor": "transforming-a-crs-changes-coordinates-assigning-an-srid-does-not",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Map projections",
+      "file": "gis.md",
+      "anchor": "transforming-a-crs-changes-coordinates-assigning-an-srid-does-not",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Raster versus vector data",
+      "file": "gis.md",
+      "anchor": "a-geographic-point-is-not-a-monitoring-station",
+      "status": "conceptual"
+    },
+    {
+      "topic": "GeoJSON",
+      "file": "gis.md",
+      "anchor": "a-geographic-point-is-not-a-monitoring-station",
+      "status": "implemented"
+    },
+    {
+      "topic": "PostGIS geometry",
+      "file": "gis.md",
+      "anchor": "transforming-a-crs-changes-coordinates-assigning-an-srid-does-not",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Spatial indexes",
+      "file": "gis.md",
+      "anchor": "spatial-indexing-filters-candidates-before-exact-geometry-tests",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Spatial queries",
+      "file": "gis.md",
+      "anchor": "spatial-indexing-filters-candidates-before-exact-geometry-tests",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Geographic coordinate transformations",
+      "file": "gis.md",
+      "anchor": "transforming-a-crs-changes-coordinates-assigning-an-srid-does-not",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Water cycle",
+      "file": "hydrogeology.md",
+      "anchor": "recharge-is-one-pathway-in-the-water-cycle",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Groundwater recharge",
+      "file": "hydrogeology.md",
+      "anchor": "recharge-is-one-pathway-in-the-water-cycle",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Confined and unconfined aquifers",
+      "file": "hydrogeology.md",
+      "anchor": "confined-and-unconfined-aquifers-need-different-interpretation",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Groundwater extraction",
+      "file": "hydrogeology.md",
+      "anchor": "confined-and-unconfined-aquifers-need-different-interpretation",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Groundwater depletion",
+      "file": "hydrogeology.md",
+      "anchor": "confined-and-unconfined-aquifers-need-different-interpretation",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Monitoring wells",
+      "file": "hydrogeology.md",
+      "anchor": "confined-and-unconfined-aquifers-need-different-interpretation",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Scientific uncertainty",
+      "file": "hydrogeology.md",
+      "anchor": "scientific-uncertainty-belongs-beside-the-plotted-number",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Scientific simulation",
+      "file": "scientific-simulation.md",
+      "anchor": "annual-volumetric-balance-is-a-conservation-calculation",
+      "status": "implemented"
+    },
+    {
+      "topic": "Groundwater water balance",
+      "file": "scientific-simulation.md",
+      "anchor": "annual-volumetric-balance-is-a-conservation-calculation",
+      "status": "implemented"
+    },
+    {
+      "topic": "Sensitivity analysis",
+      "file": "scientific-simulation.md",
+      "anchor": "sensitivity-is-different-from-a-probability-forecast",
+      "status": "implemented"
+    },
+    {
+      "topic": "Application startup",
+      "file": "infrastructure.md",
+      "anchor": "startup-and-shutdown-preserve-different-kinds-of-state",
+      "status": "implemented"
+    },
+    {
+      "topic": "Application shutdown",
+      "file": "infrastructure.md",
+      "anchor": "startup-and-shutdown-preserve-different-kinds-of-state",
+      "status": "implemented"
+    },
+    {
+      "topic": "Deployment architecture",
+      "file": "infrastructure.md",
+      "anchor": "an-image-is-a-recipe-snapshot-a-container-is-a-running-instance",
+      "status": "configured"
+    },
+    {
+      "topic": "Container architecture",
+      "file": "infrastructure.md",
+      "anchor": "an-image-is-a-recipe-snapshot-a-container-is-a-running-instance",
+      "status": "configured"
+    },
+    {
+      "topic": "Docker images versus containers",
+      "file": "infrastructure.md",
+      "anchor": "an-image-is-a-recipe-snapshot-a-container-is-a-running-instance",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Docker volumes",
+      "file": "infrastructure.md",
+      "anchor": "an-image-is-a-recipe-snapshot-a-container-is-a-running-instance",
+      "status": "configured"
+    },
+    {
+      "topic": "NGINX reverse proxy",
+      "file": "infrastructure.md",
+      "anchor": "an-image-is-a-recipe-snapshot-a-container-is-a-running-instance",
+      "status": "configured"
+    },
+    {
+      "topic": "HTTP request lifecycle",
+      "file": "infrastructure.md",
+      "anchor": "http-https-and-a-ci-pipeline-solve-different-problems",
+      "status": "implemented"
+    },
+    {
+      "topic": "HTTPS and TLS",
+      "file": "infrastructure.md",
+      "anchor": "http-https-and-a-ci-pipeline-solve-different-problems",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Git branching",
+      "file": "infrastructure.md",
+      "anchor": "http-https-and-a-ci-pipeline-solve-different-problems",
+      "status": "conceptual"
+    },
+    {
+      "topic": "CI/CD pipelines",
+      "file": "infrastructure.md",
+      "anchor": "http-https-and-a-ci-pipeline-solve-different-problems",
+      "status": "configured"
+    },
+    {
+      "topic": "Offline mobile synchronization",
+      "file": "infrastructure.md",
+      "anchor": "future-offline-mobile-and-headless-drupal-are-separate-boundaries",
+      "status": "future"
+    },
+    {
+      "topic": "Drupal headless CMS architecture",
+      "file": "infrastructure.md",
+      "anchor": "future-offline-mobile-and-headless-drupal-are-separate-boundaries",
+      "status": "future"
+    },
+    {
+      "topic": "HPC cluster architecture",
+      "file": "hpc.md",
+      "anchor": "a-scheduler-grants-bounded-resources-to-a-job",
+      "status": "conceptual"
+    },
+    {
+      "topic": "SLURM job lifecycle",
+      "file": "hpc.md",
+      "anchor": "slurm-state-tells-you-where-to-investigate",
+      "status": "conceptual"
+    },
+    {
+      "topic": "Security boundaries",
+      "file": "security.md",
+      "anchor": "the-upload-and-prompt-boundaries-defend-different-assets",
+      "status": "implemented"
+    },
+    {
+      "topic": "Document prompt injection",
+      "file": "security.md",
+      "anchor": "the-upload-and-prompt-boundaries-defend-different-assets",
+      "status": "implemented"
+    },
+    {
+      "topic": "Authentication and safe error handling",
+      "file": "security.md",
+      "anchor": "local-trust-credentials-and-operational-errors-are-separate-states",
+      "status": "implemented"
+    },
+    {
+      "topic": "Mermaid class diagram / typed model contracts",
+      "file": "backend-architecture.md",
+      "anchor": "orm-classes-and-public-response-contracts-are-different-objects",
+      "status": "implemented"
+    },
+    {
+      "topic": "Scientific data ingestion",
+      "file": "system-architecture.md",
+      "anchor": "external-information-enters-through-named-limited-doors",
+      "status": "Implemented source ingestion; cached default distinguished from imported records"
+    },
+    {
+      "topic": "Environmental dataset ingestion",
+      "file": "system-architecture.md",
+      "anchor": "external-information-enters-through-named-limited-doors",
+      "status": "Implemented source ingestion; cached default distinguished from imported records"
+    }
+  ]
+}

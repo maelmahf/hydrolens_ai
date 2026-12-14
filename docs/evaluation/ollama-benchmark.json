@@ -1,0 +1,68 @@
+{
+  "created_at": "2026-12-14T02:11:29.774705+00:00",
+  "client_hardware": {
+    "system": "Darwin",
+    "machine": "arm64",
+    "python": "3.14.6",
+    "cpu_count": 8,
+    "total_memory_bytes": 8589934592
+  },
+  "settings": {
+    "context": 2048,
+    "max_output_tokens": 64,
+    "seed": 42,
+    "temperature": 0,
+    "prompt": "Explain groundwater recharge in three concise sentences. Do not invent measurements or citations.",
+    "runs": 1,
+    "warmup": 0
+  },
+  "limitations": [
+    "Client hardware may differ from the Ollama server.",
+    "Model residency sampled at 250 ms is not full host/GPU process memory or a guaranteed continuous peak.",
+    "This performance benchmark does not establish groundedness or scientific answer correctness."
+  ],
+  "models": [
+    {
+      "model": "qwen2.5:1.5b",
+      "runs": [
+        {
+          "wall_latency_seconds": 0.6800357079919195,
+          "time_to_first_token_seconds": 0.032366999992518686,
+          "tokens_per_second": 47.98769038342164,
+          "output_tokens": 31,
+          "prompt_tokens": 45,
+          "load_duration_seconds": 0.002865792,
+          "server_total_duration_seconds": 0.67746825,
+          "sampled_peak_model_size_bytes": 1108554546,
+          "sampled_peak_model_vram_bytes": 1108554546,
+          "memory_sample_count": 3,
+          "output_text": "Groundwater recharge occurs when surface water infiltrates into the soil and replenishes the groundwater supply. This process helps maintain water availability in the subsurface."
+        }
+      ],
+      "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "1.5B",
+        "quantization_level": "Q4_K_M"
+      },
+      "cold": {
+        "wall_latency_seconds": 2.827217375001055,
+        "time_to_first_token_seconds": 2.185656582994852,
+        "tokens_per_second": 48.18325802756394,
+        "output_tokens": 31,
+        "prompt_tokens": 45,
+        "load_duration_seconds": 2.046127,
+        "server_total_duration_seconds": 2.824449292,
+        "sampled_peak_model_size_bytes": 1108554546,
+        "sampled_peak_model_vram_bytes": 1108554546,
+        "memory_sample_count": 3,
+        "output_text": "Groundwater recharge occurs when surface water infiltrates into the soil and replenishes the groundwater supply. This process helps maintain water availability in the subsurface."
+      }
+    }
+  ]
+}
