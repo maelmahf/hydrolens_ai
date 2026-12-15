@@ -1,9 +1,5 @@
 # Validation evidence — December 14, 2026
 
-## Skills
-
-All 11 HydroLens project skills passed the official skill-creator validator and the repository structure validator. Instructions include activation conditions, implementation rules, real/conditional commands and acceptance criteria. No duplicate shared AGENTS.md content was added to skills.
-
 ## Backend and data
 
 `TEST_POSTGRES_URL=<authorized native HydroLens DSN> .venv/bin/python -m pytest backend/tests -q`: final run recorded in PROGRESS.md. Tests cover typed API contracts, queries, input/body/rate/auth/origin controls, PDF subprocess extraction/page metadata, upload idempotency and rollback, source-owned citations and forged-output rejection, model protocol/deadlines, CSV/provenance/GeoJSON, deterministic tools/scenarios and actual PostgreSQL vector/full-text operations in a disposable schema.

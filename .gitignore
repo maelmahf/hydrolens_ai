@@ -16,5 +16,13 @@ backups/
 *.log
 .next
 
-# Keep project-specific Codex skills local.
-.agents/skills/
+# Local development assistant configuration.
+.agents/
+.codex/
+.claude/
+AGENTS.md
+AGENTS.override.md
+CLAUDE.md
+.github/copilot-instructions.md
+docs/SKILLS.md
+scripts/validate_skills.py

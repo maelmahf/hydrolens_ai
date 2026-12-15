@@ -8,7 +8,6 @@ From the repository root:
 
 ```bash
 .venv/bin/python -m pytest backend/tests -q
-python3 scripts/validate_skills.py
 .venv/bin/ruff check backend scripts --select F,E9
 npm --prefix frontend run typecheck
 npm --prefix frontend run build

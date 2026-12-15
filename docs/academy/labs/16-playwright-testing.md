@@ -36,9 +36,9 @@ The installed Playwright skill uses the bundled wrapper. From the repository roo
 
 ```bash
 command -v npx
-bash /Users/user/.codex/skills/playwright/scripts/playwright_cli.sh --help
-bash /Users/user/.codex/skills/playwright/scripts/playwright_cli.sh open http://127.0.0.1:3011/observatory
-bash /Users/user/.codex/skills/playwright/scripts/playwright_cli.sh snapshot
+npx playwright-cli --help
+npx playwright-cli open http://127.0.0.1:3011/observatory
+npx playwright-cli snapshot
 ```
 
 Read the fresh snapshot before using its element references. After navigation or a major state change, snapshot again. Use actual discovered references for`click`,`fill`,`select` and screenshot commands; do not copy an old`e12` into a new page and assume it is still the same control. The reference IDs are session-specific. No production service should be stopped to make this lab convenient.

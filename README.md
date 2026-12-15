@@ -1,8 +1,40 @@
 # HydroLens AI
 
-An **independent research prototype**, prepared for a groundwater research internship interview. It is not an official IWRI or UM6P product. The initial case study is Al-Haouz-Mejjate, Morocco.
+### Groundwater research, with evidence in view.
 
-The application combines a real NASA POWER environmental-data explorer, a local scientific document library and evidence-constrained copilot, and a transparent conceptual water-balance simulator. Synthetic water-quality fixtures remain available separately and are never presented as field measurements.
+Explore environmental data, inspect scientific sources, and test conceptual water-balance scenarios for the **Al-Haouz-Mejjate case study in Morocco**.
+
+[Explore the features](#what-you-can-explore) · [Run locally](#quick-start-native-development) · [Architecture](docs/ARCHITECTURE.md) · [Demo walkthrough](docs/INTERVIEW_DEMO.md) · [Limitations](docs/LIMITATIONS.md)
+
+![HydroLens environmental observatory with map and environmental data](docs/screenshots/observatory-desktop.png)
+
+> **Independent research prototype.** Prepared for a groundwater research internship interview; not an official IWRI or UM6P product. Gridded estimates, observed data, modeled results and synthetic fixtures retain explicit provenance. The simulator is educational and uncalibrated.
+
+## What you can explore
+
+| Module | Experience | Evidence and boundaries |
+| --- | --- | --- |
+| Environmental observatory | Explore NASA POWER temperature and precipitation, maps, and data exports | Gridded estimates with retained source bytes, units and hashes; not monitoring-well measurements |
+| Scientific library | Upload PDF/TXT documents and inspect indexed passages | Stored chunks and physical PDF pages; scanned documents require external OCR |
+| Research assistant | Ask questions against the local document library | Verbatim supporting passages and citations; unsupported questions should abstain; known defects are tracked in the [validation report](docs/academy/TEST_REPORT.md) |
+| Scenario simulator | Adjust annual water-balance inputs and compare outcomes | Deterministic calculations with explicit units; not a calibrated groundwater forecast |
+
+**Built with:** Next.js · TypeScript · FastAPI · PostgreSQL / pgvector · Ollama · MapLibre
+
+Local inference uses small Ollama models. SQLite provides a portable development fallback. No paid AI API is required.
+
+## Inside the repository
+
+```text
+frontend/        Next.js research dashboard and browser tests
+backend/         FastAPI services, migrations and API tests
+datasets/        Data fixtures and scientific provenance
+scripts/         Ingestion, evaluation and validation tools
+infrastructure/  Deployment and operational instructions
+docs/            Architecture, evidence, limitations and demo guide
+```
+
+For a guided technical tour, start with the [interview demonstration](docs/INTERVIEW_DEMO.md). The [Visual Academy](docs/academy/README.md) provides illustrated chapters and reproducible learning labs.
 
 ## Quick start: native development
 
@@ -100,7 +132,6 @@ Refresh a bounded real NASA POWER series and store both original bytes and norma
 ## Tests and evaluation
 
 ```bash
-.venv/bin/python scripts/validate_skills.py
 .venv/bin/python -m pytest backend/tests -q
 # Optional: real PostgreSQL integration in a disposable schema of an authorized test DB.
 TEST_POSTGRES_URL=postgresql+asyncpg://YOUR_LOCAL_ROLE@127.0.0.1:5432/hydrolens \
@@ -124,12 +155,10 @@ The evaluation set has 21 manually reviewed cases, including page-supported fact
 
 ## Interface preview
 
-![Real environmental observatory](docs/screenshots/observatory-desktop.png)
-
 ![Conceptual scenario simulator](docs/screenshots/simulator-desktop.png)
 
 ## Documentation
 
-[Architecture](docs/ARCHITECTURE.md) · [Implementation plan](docs/IMPLEMENTATION_PLAN.md) · [Verified research](docs/RESEARCH.md) · [Data sources](docs/DATA_SOURCES.md) · [API](docs/API.md) · [Security](docs/SECURITY.md) · [Limitations](docs/LIMITATIONS.md) · [Interview demonstration](docs/INTERVIEW_DEMO.md) · [HPC](docs/HPC.md) · [Project skills](docs/SKILLS.md)
+[Architecture](docs/ARCHITECTURE.md) · [Implementation plan](docs/IMPLEMENTATION_PLAN.md) · [Verified research](docs/RESEARCH.md) · [Data sources](docs/DATA_SOURCES.md) · [API](docs/API.md) · [Security](docs/SECURITY.md) · [Limitations](docs/LIMITATIONS.md) · [Interview demonstration](docs/INTERVIEW_DEMO.md) · [HPC](docs/HPC.md)
 
 P2 mobile field collection, Drupal, actual cluster execution and MODFLOW are deferred until core MVP stability. Example SLURM files are not evidence of cluster execution. UI navigation exposes working modules; implementation limitations remain explicit.

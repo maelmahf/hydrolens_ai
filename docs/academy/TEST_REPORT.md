@@ -49,7 +49,6 @@ node docs/academy/scripts/browser_lab.mjs
 .venv/bin/python docs/academy/scripts/build_site.py
 node docs/academy/scripts/test_static.mjs
 node docs/academy/visual-atlas/validate.mjs
-.venv/bin/python scripts/validate_skills.py
 ```
 
 The pytest execution set DATABASE_URL and TEST_POSTGRES_URL to the isolated database using the private local manifest. Do not publish its connection string. Consult each script's help before rerunning: uploads persist in the dedicated lab database and model benchmarks unload/reload the installed runner.

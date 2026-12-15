@@ -156,7 +156,7 @@ classDef danger fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
 3. Separate editorial approval from public API access.
 4. Compare the diagram with actual route lists before asserting implementation.
 
-**Actual source boundary:** [docs/ROADMAP.md](../../../docs/ROADMAP.md); [docs/IMPLEMENTATION_PLAN.md](../../../docs/IMPLEMENTATION_PLAN.md); [.agents/skills/hydrolens-mobile/SKILL.md](../../../.agents/skills/hydrolens-mobile/SKILL.md).
+**Actual source boundary:** [docs/ROADMAP.md](../../../docs/ROADMAP.md); [docs/IMPLEMENTATION_PLAN.md](../../../docs/IMPLEMENTATION_PLAN.md).
 
 
 ## Predict before testing

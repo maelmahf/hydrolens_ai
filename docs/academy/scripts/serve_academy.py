@@ -7,7 +7,7 @@ from urllib.parse import unquote,urlsplit
 ROOT=Path(__file__).resolve().parents[3]
 PUBLIC_DIRS={'docs','backend','frontend','scripts','infrastructure'}
 EXCLUDED={'node_modules','__pycache__','test-results','playwright-report'}
-PUBLIC_ROOT={'README.md','AGENTS.md','docker-compose.yml','.env.example'}
+PUBLIC_ROOT={'README.md','docker-compose.yml','.env.example'}
 
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self,*args,**kwargs):super().__init__(*args,directory=str(ROOT),**kwargs)

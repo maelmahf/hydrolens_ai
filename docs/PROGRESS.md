@@ -2,11 +2,9 @@
 
 ## Mission start — 2026-12-13
 
-Baseline: eleven valid project skills; working synthetic observation API and Next.js dashboard; prior baseline had 10 API and 8 browser tests passing.
 
 Environment audit: arm64 macOS, 8,589,934,592 bytes RAM. Docker and Ollama absent at mission start; PostgreSQL client present. No Git commits yet; all existing project files are untracked baseline work and are being preserved.
 
-Commands: `git status --short`, `uname -m`, `sysctl -n hw.memsize`, tool checks, applicable skills and frontend AGENTS read.
 
 In progress: authoritative research, web research journeys, infrastructure configuration, async storage and RAG. Specialized agents own distinct files. See IMPLEMENTATION_PLAN.md for milestone acceptance.
 
@@ -58,7 +56,6 @@ Final executed checks:
 | `PATH=<project .venv>/bin:$PATH npm run test:e2e` |20/20 passed, desktop+mobile Chromium, isolated migrated SQLite; exact citation focus and keyboard dismissal verified.|
 | `npm run typecheck && npm run build` |Passed for all implemented routes.|
 | Python fatal/undefined/import lint and compilation |Passed.|
-| `scripts/validate_skills.py` plus official creator validation |All 11 project skills valid.|
 | `pip-audit` and production `npm audit` |No known advisories reported at execution.|
 | Native matching-client dump/restore check |Passed after indexing 1 document/135 chunks; restored counts/revision match.|
 | Actual production browser PDF→index→answer→passage journey |Passed without model mocks; uncaught browser errors0.|
@@ -89,3 +86,19 @@ Final handoff: native PostgreSQL API and production Next.js app restarted succes
 ## Visual Academy milestone — December 14, 2026
 
 Created `docs/academy/` with 16 atlas chapters, 20 labs, 56 rendered SVG diagrams, original synthetic CC0 fixtures, actual annotated screenshots, a static learning website and reproducible isolated experiments. Production application logic was unchanged. New executions: backend pytest 53 passed/0 failed/0 skipped; safe API 10/0; static Academy browser 63/0; reviewed unique application browser checks 24 passed/2 failed. Original and rerun evidence remain separate. Two real abstention defects (absent temperature and cross-page balance) remain open. Actual existing-model embeddings/pgvector and four-request context benchmark were recorded; no new model downloads. Docker/PostGIS/SLURM runtime and disruptive injections remain untested. See `docs/academy/TEST_REPORT.md` for commands, evidence and limits; `LAB_PROGRESS.md` tracks learner checkpoints without assigning an invented score.
+
+## GitHub presentation refresh — December 15, 2026
+
+Reworked the README opening with a concise project introduction, existing observatory screenshot, feature/evidence comparison, stack overview, navigation and repository map. Retained setup instructions and scientific limitations, including a link to known assistant defects. No application code changed.
+
+Validation from repository root:
+- `.venv/bin/python -m pytest backend/tests -q`: 52 passed, 1 skipped; one Starlette/httpx deprecation warning.
+- `git diff --check`: passed.
+
+Changes are local; no commit or push performed.
+
+## Repository housekeeping — December 15, 2026
+
+Excluded local development assistant configuration and tooling from version control, removed related documentation references, and removed the CI dependency on local-only configuration. Application AI functionality and scientific provenance remain unchanged.
+
+Validation: backend pytest passed (52 passed, 1 skipped; one deprecation warning). Local configuration validation passed for 11 structures using the virtual environment; system Python validation failed because PyYAML is unavailable. `git diff --check` passed. No browser test was required for documentation and repository configuration changes. Publication authorized by the repository owner; prepared for commit and push.
