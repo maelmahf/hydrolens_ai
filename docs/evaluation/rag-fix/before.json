@@ -1,0 +1,61 @@
+{
+  "question": "What machine learning and deep learning techniques were used to map the Al-Haouz-Mejjate aquifer geometry, and what were their results?",
+  "top_k": 5,
+  "response": {
+    "generation_performed": true,
+    "answer": "[1] Vol.:(0123456789) Applied Water Science (2024) 14:102 https://doi.org/10.1007/s13201-024-02162-x ORIGINAL ARTICLE Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz\u2011Mejjate aquifer, Marrakech, Morocco Lhoussaine El Mezouary1 \u00b7 Abdessamad Hadri1 \u00b7 Mohamed Hakim Kharrou1 \u00b7 Younes Fak\u0131r2,3 \u00b7 Abderrahman Elfarchouni1 \u00b7 Lhoussaine Bouchaou3,4 \u00b7 Abdelghani Chehbouni1,3 Received: 1 December 2023 / Accepted: 16 March 2024 / Published online: 13 April 2024 \u00a9 The Author(s) 2024 Abstract Groundwater resources in Morocco often face sustainability challenges due to increased exploitation and climate change. Specifically, the Al-Haouz-Mejjate groundwater in the Marrakesh region is faced with overexploitation and insufficient recharge. However, the complex subsurface geometries hamper hydrogeological modeling, characterization, and effective management. Reliably estimating aquifer substrate topography is critical for g",
+    "abstained": false,
+    "citations": [
+      {
+        "id": "090dadd4-dee0-4bfc-b2c8-bc4194fbb252",
+        "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+        "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+        "page": 1,
+        "excerpt": "Vol.:(0123456789) Applied Water Science (2024) 14:102 https://doi.org/10.1007/s13201-024-02162-x ORIGINAL ARTICLE Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz\u2011Mejjate aquifer, Marrakech, Morocco Lhoussaine El Mezouary1 \u00b7 Abdessamad Hadri1 \u00b7 Mohamed Hakim Kharrou1 \u00b7 Younes Fak\u0131r2,3 \u00b7 Abderrahman Elfarchouni1 \u00b7 Lhoussaine Bouchaou3,4 \u00b7 Abdelghani Chehbouni1,3 Received: 1 December 2023 / Accepted: 16 March 2024 / Published online: 13 April 2024 \u00a9 The Author(s) 2024 Abstract Groundwater resources in Morocco often face sustainability challenges due to increased exploitation and climate change. Specifically, the Al-Haouz-Mejjate groundwater in the Marrakesh region is faced with overexploitation and insufficient recharge. However, the complex subsurface geometries hamper hydrogeological modeling, characterization, and effective management. Reliably estimating aquifer substrate topography is critical for g",
+        "doi": "10.1007/s13201-024-02162-x",
+        "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+      }
+    ],
+    "model": "qwen2.5:1.5b",
+    "latency_ms": 7414.0,
+    "reason": "verbatim_evidence",
+    "conversation_id": "9b546c77-792e-4646-a5e6-b2f137bbbddc",
+    "metrics": {
+      "tokens": 8,
+      "time_to_first_token_ms": 5725.44,
+      "tokens_per_second": 45.59
+    }
+  },
+  "retrieval": [
+    {
+      "id": "090dadd4-dee0-4bfc-b2c8-bc4194fbb252",
+      "page": 1,
+      "similarity": 0.8141100998870849,
+      "text": "Vol.:(0123456789) Applied Water Science (2024) 14:102 https://doi.org/10.1007/s13201-024-02162-x ORIGINAL ARTICLE Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz\u2011Mejjate aquifer, Marrakech, Morocco Lhoussaine El Mezouary1 \u00b7 Abdessamad Hadri1 \u00b7 Mohamed Hakim Kharrou1 \u00b7 Younes Fak\u0131r2,3 \u00b7 Abderrahman Elfarchouni1 \u00b7 Lhoussaine Bouchaou3,4 \u00b7 Abdelghani Chehbouni1,3 Received: 1 December 2023 / Accepted: 16 March 2024 / Published online: 13 April 2024 \u00a9 The Author(s) 2024 Abstract Groundwater resources in Morocco often face sustainability challenges due to increased exploitation and climate change. Specifically, the Al-Haouz-Mejjate groundwater in the Marrakesh region is faced with overexploitation and insufficient recharge. However, the complex subsurface geometries hamper hydrogeological modeling, characterization, and effective management. Reliably estimating aquifer substrate topography is critical for g"
+    },
+    {
+      "id": "0a5575fc-47c9-4093-ba57-70319f46a94e",
+      "page": 3,
+      "similarity": 0.7983741446506372,
+      "text": "y in the eastern AL Haouz (Rochdane et al. 2022), gravimetric analysis in the western AL Haouz, and structural diagram of AL Haouz-Mejjate (El Goumi et al. 2010; Chouikri et al. 2016). While this research pioneers the integration of geospatial datasets with machine learning and deep learning models to map aquifer substrates. By combining sparse borehole data with terrain, geology, hydrology, and other features, the models reveal complicated interactions to produce accurate high-resolution maps. The method- ology enables advanced analysis of substrates, improv- ing hydrogeological understanding and sustainability in the vital AL Haouz-Mejjate region a crucial economic, agricultural, and touristic hub for Morocco facing water scarcity pressures. The research offers multiple innova- tions, including fusing diverse data sources, applying state-of-the-art algorithms to discern subtle patterns, and enhancing limited existing knowledge on regional aquifer architectures. By illuminating these"
+    },
+    {
+      "id": "73bef98e-10cb-4cd8-90da-304f98b39d9a",
+      "page": 21,
+      "similarity": 0.756304686768934,
+      "text": "internal workings and diagnosing mispredictions. Adopting optimized interpretable algorithms could aid in enhancing trustworthiness and diagnostic capabilities of the models (Razavi 2021; Tabasi et al. 2022; Alshehri and Rahman 2023) Additionally, advancements in subsurface measure- ment technologies and diverse data integration hold prom- ise for unlocking the full potential of machine learning for robust aquifer geometry characterization. Despite the significant potential demonstrated by machine learning and deep learning models in revealing subsurface structures, there are still limitations to their overall applica- bility, particularly in the context of the AL Haouz region. To address these challenges, the integration of enhanced field observations, infusion of domain knowledge, and fusion of specialized deep learning techniques with holistic machine learning approaches are recommended to enhance the robustness of illuminating complex aquifer architectures. This multifaceted approa"
+    },
+    {
+      "id": "f102078a-7993-4757-a8bc-46fd507f69ff",
+      "page": 13,
+      "similarity": 0.7727358789470792,
+      "text": "entral AL Haouz-Mejjate aquifer, as affirming this characteristic geometry by Sinan (2000). Insights into the complex aquifer geometry in the AL Haouz-Mejjate region are provided in Fig. 10, with aquifer thickness (Fig. 10a) and six DEM-substrate profiles depicted (Fig. 10b-g). Profiles 1\u20134 consist of vertical transects run- ning from north to south, while Profiles 5\u20136 depict hori- zontal sections extending from east to west. These profiles reveal morphological disparities among the western, mid- dle, and eastern regions of the AL Haouz aquifer area. Dis- tinct boundaries, as described in earlier literature (Bernet and Prost 1975), are evident, such as between the western and central Houz parts near the Nfiss stream, and between the central and eastern Houz at the R\u2019dat river (Fig. 10a, Fig. 8 Comparison of modeled substrate elevation using machine learning and deep learning models. Subfigures a\u2013f represent GPR, ANN, SVM, LR, ensemble, and tree models, depicted as contours, peaks, and"
+    },
+    {
+      "id": "a0e21bad-fbd7-4b2c-b32f-075684eae574",
+      "page": 21,
+      "similarity": 0.777719790682123,
+      "text": "tistical hydrogeology in the AL Haouz region. Machine learning creates new observational windows by concentrating computational power on elucidat- ing interactions between variables controlling this complex aquifer system (Shen 2018). As demonstrated here, strategic deep learning reveals intricacies obscured within immense regional datasets, supporting more holistic modeling of the vital AL Haouz water resource. Limitations, model uncertainties, and perspectives The study presents promising capabilities for aquifer sub- tratum characterization through the application of machine learning and deep learning models. However, it also reveals several key perspectives and limitations that warrant fur- ther consideration. Primarily, the reliance on limited data availability, especially regarding borehole substrate meas- urements, introduces uncertainties into the models' training and evaluation processes. Sparse spatial coverage of these measurements, particularly in the Houaz Eastern region,"
+    }
+  ]
+}

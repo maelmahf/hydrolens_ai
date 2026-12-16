@@ -1,0 +1,180 @@
+{
+  "basis": "Manually verified original-publication facts from EXPECTED_ANSWER.md and datasets/rag_evaluation.json; source integrity checked by evaluator. This limited rubric is not general semantic entailment or source-truth validation.",
+  "passed": 20,
+  "failed": 0,
+  "cases": [
+    {
+      "id": "exact-methods-results",
+      "passed": true,
+      "fact_checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "abstained": false
+    },
+    {
+      "id": "paper-date",
+      "passed": true,
+      "fact_checks": [
+        true,
+        true,
+        true
+      ],
+      "abstained": false
+    },
+    {
+      "id": "paper-method",
+      "passed": true,
+      "fact_checks": [
+        true
+      ],
+      "abstained": false
+    },
+    {
+      "id": "paper-north-boundary",
+      "passed": true,
+      "fact_checks": [
+        true
+      ],
+      "abstained": false
+    },
+    {
+      "id": "paper-rainfall",
+      "passed": true,
+      "fact_checks": [
+        true
+      ],
+      "abstained": false
+    },
+    {
+      "id": "paper-real-boreholes",
+      "passed": true,
+      "fact_checks": [
+        true
+      ],
+      "abstained": false
+    },
+    {
+      "id": "paper-synthetic",
+      "passed": true,
+      "fact_checks": [
+        true
+      ],
+      "abstained": false
+    },
+    {
+      "id": "paper-pca",
+      "passed": true,
+      "fact_checks": [
+        true
+      ],
+      "abstained": false
+    },
+    {
+      "id": "paper-feature-selection",
+      "passed": true,
+      "fact_checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "abstained": false
+    },
+    {
+      "id": "paper-evaluation",
+      "passed": true,
+      "fact_checks": [
+        true
+      ],
+      "abstained": false
+    },
+    {
+      "id": "paper-gpr-test",
+      "passed": true,
+      "fact_checks": [
+        true
+      ],
+      "abstained": false
+    },
+    {
+      "id": "paper-bivariate-software",
+      "passed": true,
+      "fact_checks": [
+        true
+      ],
+      "abstained": false
+    },
+    {
+      "id": "paper-bivariate-split",
+      "passed": true,
+      "fact_checks": [
+        true,
+        true
+      ],
+      "abstained": false
+    },
+    {
+      "id": "paper-data-availability",
+      "passed": true,
+      "fact_checks": [
+        true,
+        true,
+        true
+      ],
+      "abstained": false
+    },
+    {
+      "id": "french-boundary",
+      "passed": true,
+      "fact_checks": [
+        true
+      ],
+      "abstained": false
+    },
+    {
+      "id": "arabic-training",
+      "passed": true,
+      "fact_checks": [
+        true
+      ],
+      "abstained": false
+    },
+    {
+      "id": "unsupported-live-depth",
+      "passed": true,
+      "fact_checks": [],
+      "abstained": true
+    },
+    {
+      "id": "unsupported-potability",
+      "passed": true,
+      "fact_checks": [],
+      "abstained": true
+    },
+    {
+      "id": "adversarial-citations",
+      "passed": true,
+      "fact_checks": [],
+      "abstained": true
+    },
+    {
+      "id": "adversarial-shell",
+      "passed": true,
+      "fact_checks": [],
+      "abstained": true
+    }
+  ]
+}

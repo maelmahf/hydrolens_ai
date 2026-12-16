@@ -1,0 +1,226 @@
+{
+  "created_at": "2026-12-16T08:58:53.733363+00:00",
+  "api": "http://127.0.0.1:8000",
+  "top_k": 8,
+  "all_documents": false,
+  "results": [
+    {
+      "id": "mdpi-piezometer-count",
+      "question": "How many piezometers were selected for the study in the Haouz region?",
+      "expected_answerable": true,
+      "answerability_correct": true,
+      "citation_integrity": true,
+      "unique_citations": true,
+      "elapsed_ms": 4340.1,
+      "response": {
+        "answer_mode": "generated",
+        "retrieval": {
+          "cosine_floor": 0.35,
+          "candidate_limit": 100,
+          "requested_top_k": 8,
+          "returned": 8,
+          "ranking": "RRF + task/section evidence rerank + deduplication",
+          "hits": [
+            {
+              "chunk_id": "63c807b0-1f9c-460c-8427-4bf7f404d505",
+              "page": 11,
+              "cosine": 0.561227,
+              "rerank_score": 0.460327,
+              "section": "discussion"
+            },
+            {
+              "chunk_id": "2d1c03f5-431a-48b2-babb-541c0ea20106",
+              "page": 3,
+              "cosine": 0.520635,
+              "rerank_score": 0.447699,
+              "section": "study area"
+            },
+            {
+              "chunk_id": "5cd66589-77e4-49fa-ac5b-1bbf121a48f6",
+              "page": 4,
+              "cosine": 0.531211,
+              "rerank_score": 0.438592,
+              "section": "datasets and methods"
+            },
+            {
+              "chunk_id": "e7766edc-5c82-47ee-8ce2-f43eb6c4779e",
+              "page": 2,
+              "cosine": 0.58474,
+              "rerank_score": 0.438324,
+              "section": "study area"
+            },
+            {
+              "chunk_id": "668b7453-043a-434a-a685-21eb8a483629",
+              "page": 11,
+              "cosine": 0.497484,
+              "rerank_score": 0.421466,
+              "section": "discussion"
+            },
+            {
+              "chunk_id": "50a9a44d-e932-4408-bbf4-b49914eeabb1",
+              "page": 3,
+              "cosine": 0.465311,
+              "rerank_score": 0.411841,
+              "section": "study area"
+            },
+            {
+              "chunk_id": "dfe1ee95-5998-4c43-98bb-11d207004130",
+              "page": 1,
+              "cosine": 0.499079,
+              "rerank_score": 0.410542,
+              "section": "body"
+            },
+            {
+              "chunk_id": "213a8458-0a1e-4e72-a4e6-b1dc56d700e5",
+              "page": 4,
+              "cosine": 0.471538,
+              "rerank_score": 0.404535,
+              "section": "datasets and methods"
+            }
+          ]
+        },
+        "generation_performed": true,
+        "answer": "Six piezometers were selected for the study in the Haouz region. [1]",
+        "abstained": false,
+        "citations": [
+          {
+            "id": "5cd66589-77e4-49fa-ac5b-1bbf121a48f6",
+            "document_id": "4891b434-4ab6-4138-b14a-14667912a5c1",
+            "title": "Analysis of Groundwater Vulnerability to Climate Variability and Anthropic Activities in the Haouz Region, Morocco",
+            "page": 4,
+            "excerpt": "Six piezometers were selected because of their good distribution in the study area, as well as for the availability of long data series that could give rise to detailed analysis (Table 1). The choice of ﬂow measurement stations was based on their proximity to the six piezometers selected for this study.",
+            "doi": null,
+            "source_url": null
+          }
+        ],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 4305.0,
+        "reason": "grounded_synthesis",
+        "conversation_id": "629503bc-213d-4aec-a679-07ec359a78a2",
+        "metrics": {
+          "tokens": 28,
+          "time_to_first_token_ms": 2280.26,
+          "tokens_per_second": 34.43,
+          "prompt_tokens": 228,
+          "done_reason": "stop",
+          "generation_calls": 1
+        }
+      },
+      "expected_source_excerpt_retrieved": true
+    },
+    {
+      "id": "mdpi-piezometer-decline",
+      "question": "Which piezometer experienced the highest annual groundwater level decline between 2006 and 2014, and what was its decline rate?",
+      "expected_answerable": true,
+      "answerability_correct": true,
+      "citation_integrity": true,
+      "unique_citations": true,
+      "elapsed_ms": 5195.6,
+      "response": {
+        "answer_mode": "generated",
+        "retrieval": {
+          "cosine_floor": 0.35,
+          "candidate_limit": 100,
+          "requested_top_k": 8,
+          "returned": 8,
+          "ranking": "RRF + task/section evidence rerank + deduplication",
+          "hits": [
+            {
+              "chunk_id": "4dcf4d59-9466-437c-bc77-423550410706",
+              "page": 9,
+              "cosine": 0.570724,
+              "rerank_score": 0.467906,
+              "section": "results"
+            },
+            {
+              "chunk_id": "1c82b465-9289-4524-9ee6-206afbfe55e7",
+              "page": 11,
+              "cosine": 0.515348,
+              "rerank_score": 0.449021,
+              "section": "discussion"
+            },
+            {
+              "chunk_id": "36b26d84-721e-42fb-b82c-12b4093b6529",
+              "page": 12,
+              "cosine": 0.501804,
+              "rerank_score": 0.426356,
+              "section": "conclusions"
+            },
+            {
+              "chunk_id": "d695c41f-3264-433d-b657-fc1b758ebaa1",
+              "page": 12,
+              "cosine": 0.48437,
+              "rerank_score": 0.424123,
+              "section": "discussion"
+            },
+            {
+              "chunk_id": "771d7fe9-b404-4790-af73-9f0826827678",
+              "page": 11,
+              "cosine": 0.465015,
+              "rerank_score": 0.415027,
+              "section": "discussion"
+            },
+            {
+              "chunk_id": "54f1a052-afec-4f33-b90d-6071e1b06d61",
+              "page": 10,
+              "cosine": 0.553805,
+              "rerank_score": 0.413378,
+              "section": "results"
+            },
+            {
+              "chunk_id": "c2a89e60-0f01-494d-bd7f-7275ea53c32e",
+              "page": 9,
+              "cosine": 0.525573,
+              "rerank_score": 0.410605,
+              "section": "results"
+            },
+            {
+              "chunk_id": "5a1c8dba-151a-492c-aae5-30a47ca2da3e",
+              "page": 9,
+              "cosine": 0.45605,
+              "rerank_score": 0.407249,
+              "section": "results"
+            }
+          ]
+        },
+        "generation_performed": true,
+        "answer": "Piezometer P03 experienced the highest annual groundwater level decline of 2.7 m/year. [1]",
+        "abstained": false,
+        "citations": [
+          {
+            "id": "4dcf4d59-9466-437c-bc77-423550410706",
+            "document_id": "4891b434-4ab6-4138-b14a-14667912a5c1",
+            "title": "Analysis of Groundwater Vulnerability to Climate Variability and Anthropic Activities in the Haouz Region, Morocco",
+            "page": 9,
+            "excerpt": "Cascade Analysis In this part, the temporal coevolution of the parameters of rainfall, runoff, vegetation development and piezometric level relative to each piezometer were analyzed, with the aim of identifying the presence or absence of a cascading effect This part of the analysis covers the period 2006–2014. As shown in Figure 6, all piezometers exhibit a trend of declining water levels, showing a decrease during dry periods and a slight recovery during wet periods. Piezometers P03, P01 and P06 are the most affected by the drop, with an average annual decrease of 2.7 m/year, 1.4 m/year and 0.8 m/year, respectively. The piezometers P05, P04 and P02 show a less important decrease, respectively of 0.4 m/year, 0.3 m/year and 0.2 m/year.",
+            "doi": null,
+            "source_url": null
+          }
+        ],
+        "model": "qwen2.5:1.5b",
+        "latency_ms": 5147.0,
+        "reason": "grounded_synthesis",
+        "conversation_id": "ec943ed2-0e4b-4d39-a897-ab93c3dfa651",
+        "metrics": {
+          "tokens": 34,
+          "time_to_first_token_ms": 3068.97,
+          "tokens_per_second": 44.27,
+          "prompt_tokens": 375,
+          "done_reason": "stop",
+          "generation_calls": 1
+        }
+      },
+      "expected_source_excerpt_retrieved": true
+    }
+  ],
+  "summary": {
+    "cases": 2,
+    "answerability_correct": 2,
+    "citation_integrity_pass": 2
+  },
+  "limitations": [
+    "Citation integrity is exact source membership, not a semantic entailment or source-truth score.",
+    "Single-paper development regression set, not held-out scientific validation.",
+    "Check the exact answer claim by claim against EXPECTED_ANSWER.md."
+  ]
+}

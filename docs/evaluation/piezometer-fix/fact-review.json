@@ -1,0 +1,25 @@
+{
+  "basis": "Manually verified original-publication facts from EXPECTED_ANSWER.md and datasets/rag_evaluation.json; source integrity checked by evaluator. This limited rubric is not general semantic entailment or source-truth validation.",
+  "passed": 2,
+  "failed": 0,
+  "cases": [
+    {
+      "id": "mdpi-piezometer-count",
+      "passed": true,
+      "fact_checks": [
+        true
+      ],
+      "abstained": false
+    },
+    {
+      "id": "mdpi-piezometer-decline",
+      "passed": true,
+      "fact_checks": [
+        true,
+        true,
+        true
+      ],
+      "abstained": false
+    }
+  ]
+}

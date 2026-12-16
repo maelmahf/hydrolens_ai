@@ -73,3 +73,21 @@ The first real 21-case evaluation retrieved every expected source passage but sh
 The selector now chooses a single identifier from the supplied ranked source passages using a constrained JSON schema. The server, not the model, supplies the corresponding unchanged stored text. IDs are request-local; public citations still use the actual persisted chunk/document IDs and physical pages. Unknown IDs, malformed objects, unsupported questions and instruction-bearing chunks cannot introduce new source text. This keeps exact quotation integrity while simplifying the small model's task.
 
 Tradeoff: answers are contextual excerpts up to one chunk, not polished summaries. Selection relevance remains a model/evaluation question; quotation integrity alone is not a scientific truth check. The same small benchmark guided this refinement and is not an independent held-out evaluation. Baseline and revised measurements are retained separately.
+
+
+## ADR 005: source-bound scientific synthesis
+
+Status: implemented and measured in the [RAG repair report](evaluation/rag-fix/REPORT.md). The earlier one-passage selector was functioning as designed but could not synthesize multi-part scientific answers. Keep the indexed source chunks, hashes and page IDs unchanged; clean/crop context at query time. Add method/result section reranking and sentence windows. Generate independently from specific source windows and compose the supported summaries, preserving model/phase distinctions rather than asking a small model to merge a long flattened table context.
+
+```mermaid
+flowchart LR
+  Q[Question] --> R[Local hybrid retrieval and reranking]
+  R --> W[Exact source windows]
+  W --> M[Sequential local Ollama synthesis]
+  M --> V[Structure, numeric and source checks]
+  V -->|valid| A[Generated answer and stored page citations]
+  V -->|invalid or unsupported| X[Explicit abstention]
+  Q -->|arithmetic request| T[Require deterministic scientific tool]
+```
+
+There is no silent extractive fallback or cloud generation. `answer_mode` makes the distinction explicit. Bibliographic metadata remains available for metadata questions. A development-corpus rule set supports ML methods/results decomposition; it is not an unrestricted research agent or independent scientific adjudicator.

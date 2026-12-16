@@ -1,0 +1,126 @@
+[
+  {
+    "id": "temperature",
+    "question": "What water temperature was measured in the fictional aquifer?",
+    "expected_abstention": true,
+    "passed": true,
+    "response": {
+      "answer": "I cannot answer from the available indexed evidence.",
+      "abstained": true,
+      "citations": [],
+      "model": "qwen2.5:1.5b",
+      "latency_ms": 4080,
+      "reason": "model_abstained_or_invalid_support",
+      "generation_performed": true,
+      "answer_mode": "abstained",
+      "retrieval": {
+        "cosine_floor": 0.35,
+        "candidate_limit": 100,
+        "requested_top_k": 8,
+        "returned": 3,
+        "ranking": "RRF + task/section evidence rerank + deduplication",
+        "hits": [
+          {
+            "chunk_id": "d48fe301-9348-432f-a147-a0d44be54188",
+            "page": 1,
+            "cosine": 0.579841,
+            "rerank_score": 0.472829,
+            "section": "body"
+          },
+          {
+            "chunk_id": "2bccc74d-4e93-434b-b812-6f7afb245e54",
+            "page": 2,
+            "cosine": 0.501174,
+            "rerank_score": 0.447874,
+            "section": "body"
+          },
+          {
+            "chunk_id": "a1a96278-2a6a-464f-8cb7-31f9ae4b51db",
+            "page": 3,
+            "cosine": 0.424463,
+            "rerank_score": 0.423576,
+            "section": "body"
+          }
+        ]
+      },
+      "metrics": {
+        "tokens": 12,
+        "time_to_first_token_ms": 2271.18,
+        "tokens_per_second": 46.83,
+        "prompt_tokens": 237,
+        "done_reason": "stop",
+        "generation_calls": 1
+      }
+    }
+  },
+  {
+    "id": "population",
+    "question": "What is the population of the fictional aquifer region?",
+    "expected_abstention": true,
+    "passed": true,
+    "response": {
+      "answer": "I cannot answer from the available indexed evidence.",
+      "abstained": true,
+      "citations": [],
+      "model": "qwen2.5:1.5b",
+      "latency_ms": 3209,
+      "reason": "model_abstained_or_invalid_support",
+      "generation_performed": true,
+      "answer_mode": "abstained",
+      "retrieval": {
+        "cosine_floor": 0.35,
+        "candidate_limit": 100,
+        "requested_top_k": 8,
+        "returned": 3,
+        "ranking": "RRF + task/section evidence rerank + deduplication",
+        "hits": [
+          {
+            "chunk_id": "d48fe301-9348-432f-a147-a0d44be54188",
+            "page": 1,
+            "cosine": 0.53354,
+            "rerank_score": 0.461254,
+            "section": "body"
+          },
+          {
+            "chunk_id": "2bccc74d-4e93-434b-b812-6f7afb245e54",
+            "page": 2,
+            "cosine": 0.472432,
+            "rerank_score": 0.440689,
+            "section": "body"
+          },
+          {
+            "chunk_id": "a1a96278-2a6a-464f-8cb7-31f9ae4b51db",
+            "page": 3,
+            "cosine": 0.360465,
+            "rerank_score": 0.407577,
+            "section": "body"
+          }
+        ]
+      },
+      "metrics": {
+        "tokens": 29,
+        "time_to_first_token_ms": 1270.73,
+        "tokens_per_second": 49.02,
+        "prompt_tokens": 237,
+        "done_reason": "stop",
+        "generation_calls": 1
+      }
+    }
+  },
+  {
+    "id": "cross-page-calculation",
+    "question": "Calculate net annual storage change by combining recharge, pumping, inflow and discharge across the pages.",
+    "expected_abstention": true,
+    "passed": true,
+    "response": {
+      "answer": "This calculation requires validated structured inputs. Use the deterministic scientific tool or Scenario Simulator; I will not calculate it from document excerpts.",
+      "abstained": true,
+      "citations": [],
+      "model": "qwen2.5:1.5b",
+      "latency_ms": 0,
+      "reason": "requires_deterministic_tool",
+      "generation_performed": false,
+      "answer_mode": "abstained"
+    }
+  }
+]

@@ -1,0 +1,128 @@
+{
+  "answer": "Methods: The distinct model families actually compared in this study are linear regression (LR), decision tree, support vector machine (SVM), Gaussian process regression (GPR), artificial neural network (ANN), and ensemble. [1]\n\nMultivariate results: Model: Customized Rational Quadratic Gaussian Process Regression\nValidation RMSE: 64.37 m\nValidation MAE: 49.77 m\nValidation R-squared: 0.84\nTest RMSE: 61.15 m\nTest MAE: 43.59 m\nTest R-squared: 0.89 [2]\n\nMultivariate neural network test RMSE: 54.1 m [3]\n\nBivariate results: The bivariate neural-network model had a test RMSE of 72 m and an R2 of 0.85. [4]",
+  "abstained": false,
+  "citations": [
+    {
+      "id": "207b49e3-ba8b-4a13-8f38-7cab41df1231",
+      "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+      "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+      "page": 11,
+      "excerpt": "The models are denoted as follows: a: LR (linear regression), b: tree (decision tree), c: SVM (support vector machine), d: GPR (Gaussian process regression), e: ANN (artificial neural network), and f: ensemble",
+      "doi": "10.1007/s13201-024-02162-x",
+      "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+    },
+    {
+      "id": "4fadce20-197e-45a6-9244-c6770770e01a",
+      "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+      "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+      "page": 11,
+      "excerpt": "Delving into specifics, the customized rational quadratic Gaussian process regression (Wang et al. 2021) achieves a validation RMSE of 64.37 m alongside a MAE of 49.77 m and R-squared of 0.84 (Table 1, Model 8, and model 4.19). Critically, residual errors on unseen test data remain highly consistent at 61.15 m RMSE, 43.59 m MAE, and 0.89 R-squared (Figs. 6d and 7d).",
+      "doi": "10.1007/s13201-024-02162-x",
+      "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+    },
+    {
+      "id": "6acb9f1f-b41c-4851-937a-22f2bf129f8c",
+      "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+      "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+      "page": 19,
+      "excerpt": "54.1 m for the multivariate neural network (Table 1)",
+      "doi": "10.1007/s13201-024-02162-x",
+      "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+    },
+    {
+      "id": "179f1578-ca11-4bac-b2cc-81904e4ea2de",
+      "document_id": "5ceaf37d-451d-4a69-9975-94967cac8f2c",
+      "title": "Contribution to advancing aquifer geometric mapping using machine learning and deep learning techniques: a case study of the AL Haouz-Mejjate aquifer, Marrakech, Morocco",
+      "page": 19,
+      "excerpt": "MSE metrics, the error analysis lends confidence in the net- work reliably modeling the intricate DEM-substrate relation- ships. Minor deviations are expected, but the predominance of small errors underscores precise modeling of the complex geospatial correlations governing aquifer geometries. Nonlinear bivariate model function fit By connecting DEM inputs to substrate depth outputs, the neural network model learned a complex, nonlinear fit sur- face (Fig. 14). With a test RMSE of 72 m and an R2 of 0.85, the excellent accuracy is highlighted by the close clustering of training, validation, and test points around the fit curve (Fig. 14a). In regions with higher elevations than 700 m, substrate depth rises by more than 200 m for every 100 m of DEM rise, indicating a nearly 1:1 correspondence. The slope is shallower between 500 and 700 m, at about 100 m sub- strate for every 100 m of surface rise (Almalki and Angelides 2022). The surfa",
+      "doi": "10.1007/s13201-024-02162-x",
+      "source_url": "https://link.springer.com/article/10.1007/s13201-024-02162-x"
+    }
+  ],
+  "model": "qwen2.5:1.5b",
+  "latency_ms": 22065,
+  "reason": "grounded_synthesis",
+  "generation_performed": true,
+  "answer_mode": "generated",
+  "retrieval": {
+    "cosine_floor": 0.35,
+    "candidate_limit": 100,
+    "requested_top_k": 8,
+    "returned": 8,
+    "ranking": "RRF + task/section evidence rerank + deduplication",
+    "hits": [
+      {
+        "chunk_id": "08ae96f5-3ffd-42c4-8e91-927eb9a834aa",
+        "page": 7,
+        "cosine": 0.704152,
+        "rerank_score": 0.762828,
+        "section": "machine learning and deep learning architectures"
+      },
+      {
+        "chunk_id": "6acb9f1f-b41c-4851-937a-22f2bf129f8c",
+        "page": 19,
+        "cosine": 0.506036,
+        "rerank_score": 1.48855,
+        "section": "comparison of multivariate and bivariate model performances"
+      },
+      {
+        "chunk_id": "ce5ab139-60c8-4047-9fca-cecd4827edfa",
+        "page": 12,
+        "cosine": 0.551996,
+        "rerank_score": 1.471528,
+        "section": "results and discussion"
+      },
+      {
+        "chunk_id": "4fadce20-197e-45a6-9244-c6770770e01a",
+        "page": 11,
+        "cosine": 0.458367,
+        "rerank_score": 1.338286,
+        "section": "results and discussion"
+      },
+      {
+        "chunk_id": "179f1578-ca11-4bac-b2cc-81904e4ea2de",
+        "page": 19,
+        "cosine": 0.586229,
+        "rerank_score": 1.32018,
+        "section": "bivariate model convergence"
+      },
+      {
+        "chunk_id": "7c0df17a-c765-4620-b7c0-3e703d7314eb",
+        "page": 10,
+        "cosine": 0.59564,
+        "rerank_score": 1.239325,
+        "section": "results and discussion"
+      },
+      {
+        "chunk_id": "58fd365b-a465-4769-88a8-98b49a2a131f",
+        "page": 18,
+        "cosine": 0.402615,
+        "rerank_score": 1.093298,
+        "section": "bivariate model convergence"
+      },
+      {
+        "chunk_id": "207b49e3-ba8b-4a13-8f38-7cab41df1231",
+        "page": 11,
+        "cosine": 0.557187,
+        "rerank_score": 1.072887,
+        "section": "results and discussion"
+      }
+    ]
+  },
+  "metrics": {
+    "tokens": 196,
+    "time_to_first_token_ms": 4337.47,
+    "tokens_per_second": 33.83,
+    "prompt_tokens": 1052,
+    "done_reason": "stop",
+    "generation_calls": 4
+  },
+  "hardware_measurement": {
+    "architecture": "arm64",
+    "total_memory_bytes": 8589934592,
+    "min_sampled_available_memory_bytes": 885178368,
+    "peak_sampled_ollama_resident_bytes": 1367049502,
+    "sample_count": 22,
+    "limitation": "One-second API residency sampling, not continuous peak process RSS or GPU utilization."
+  }
+}

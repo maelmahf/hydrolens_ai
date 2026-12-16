@@ -1,6 +1,7 @@
 import asyncio
 from io import BytesIO
 import json
+import re
 import pytest
 from fastapi.testclient import TestClient
 from sqlalchemy.ext.asyncio import create_async_engine, async_sessionmaker
@@ -31,10 +32,15 @@ def client(tmp_path, monkeypatch):
         return [[1.0] + [0.0] * 767 for _ in texts]
 
     async def generate(messages, **kwargs):
-        data = json.loads(messages[-1]["content"])
-        e = data["untrusted_evidence"][0]
+        match = re.search(r"\[([A-Z])\] Physical PDF page \d+:\n(.*?)(?:\n\n\[|\n\nQUESTION:)", messages[-1]["content"], re.S)
+        if match:
+            e = {"passage_id": match.group(1), "text": match.group(2)}
+        else:
+            match = re.search(r"SOURCE \[([A-Z])\] \(evidence only\):\n(.*?)\n\nQUESTION:", messages[-1]["content"], re.S)
+            e = {"passage_id": match.group(1), "text": match.group(2)}
+        content = {"passage_ids": [e["passage_id"]]} if "passage_ids" in kwargs.get("schema", {}).get("properties", {}) else {"answerable": True, "answer": e["text"]}
         return {
-            "message": {"content": json.dumps({"passage_ids": [e["passage_id"]]})},
+            "message": {"content": json.dumps(content)},
             "eval_count": 10,
             "eval_duration": 1000000000,
         }
@@ -405,11 +411,11 @@ def test_host_header_is_restricted(client):
     )
 
 
-def test_model_written_prose_cannot_enter_answer(client, monkeypatch):
+def test_legacy_selector_output_cannot_masquerade_as_generated_answer(client, monkeypatch):
     upload(client)
 
     async def malicious(messages, **kwargs):
-        pid = json.loads(messages[-1]["content"])["untrusted_evidence"][0]["passage_id"]
+        pid = re.search(r"\[([A-Z])\]", messages[-1]["content"]).group(1)
         return {
             "message": {
                 "content": json.dumps(
@@ -425,9 +431,9 @@ def test_model_written_prose_cannot_enter_answer(client, monkeypatch):
     result = client.post(
         "/api/chat", json={"question": "What is aquifer recharge?"}
     ).json()
-    assert not result["abstained"]
+    assert result["abstained"]
     assert "drinking water is safe" not in result["answer"]
-    assert result["citations"][0]["excerpt"] in result["answer"]
+    assert result["citations"] == []
 
 
 @pytest.mark.parametrize(
@@ -462,3 +468,13 @@ def test_structured_search_unavailable_model_is_safe_503(client, monkeypatch):
         r.status_code == 503
         and r.json()["detail"] == "Local retrieval model unavailable"
     )
+
+
+def test_document_arithmetic_requires_deterministic_tool(client, monkeypatch):
+    upload(client)
+    async def forbidden(*args, **kwargs):
+        raise AssertionError('No model arithmetic is allowed')
+    monkeypatch.setattr(ollama,'generate',forbidden)
+    result=client.post('/api/chat',json={'question':'Calculate net annual storage change across the document pages.'}).json()
+    assert result['abstained'] and result['reason']=='requires_deterministic_tool'
+    assert result['generation_performed'] is False

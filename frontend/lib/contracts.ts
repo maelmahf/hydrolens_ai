@@ -48,6 +48,8 @@ export const citationSchema = z.object({
   source_url: z.string().nullable().optional(),
 });
 export const answerSchema = z.object({
+  answer_mode: z.enum(["generated", "fallback_excerpt", "abstained"]).optional(),
+  retrieval: z.record(z.string(), z.unknown()).optional(),
   generation_performed: z.boolean().optional(),
   answer: z.string(),
   abstained: z.boolean(),

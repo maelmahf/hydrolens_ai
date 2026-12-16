@@ -1,0 +1,96 @@
+{
+  "question": "How many piezometers were selected for the study in the Haouz region?",
+  "response": {
+    "answer": "Six piezometers were selected for the study in the Haouz region. [1]",
+    "abstained": false,
+    "citations": [
+      {
+        "id": "5cd66589-77e4-49fa-ac5b-1bbf121a48f6",
+        "document_id": "4891b434-4ab6-4138-b14a-14667912a5c1",
+        "title": "Analysis of Groundwater Vulnerability to Climate Variability and Anthropic Activities in the Haouz Region, Morocco",
+        "page": 4,
+        "excerpt": "Six piezometers were selected because of their good distribution in the study area, as well as for the availability of long data series that could give rise to detailed analysis (Table 1). The choice of \ufb02ow measurement stations was based on their proximity to the six piezometers selected for this study.",
+        "doi": null,
+        "source_url": null
+      }
+    ],
+    "model": "qwen2.5:1.5b",
+    "latency_ms": 5641,
+    "reason": "grounded_synthesis",
+    "generation_performed": true,
+    "answer_mode": "generated",
+    "retrieval": {
+      "cosine_floor": 0.35,
+      "candidate_limit": 100,
+      "requested_top_k": 8,
+      "returned": 8,
+      "ranking": "RRF + task/section evidence rerank + deduplication",
+      "hits": [
+        {
+          "chunk_id": "63c807b0-1f9c-460c-8427-4bf7f404d505",
+          "page": 11,
+          "cosine": 0.561227,
+          "rerank_score": 0.460327,
+          "section": "discussion"
+        },
+        {
+          "chunk_id": "2d1c03f5-431a-48b2-babb-541c0ea20106",
+          "page": 3,
+          "cosine": 0.520635,
+          "rerank_score": 0.450343,
+          "section": "study area"
+        },
+        {
+          "chunk_id": "5cd66589-77e4-49fa-ac5b-1bbf121a48f6",
+          "page": 4,
+          "cosine": 0.531211,
+          "rerank_score": 0.438592,
+          "section": "datasets and methods"
+        },
+        {
+          "chunk_id": "e7766edc-5c82-47ee-8ce2-f43eb6c4779e",
+          "page": 2,
+          "cosine": 0.58474,
+          "rerank_score": 0.422479,
+          "section": "study area"
+        },
+        {
+          "chunk_id": "668b7453-043a-434a-a685-21eb8a483629",
+          "page": 11,
+          "cosine": 0.497484,
+          "rerank_score": 0.413954,
+          "section": "discussion"
+        },
+        {
+          "chunk_id": "cffb2f48-b768-4f48-8ab7-3a0fcf12f387",
+          "page": 21,
+          "cosine": 0.50307,
+          "rerank_score": 0.404028,
+          "section": "limitations, model uncertainties, and perspectives"
+        },
+        {
+          "chunk_id": "dfe1ee95-5998-4c43-98bb-11d207004130",
+          "page": 1,
+          "cosine": 0.499079,
+          "rerank_score": 0.400645,
+          "section": "body"
+        },
+        {
+          "chunk_id": "50a9a44d-e932-4408-bbf4-b49914eeabb1",
+          "page": 3,
+          "cosine": 0.465311,
+          "rerank_score": 0.395265,
+          "section": "study area"
+        }
+      ]
+    },
+    "metrics": {
+      "tokens": 28,
+      "time_to_first_token_ms": 2790.18,
+      "tokens_per_second": 38.03,
+      "prompt_tokens": 228,
+      "done_reason": "stop",
+      "generation_calls": 1
+    }
+  }
+}

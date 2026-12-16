@@ -102,3 +102,36 @@ Changes are local; no commit or push performed.
 Excluded local development assistant configuration and tooling from version control, removed related documentation references, and removed the CI dependency on local-only configuration. Application AI functionality and scientific provenance remain unchanged.
 
 Validation: backend pytest passed (52 passed, 1 skipped; one deprecation warning). Local configuration validation passed for 11 structures using the virtual environment; system Python validation failed because PyYAML is unavailable. `git diff --check` passed. No browser test was required for documentation and repository configuration changes. Publication authorized by the repository owner; prepared for commit and push.
+
+### NASA POWER CSV importer — 2026-12-15
+- Added native metadata headers, YEAR/DOY and YEAR/MO/DY conversion, PRECTOTCORR/PRECTOT and T2M mapping, null sentinel handling, duplicate-date rejection, and provenance quality counts. HydroLens column contract retained. Quality report is exposed in API provenance.
+- `.venv/bin/python -m pytest backend/tests -q`: 71 passed, 1 skipped, 1 failed (existing RAG legacy-selector test in unrelated modified code).
+- `.venv/bin/python -m pytest backend/tests/test_power_csv.py -q`: 8 passed.
+- `python3 scripts/validate_skills.py`: failed because system Python lacks yaml; `.venv/bin/python scripts/validate_skills.py`: all 11 passed.
+- `.venv/bin/python -m compileall -q backend/app`: passed. No UI changes or browser tests.
+
+### Clear individual assistant messages — 2026-12-15
+- Added localized Clear message buttons beside sent questions; removes the paired response and persists via existing session history. Preserves other turns and closes any open passage.
+- `cd frontend && npm run typecheck` and `npm run build`: passed.
+- `cd frontend && npx playwright test --config playwright.clear.config.ts`: 2 passed on the fresh production build at port 3010 (desktop/mobile; keyboard activation, reload persistence, empty state, overflow). Initial run against existing port 3000 stalled; used an isolated server for current-build verification.
+- `.venv/bin/python -m pytest backend/tests -q`: 73 passed, 1 skipped.
+- `python3 scripts/validate_skills.py`: system Python missing yaml; `.venv/bin/python scripts/validate_skills.py`: 11 passed.
+
+
+## RAG synthesis repair — December 16, 2026
+
+Identified the primary failure as a functioning one-ID Ollama selector followed by server-side raw-chunk substitution, compounded by title/metadata-dominated retrieval. Added section/task reranking, pre-cutoff page filters, exact context windows, source-bound local generation, numeric/source validation, explicit answer modes and deterministic-calculation abstention. Preserved existing indexed chunk IDs and page provenance.
+
+Verified the exact Al-Haouz-Mejjate methods/results question against the original PDF and rendered Tables 1/4. Real local regression:20/20 source-verified fact checks;19/19 emitted citations match stored pages/text. Synthetic unsupported/calculation cases:3/3 abstentions. Backend pytest with actual PostgreSQL integration:81 passed,0 failed,0 skipped. Strict TypeScript and production build passed. Actual desktop/mobile RAG journeys passed2/2, including citation dialogs and responsive layout. Qwen2.5:3b Q4_K_M was actually tested locally on the 8 GB M1;1.5B remains default for memory headroom.
+
+Changed RAG services/contracts/tests, frontend mode labels and top-k, new opt-in live browser tests/evaluation scripts, and current README/API/architecture/evaluation/limitations documentation. Actual commands, before/after responses, scientific-source discrepancies, hardware-sampling limits and screenshots are in `docs/evaluation/rag-fix/REPORT.md`. Citation integrity is not a general semantic or scientific-truth guarantee; the small corpus is development data. No Git commit/push was performed for this repair; unrelated existing changes were preserved.
+
+## Piezometer screenshot regression — December 16, 2026
+
+Reproduced two false abstentions on the newly indexed Sustainability paper. Publisher and stored pages confirm six selected piezometers (p.4) and P03's 2.7 m/year average annual decline during 2006–2014 (p.9). Generic overlap was selecting figure/date context rather than the requested count/rate; the numerical guard correctly rejected the resulting invented values.
+
+Added generic count/rate evidence prioritization, period-preserving exact source windows, elementary number-word/Unicode-digit equivalence and repeated MDPI header removal. Stored document/chunk/page provenance and the 0.35 similarity floor remain intact. Added the two cases to `datasets/rag_piezometer_evaluation.json`, evaluator corpus/scope options, four unit regressions and real desktop/mobile browser checks.
+
+Executed: new corpus2/2 with all documents and2/2 document-scoped; previous fact rubric20/20; actual PostgreSQL-enabled pytest85 passed/0 failed/0 skipped; strict TypeScript, Python compilation and whitespace checks passed. Commands, responses, source verification and actual screenshot paths are in `docs/evaluation/piezometer-fix/REPORT.md`. Inference stayed local on qwen2.5:1.5b. No Git commit/push was performed.
+
+Final live browser verification:4/4 passed across desktop/mobile, including both screenshot questions in All indexed documents and the earlier methodology/results synthesis. The native API is ready and the assistant page remains available.

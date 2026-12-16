@@ -28,7 +28,7 @@ class Question(BaseModel):
     model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
     question: str = Field(min_length=3, max_length=2000)
     document_id: str | None = Field(default=None, pattern=r"^[a-f0-9-]{36}$")
-    top_k: int = Field(default=4, ge=1, le=8)
+    top_k: int = Field(default=8, ge=1, le=8)
 
 
 def document_json(d):
@@ -186,7 +186,7 @@ async def chat(q: Question, session: Session):
 
 @router.post("/chat/stream")
 async def chat_stream(q: Question, session: Session):
-    # Verify the complete structured model selection before releasing any evidence.
+    # Validate the complete synthesis and source support before releasing buffered SSE.
     result = await respond(q, session)
 
     async def events():
@@ -324,6 +324,6 @@ async def infrastructure(session: Session):
             "memory_available_bytes": psutil.virtual_memory().available,
             "cpu_count": psutil.cpu_count(),
         },
-        "generation_mode": "verified extractive passages; no free-form scientific synthesis",
+        "generation_mode": "local scientific synthesis with exact source support; fail-closed abstention",
         "hpc_status": "not executed; examples only",
     }

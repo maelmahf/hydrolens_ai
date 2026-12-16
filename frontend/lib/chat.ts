@@ -1,5 +1,5 @@
 import { answerSchema, type Answer } from "./contracts";
-/** Display only backend-validated evidence. This is buffered SSE, not token-time generation. */
+/** Display only backend-validated synthesis or explicitly labeled abstention. This is buffered SSE, not token-time generation. */
 export async function streamAnswer(
   question: string,
   documentId: string,
@@ -14,7 +14,7 @@ export async function streamAnswer(
     },
     body: JSON.stringify({
       question,
-      top_k: 5,
+      top_k: 8,
       ...(documentId ? { document_id: documentId } : {}),
     }),
   });

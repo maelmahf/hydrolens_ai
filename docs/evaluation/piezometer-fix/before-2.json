@@ -1,0 +1,84 @@
+{
+  "answer_mode": "abstained",
+  "retrieval": {
+    "cosine_floor": 0.35,
+    "candidate_limit": 100,
+    "requested_top_k": 8,
+    "returned": 8,
+    "ranking": "RRF + task/section evidence rerank + deduplication",
+    "hits": [
+      {
+        "chunk_id": "4dcf4d59-9466-437c-bc77-423550410706",
+        "page": 9,
+        "cosine": 0.570724,
+        "rerank_score": 0.47055,
+        "section": "study area"
+      },
+      {
+        "chunk_id": "1c82b465-9289-4524-9ee6-206afbfe55e7",
+        "page": 11,
+        "cosine": 0.515348,
+        "rerank_score": 0.446377,
+        "section": "study area"
+      },
+      {
+        "chunk_id": "36b26d84-721e-42fb-b82c-12b4093b6529",
+        "page": 12,
+        "cosine": 0.501804,
+        "rerank_score": 0.424225,
+        "section": "conclusions"
+      },
+      {
+        "chunk_id": "d695c41f-3264-433d-b657-fc1b758ebaa1",
+        "page": 12,
+        "cosine": 0.48437,
+        "rerank_score": 0.424123,
+        "section": "study area"
+      },
+      {
+        "chunk_id": "54f1a052-afec-4f33-b90d-6071e1b06d61",
+        "page": 10,
+        "cosine": 0.553805,
+        "rerank_score": 0.418789,
+        "section": "study area"
+      },
+      {
+        "chunk_id": "771d7fe9-b404-4790-af73-9f0826827678",
+        "page": 11,
+        "cosine": 0.465015,
+        "rerank_score": 0.415027,
+        "section": "study area"
+      },
+      {
+        "chunk_id": "5a1c8dba-151a-492c-aae5-30a47ca2da3e",
+        "page": 9,
+        "cosine": 0.45605,
+        "rerank_score": 0.405398,
+        "section": "study area"
+      },
+      {
+        "chunk_id": "c2a89e60-0f01-494d-bd7f-7275ea53c32e",
+        "page": 9,
+        "cosine": 0.525573,
+        "rerank_score": 0.400013,
+        "section": "study area"
+      }
+    ]
+  },
+  "generation_performed": true,
+  "answer": "I cannot answer from the available indexed evidence.",
+  "abstained": true,
+  "citations": [],
+  "model": "qwen2.5:1.5b",
+  "latency_ms": 5502.0,
+  "reason": "model_abstained_or_invalid_support",
+  "conversation_id": "32a58dfb-c8a8-43a6-bd9e-48b52fff2e1b",
+  "metrics": {
+    "tokens": 61,
+    "time_to_first_token_ms": 2315.12,
+    "tokens_per_second": 27.56,
+    "prompt_tokens": 247,
+    "done_reason": "stop",
+    "generation_calls": 1
+  }
+}

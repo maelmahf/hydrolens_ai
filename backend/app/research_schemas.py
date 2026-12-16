@@ -36,6 +36,8 @@ class CitationOut(BaseModel):
 
 
 class AnswerOut(BaseModel):
+    answer_mode: Literal["generated", "fallback_excerpt", "abstained"] = "abstained"
+    retrieval: dict | None = None
     generation_performed: bool = False
     answer: str
     abstained: bool

@@ -1,3 +1,5 @@
+> Historical December 14 extractive baseline below. The current source-bound synthesis pipeline and fresh results are documented in [the RAG repair report](evaluation/rag-fix/REPORT.md). Do not apply the baseline extractive-support metric to generated paraphrases.
+
 # Local AI evaluation — actual measurements
 
 Measured December 14, 2026 on Apple M1,8 GB RAM, native Ollama 0.40.22, PostgreSQL 15/pgvector 1.0.0. Generation: `qwen2.5:1.5b` Q4_K_M. Embeddings: `embeddinggemma:300m-qat-q4_0`,768 dimensions. Exact tags/digests and licenses are recorded in [MODEL_FINGERPRINTS.json](MODEL_FINGERPRINTS.json). Qwen's packaged license is Apache2.0; EmbeddingGemma is open-weight under Gemma Terms of Use, not an asserted Apache/open-source license.

@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import {
   MessageSquare,
   Send,
+  Trash2,
   BookOpen,
   Clock,
   ShieldCheck,
@@ -119,14 +120,31 @@ export default function Assistant() {
         {history.map((turn, index) => (
           <article className="hl-turn" key={index}>
             <div className="hl-user-question">
-              <span className="hl-eyebrow">YOU</span>
+              <div className="flex items-center justify-between gap-3">
+                <span className="hl-eyebrow">YOU</span>
+                <Button
+                  variant="outline"
+                  aria-label={`${t("clearMessage")}: ${turn.question}`}
+                  onClick={() => {
+                    setHistory((old) => old.filter((_, i) => i !== index));
+                    setCitation(null);
+                  }}
+                >
+                  <Trash2 size={15} aria-hidden="true" />
+                  {t("clearMessage")}
+                </Button>
+              </div>
               <p>{turn.question}</p>
             </div>
             <div className="hl-answer">
               <div className="hl-answer-label">
                 <ShieldCheck size={17} />
                 <strong>
-                  {turn.response.abstained ? t("abstained") : t("grounded")}
+                  {turn.response.abstained
+                    ? t("abstained")
+                    : turn.response.answer_mode === "generated"
+                      ? t("generatedAnswer")
+                      : t("fallbackExcerpt")}
                 </strong>
               </div>
               <p className="hl-answer-text">{turn.response.answer}</p>

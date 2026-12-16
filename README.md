@@ -114,7 +114,7 @@ Use the library upload form for PDF/TXT. The bundled 26-page paper is CC BY 4.0,
 
 If authentication is enabled, supply `API_TOKEN` through the command environment. Indexing needs the configured local embedding model; it fails visibly without silently switching to an external service. Files are limited to 8 MiB, 80 pages and 200 text chunks. Scanned PDFs need OCR outside this MVP.
 
-The assistant selects **verbatim supporting passages**, with citations tied to stored chunks and physical PDF pages. It deliberately avoids unverified free-form synthesis. Unsupported questions abstain. The passage viewer opens the actual supporting text, not a fabricated source card. SSE is buffered until model selections pass validation; the app does not present unchecked tokens as evidence.
+The assistant generates concise scientific answers locally, with citations resolved to stored chunks and physical PDF pages. Methods/results questions use separate source-bound summaries to reduce model/metric confusion. Other factual questions use focused sentence windows. Unknown citations, unsupported numerical values and invalid output fail closed. Unsupported questions abstain; arithmetic requests require deterministic scientific tools. The UI labels generated answers separately from legacy source excerpts. SSE remains buffered until validation. Source identity is not a guarantee of semantic entailment or scientific truth. See [the RAG repair report](docs/evaluation/rag-fix/REPORT.md) for actual before/after answers and limitations.
 
 ## Data and deterministic calculations
 
@@ -162,3 +162,5 @@ The evaluation set has 21 manually reviewed cases, including page-supported fact
 [Architecture](docs/ARCHITECTURE.md) · [Implementation plan](docs/IMPLEMENTATION_PLAN.md) · [Verified research](docs/RESEARCH.md) · [Data sources](docs/DATA_SOURCES.md) · [API](docs/API.md) · [Security](docs/SECURITY.md) · [Limitations](docs/LIMITATIONS.md) · [Interview demonstration](docs/INTERVIEW_DEMO.md) · [HPC](docs/HPC.md)
 
 P2 mobile field collection, Drupal, actual cluster execution and MODFLOW are deferred until core MVP stability. Example SLURM files are not evidence of cluster execution. UI navigation exposes working modules; implementation limitations remain explicit.
+
+Optional comparison: `ollama pull qwen2.5:3b` and set `OLLAMA_MODEL=qwen2.5:3b` before restarting the API. This model was tested locally on the 8 GB M1; the smaller 1.5B model remains the default to retain memory headroom. The 3B model uses the [Qwen Research License](https://ollama.com/library/qwen2.5:3b), unlike the 1.5B model's Apache 2.0 license. No automatic model or cloud fallback is used.

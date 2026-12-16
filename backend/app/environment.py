@@ -5,7 +5,7 @@ import hashlib
 import io
 import json
 import math
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timezone, timedelta
 from pathlib import Path
 import httpx
 
@@ -129,27 +129,63 @@ def from_csv(
     if not (-90 <= latitude <= 90 and -180 <= longitude <= 180):
         raise ValueError("Invalid WGS84 query coordinates")
     try:
-        reader = csv.DictReader(io.StringIO(data.decode("utf-8-sig")))
-        if set(reader.fieldnames or []) != {
-            "date",
-            "precipitation_mm",
-            "temperature_c",
-        }:
-            raise ValueError("CSV columns must be date,precipitation_mm,temperature_c")
+        text = data.decode("utf-8-sig")
+        lines = text.splitlines()
+        metadata = []
+        if lines and lines[0].strip() == "-BEGIN HEADER-":
+            try:
+                end = next(i for i, line in enumerate(lines) if line.strip() == "-END HEADER-")
+            except StopIteration:
+                raise ValueError("NASA metadata header is missing -END HEADER-")
+            metadata, lines = lines[:end + 1], lines[end + 1:]
+        reader = csv.DictReader(io.StringIO("\n".join(lines)), strict=True)
+        fields = reader.fieldnames or []
+        nasa = "YEAR" in fields
+        rain_column = "PRECTOTCORR" if "PRECTOTCORR" in fields else "PRECTOT"
+        if len(fields) != len(set(fields)):
+            raise ValueError("Duplicate CSV column names")
+        if nasa:
+            if not ({"YEAR", "DOY"} <= set(fields) or {"YEAR", "MO", "DY"} <= set(fields)) or rain_column not in fields or "T2M" not in fields:
+                raise ValueError("NASA CSV requires YEAR/DOY or YEAR/MO/DY, PRECTOTCORR or PRECTOT, and T2M")
+            if kind != "estimated":
+                raise ValueError("NASA POWER data kind must be estimated")
+        elif set(fields) != {"date", "precipitation_mm", "temperature_c"}:
+            raise ValueError("CSV columns must be date,precipitation_mm,temperature_c or NASA POWER columns")
         records = []
         seen = set()
         for row in reader:
-            d = date.fromisoformat(row["date"]).isoformat()
+            if None in row or any(v is None for v in row.values()):
+                raise ValueError(f"Row {reader.line_num}: column count does not match header")
+            try:
+                if nasa:
+                    year = int(row["YEAR"])
+                    if "DOY" in fields:
+                        doy = int(row["DOY"])
+                        day = date(year, 1, 1) + timedelta(days=doy - 1)
+                        if doy < 1 or day.year != year:
+                            raise ValueError("Invalid day of year")
+                    else:
+                        day = date(year, int(row["MO"]), int(row["DY"]))
+                    d = day.isoformat()
+                else:
+                    d = date.fromisoformat(row["date"]).isoformat()
+                def number(column):
+                    value = row[column].strip()
+                    if nasa and (not value or float(value) == -999):
+                        return None
+                    return float(value)
+                rain = number(rain_column if nasa else "precipitation_mm")
+                temp = number("T2M" if nasa else "temperature_c")
+            except ValueError as exc:
+                raise ValueError(f"Row {reader.line_num}: invalid date or numeric value: {exc}") from exc
             if d in seen:
-                raise ValueError("Duplicate dates are not permitted")
+                raise ValueError(f"Row {reader.line_num}: duplicate date {d}")
             seen.add(d)
-            rain = float(row["precipitation_mm"])
-            temp = float(row["temperature_c"])
             if (
-                not math.isfinite(rain)
-                or not math.isfinite(temp)
-                or rain < 0
-                or not -100 <= temp <= 70
+                (rain is not None and not math.isfinite(rain))
+                or (temp is not None and not math.isfinite(temp))
+                or (rain is not None and rain < 0)
+                or (temp is not None and not -100 <= temp <= 70)
             ):
                 raise ValueError("Invalid precipitation or temperature")
             records.append({"date": d, "precipitation_mm": rain, "temperature_c": temp})
@@ -162,6 +198,15 @@ def from_csv(
     return {
         "records": sorted(records, key=lambda r: r["date"]),
         "provenance": {
+            "source_format": "NASA POWER CSV" if nasa else "HydroLens CSV",
+            "source_metadata": metadata,
+            "variable_mapping": {"precipitation_mm": rain_column, "temperature_c": "T2M"} if nasa else {},
+            "quality_report": {
+                "record_count": len(records),
+                "missing_precipitation": sum(r["precipitation_mm"] is None for r in records),
+                "missing_temperature": sum(r["temperature_c"] is None for r in records),
+                "missing_value_policy": "Missing values remain null; never imputed as zero",
+            },
             "title": title[:200],
             "url": "",
             "license": "User supplied; rights and measurement claims not independently verified",

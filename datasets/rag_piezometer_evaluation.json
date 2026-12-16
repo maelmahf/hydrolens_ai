@@ -1,0 +1,31 @@
+{
+  "source": {
+    "title": "A Summary Analysis of Groundwater Vulnerability to Climate Variability and Anthropic Activities in the Haouz Region, Morocco",
+    "doi": "10.3390/su142214865",
+    "filename": "sustainability-14-14865.pdf",
+    "publisher_url": "https://www.mdpi.com/2071-1050/14/22/14865",
+    "license": "CC BY 4.0"
+  },
+  "cases": [
+    {
+      "id": "mdpi-piezometer-count",
+      "question": "How many piezometers were selected for the study in the Haouz region?",
+      "answerable": true,
+      "category": "reported_quantity",
+      "language": "en",
+      "expected_page": 4,
+      "expected_quote": "Six piezometers were selected",
+      "verification": "Publisher section 3.2; exact text also present in indexed physical PDF page 4."
+    },
+    {
+      "id": "mdpi-piezometer-decline",
+      "question": "Which piezometer experienced the highest annual groundwater level decline between 2006 and 2014, and what was its decline rate?",
+      "answerable": true,
+      "category": "reported_result",
+      "language": "en",
+      "expected_page": 9,
+      "expected_quote": "2.7 m/year",
+      "verification": "Publisher section 5.3.3 maps P03/P01/P06 to 2.7/1.4/0.8 m/year respectively; all six reported rates are present in indexed physical page 9."
+    }
+  ]
+}

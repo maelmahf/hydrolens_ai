@@ -73,8 +73,8 @@ async def generate(messages: list[dict], schema: dict | None = None) -> dict:
                     "options": {
                         "temperature": 0,
                         "seed": 42,
-                        "num_ctx": 4096,
-                        "num_predict": 80,
+                        "num_ctx": 8192,
+                        "num_predict": 2048,
                     },
                 },
             ) as response:
